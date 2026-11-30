@@ -32,9 +32,9 @@ L["en"] = dict(
     name="Kolorowanki – Calm Coloring",
     subtitle="Gentle pages for little ones",
     keywords="kids,toddler,preschool,coloring book,color,paint,drawing,animals,offline,no ads,calm,learning",
-    promo="A calm coloring book for children aged 2 to 6. Hold, pick a soft color, tap to fill. No ads, works offline, and no data collected.",
-    short="A calm coloring book for kids aged 2 to 6. Offline, no ads, no tricks.",
-    intro="Kolorowanki is a calm coloring book for children aged 2 to 6.",
+    promo="A calm coloring book for children aged 2 to 5. Hold, pick a soft color, tap to fill. No ads, works offline, and no data collected.",
+    short="A calm coloring book for kids aged 2 to 5. Offline, no ads, no tricks.",
+    intro="Kolorowanki is a calm coloring book for children aged 2 to 5.",
     how="Hold a finger on the picture and a ring of seven soft colors appears. Tap one and that part of the picture fills with color. A quick tap uses the same color again. Pinch to zoom in on small parts, and undo if you change your mind. Every page saves by itself, so a picture can wait for tomorrow.",
     inside_title="WHAT'S INSIDE",
     inside=[
@@ -59,9 +59,9 @@ L["en-GB"] = dict(
     L["en"],
     name="Kolorowanki – Calm Colouring",
     keywords="kids,toddler,nursery,preschool,colouring book,colour,paint,drawing,animals,offline,no ads,calm",
-    promo="A calm colouring book for children aged 2 to 6. Hold, pick a soft colour, tap to fill. No ads, works offline, and no data collected.",
-    short="A calm colouring book for kids aged 2 to 6. Offline, no ads, no tricks.",
-    intro="Kolorowanki is a calm colouring book for children aged 2 to 6.",
+    promo="A calm colouring book for children aged 2 to 5. Hold, pick a soft colour, tap to fill. No ads, works offline, and no data collected.",
+    short="A calm colouring book for kids aged 2 to 5. Offline, no ads, no tricks.",
+    intro="Kolorowanki is a calm colouring book for children aged 2 to 5.",
     how="Hold a finger on the picture and a ring of seven soft colours appears. Tap one and that part of the picture fills with colour. A quick tap uses the same colour again. Pinch to zoom in on small parts, and undo if you change your mind. Every page saves by itself, so a picture can wait for tomorrow.",
     inside=[
         "Four kinds of pages, from easy to busy: one big picture, a few friends, a little scene and a full page.",
@@ -82,9 +82,9 @@ L["pl"] = dict(
     name="Kolorowanki – dla maluchów",
     subtitle="Spokojne kolorowanie od 2 lat",
     keywords="dzieci,przedszkolak,malowanie,kolory,rysowanie,zwierzęta,obrazki,offline,bez reklam,pastelki",
-    promo="Spokojna kolorowanka dla dzieci od 2 do 6 lat. Przytrzymaj, wybierz miękki kolor, stuknij. Bez reklam i bez internetu. Nie zbieramy danych.",
-    short="Spokojna kolorowanka dla dzieci od 2 do 6 lat. Offline, bez reklam i sztuczek.",
-    intro="Kolorowanki to spokojna kolorowanka dla dzieci w wieku od 2 do 6 lat.",
+    promo="Spokojna kolorowanka dla dzieci od 2 do 5 lat. Przytrzymaj, wybierz miękki kolor, stuknij. Bez reklam i bez internetu. Nie zbieramy danych.",
+    short="Spokojna kolorowanka dla dzieci od 2 do 5 lat. Offline, bez reklam i sztuczek.",
+    intro="Kolorowanki to spokojna kolorowanka dla dzieci w wieku od 2 do 5 lat.",
     how="Przytrzymaj palec na obrazku, a dookoła pojawi się siedem miękkich kolorów. Stuknij w jeden, a ta część obrazka się wypełni. Szybkie stuknięcie używa znowu tego samego koloru. Dwoma palcami możesz powiększyć małe fragmenty, a jeśli się rozmyślisz, cofnąć ruch. Każda strona zapisuje się sama, więc obrazek może poczekać do jutra.",
     inside_title="CO JEST W ŚRODKU",
     inside=[
@@ -103,15 +103,16 @@ L["pl"] = dict(
         'Gotowy obrazek można jednym stuknięciem zapisać w Zdjęciach. Udostępnianie jest za bramką rodzicielską. Aplikacja tylko dodaje obrazki i nigdy nie czyta biblioteki zdjęć.',
     ],
     credit="Obrazki pochodzą z Pastelek, darmowej biblioteki łagodnych ilustracji dla małych dzieci.",
+    repo_line="Kolorowanki to aplikacja open source: github.com/tobob/kolorowanki",
 )
 
 L["de"] = dict(
     name="Kolorowanki – Ausmalbilder",
     subtitle="Ruhiges Malen für die Kleinen",
     keywords="kinder,kleinkind,kita,malbuch,malen,farben,zeichnen,tiere,offline,ohne werbung,ruhig,ab 2",
-    promo="Ein ruhiges Malbuch für Kinder von 2 bis 6 Jahren. Halten, eine sanfte Farbe wählen, tippen. Keine Werbung, kein Internet nötig, keine Daten.",
-    short="Ein ruhiges Malbuch für Kinder von 2 bis 6. Offline, ohne Werbung und Tricks.",
-    intro="Kolorowanki ist ein ruhiges Malbuch für Kinder von 2 bis 6 Jahren.",
+    promo="Ein ruhiges Malbuch für Kinder von 2 bis 5 Jahren. Halten, eine sanfte Farbe wählen, tippen. Keine Werbung, kein Internet nötig, keine Daten.",
+    short="Ein ruhiges Malbuch für Kinder von 2 bis 5. Offline, ohne Werbung und Tricks.",
+    intro="Kolorowanki ist ein ruhiges Malbuch für Kinder von 2 bis 5 Jahren.",
     how="Halte einen Finger auf das Bild, und rundherum erscheinen sieben sanfte Farben. Tippe eine an, und dieser Teil des Bildes wird ausgemalt. Ein kurzes Tippen nimmt wieder dieselbe Farbe. Mit zwei Fingern vergrößerst du kleine Stellen, und du kannst jeden Schritt rückgängig machen. Jede Seite speichert sich von selbst, so kann ein Bild bis morgen warten.",
     inside_title="WAS IST DRIN",
     inside=[
@@ -136,9 +137,9 @@ L["fr"] = dict(
     name="Kolorowanki – Coloriage doux",
     subtitle="Des dessins pour les petits",
     keywords="enfant,bébé,maternelle,coloriages,colorier,couleurs,dessin,animaux,hors ligne,sans pub,calme",
-    promo="Un livre de coloriage tout doux pour les enfants de 2 à 6 ans. Appuyer, choisir une couleur, toucher. Sans pub, sans internet, sans données.",
-    short="Un coloriage tout doux pour les enfants de 2 à 6 ans. Hors ligne, sans pub.",
-    intro="Kolorowanki est un livre de coloriage tout doux pour les enfants de 2 à 6 ans.",
+    promo="Un livre de coloriage tout doux pour les enfants de 2 à 5 ans. Appuyer, choisir une couleur, toucher. Sans pub, sans internet, sans données.",
+    short="Un coloriage tout doux pour les enfants de 2 à 5 ans. Hors ligne, sans pub.",
+    intro="Kolorowanki est un livre de coloriage tout doux pour les enfants de 2 à 5 ans.",
     how="Garde un doigt sur le dessin et sept couleurs douces apparaissent tout autour. Touche-en une et cette partie du dessin se remplit. Une petite touche reprend la même couleur. Écarte deux doigts pour zoomer sur les petits détails, et annule si tu changes d'avis. Chaque page s'enregistre toute seule : un dessin peut attendre demain.",
     inside_title="CE QU'IL Y A DEDANS",
     inside=[
@@ -163,9 +164,9 @@ L["es"] = dict(
     name="Kolorowanki – Colorear",
     subtitle="Dibujos tranquilos para peques",
     keywords="niños,bebé,infantil,preescolar,pintar,colores,dibujos,animales,sin conexión,sin anuncios,calma",
-    promo="Un libro de colorear tranquilo para niños de 2 a 6 años. Mantén, elige un color suave y toca. Sin anuncios, sin internet y sin datos.",
-    short="Un libro de colorear tranquilo para niños de 2 a 6 años. Sin anuncios.",
-    intro="Kolorowanki es un libro de colorear tranquilo para niños de 2 a 6 años.",
+    promo="Un libro de colorear tranquilo para niños de 2 a 5 años. Mantén, elige un color suave y toca. Sin anuncios, sin internet y sin datos.",
+    short="Un libro de colorear tranquilo para niños de 2 a 5 años. Sin anuncios.",
+    intro="Kolorowanki es un libro de colorear tranquilo para niños de 2 a 5 años.",
     how="Mantén un dedo sobre el dibujo y aparecerán siete colores suaves alrededor. Toca uno y esa parte del dibujo se rellena. Un toque rápido vuelve a usar el mismo color. Con dos dedos puedes ampliar las partes pequeñas, y deshacer si cambias de idea. Cada página se guarda sola, así que un dibujo puede esperar a mañana.",
     inside_title="QUÉ HAY DENTRO",
     inside=[
@@ -190,9 +191,9 @@ L["it"] = dict(
     name="Kolorowanki – Da colorare",
     subtitle="Disegni dolci per i piccoli",
     keywords="bambini,bimbi,asilo,prescolare,colorare,colori,disegni,animali,offline,senza pubblicità,calma",
-    promo="Un album da colorare tranquillo per bambini dai 2 ai 6 anni. Tieni premuto, scegli un colore, tocca. Niente pubblicità, internet o dati.",
-    short="Un album da colorare tranquillo per bambini dai 2 ai 6 anni. Offline.",
-    intro="Kolorowanki è un album da colorare tranquillo per bambini dai 2 ai 6 anni.",
+    promo="Un album da colorare tranquillo per bambini dai 2 ai 5 anni. Tieni premuto, scegli un colore, tocca. Niente pubblicità, internet o dati.",
+    short="Un album da colorare tranquillo per bambini dai 2 ai 5 anni. Offline.",
+    intro="Kolorowanki è un album da colorare tranquillo per bambini dai 2 ai 5 anni.",
     how="Tieni un dito sul disegno e intorno compaiono sette colori delicati. Toccane uno e quella parte del disegno si riempie. Un tocco veloce usa di nuovo lo stesso colore. Con due dita puoi ingrandire i dettagli e annullare se cambi idea. Ogni pagina si salva da sola, così un disegno può aspettare domani.",
     inside_title="COSA C'È DENTRO",
     inside=[
@@ -217,9 +218,9 @@ L["pt-BR"] = dict(
     name="Kolorowanki – Colorir",
     subtitle="Desenhos calmos para crianças",
     keywords="criança,bebê,infantil,pré-escola,pintar,cores,desenhos,animais,offline,sem anúncios,calma",
-    promo="Um livro de colorir tranquilo para crianças de 2 a 6 anos. Segure, escolha uma cor suave e toque. Sem anúncios, internet ou coleta de dados.",
-    short="Um livro de colorir tranquilo para crianças de 2 a 6 anos. Offline.",
-    intro="Kolorowanki é um livro de colorir tranquilo para crianças de 2 a 6 anos.",
+    promo="Um livro de colorir tranquilo para crianças de 2 a 5 anos. Segure, escolha uma cor suave e toque. Sem anúncios, internet ou coleta de dados.",
+    short="Um livro de colorir tranquilo para crianças de 2 a 5 anos. Offline.",
+    intro="Kolorowanki é um livro de colorir tranquilo para crianças de 2 a 5 anos.",
     how="Segure um dedo no desenho e sete cores suaves aparecem ao redor. Toque em uma e aquela parte do desenho é preenchida. Um toque rápido usa a mesma cor de novo. Use dois dedos para ampliar os detalhes e desfaça se mudar de ideia. Cada página é salva sozinha, então um desenho pode esperar até amanhã.",
     inside_title="O QUE TEM DENTRO",
     inside=[
@@ -244,9 +245,9 @@ L["pt-PT"] = dict(
     L["pt-BR"],
     subtitle="Desenhos calmos para os miúdos",
     keywords="criança,bebé,infantil,pré-escolar,pintar,cores,desenhos,animais,offline,sem anúncios,calma",
-    promo="Um livro de colorir tranquilo para crianças dos 2 aos 6 anos. Segura, escolhe uma cor suave e toca. Sem anúncios, internet ou recolha de dados.",
-    short="Um livro de colorir tranquilo para crianças dos 2 aos 6 anos. Offline.",
-    intro="Kolorowanki é um livro de colorir tranquilo para crianças dos 2 aos 6 anos.",
+    promo="Um livro de colorir tranquilo para crianças dos 2 aos 5 anos. Segura, escolhe uma cor suave e toca. Sem anúncios, internet ou recolha de dados.",
+    short="Um livro de colorir tranquilo para crianças dos 2 aos 5 anos. Offline.",
+    intro="Kolorowanki é um livro de colorir tranquilo para crianças dos 2 aos 5 anos.",
     how="Segura um dedo no desenho e aparecem sete cores suaves à volta. Toca numa e essa parte do desenho fica preenchida. Um toque rápido usa a mesma cor outra vez. Usa dois dedos para ampliar os pormenores e desfaz se mudares de ideias. Cada página guarda-se sozinha, por isso um desenho pode esperar até amanhã.",
     calm="Sem cronómetro, sem pontos, sem sequências e sem prémios por jogar mais tempo. Nada pisca e nada é barulhento. Não há forma errada de colorir.",
     parents_title="PARA OS PAIS",
@@ -263,9 +264,9 @@ L["nl"] = dict(
     name="Kolorowanki – Kleurplaten",
     subtitle="Rustig kleuren voor peuters",
     keywords="kinderen,peuter,kleuter,kleurboek,kleuren,tekenen,schilderen,dieren,offline,geen reclame,rustig",
-    promo="Een rustig kleurboek voor kinderen van 2 tot 6 jaar. Vasthouden, een zachte kleur kiezen, tikken. Geen reclame, internet of gegevens.",
-    short="Een rustig kleurboek voor kinderen van 2 tot 6 jaar. Offline, geen reclame.",
-    intro="Kolorowanki is een rustig kleurboek voor kinderen van 2 tot 6 jaar.",
+    promo="Een rustig kleurboek voor kinderen van 2 tot 5 jaar. Vasthouden, een zachte kleur kiezen, tikken. Geen reclame, internet of gegevens.",
+    short="Een rustig kleurboek voor kinderen van 2 tot 5 jaar. Offline, geen reclame.",
+    intro="Kolorowanki is een rustig kleurboek voor kinderen van 2 tot 5 jaar.",
     how="Houd een vinger op de tekening en er verschijnen zeven zachte kleuren omheen. Tik er een aan en dat deel van de tekening kleurt in. Een snelle tik gebruikt dezelfde kleur opnieuw. Met twee vingers zoom je in op kleine stukjes, en je kunt alles ongedaan maken. Elke bladzijde wordt vanzelf bewaard, dus een tekening kan tot morgen wachten.",
     inside_title="WAT ZIT ERIN",
     inside=[
@@ -289,10 +290,10 @@ L["nl"] = dict(
 L["uk"] = dict(
     name="Kolorowanki – розмальовки",
     subtitle="Спокійне малювання для малят",
-    keywords="діти,малюк,садочок,малювати,кольори,тварини,офлайн",
-    promo="Спокійна розмальовка для дітей від 2 до 6 років. Потримай, вибери м'який колір, торкнись. Без реклами, інтернету й збору даних.",
-    short="Спокійна розмальовка для дітей від 2 до 6 років. Офлайн, без реклами.",
-    intro="Kolorowanki — спокійна розмальовка для дітей від 2 до 6 років.",
+    keywords="діти,малюк,садочок,малювати,кольори,тварини,офлайн,малюнки,дошкільнята,розфарбовка,без реклами,ігри",
+    promo="Спокійна розмальовка для дітей від 2 до 5 років. Потримай, вибери м'який колір, торкнись. Без реклами, інтернету й збору даних.",
+    short="Спокійна розмальовка для дітей від 2 до 5 років. Офлайн, без реклами.",
+    intro="Kolorowanki — спокійна розмальовка для дітей від 2 до 5 років.",
     how="Потримай пальчик на малюнку, і навколо з'явиться сім м'яких кольорів. Торкнися одного, і ця частина малюнка заповниться. Швидкий дотик знову бере той самий колір. Двома пальцями можна збільшити дрібні деталі, а якщо передумаєш — скасувати. Кожна сторінка зберігається сама, тож малюнок може почекати до завтра.",
     inside_title="ЩО ВСЕРЕДИНІ",
     inside=[
@@ -317,9 +318,9 @@ L["cs"] = dict(
     name="Kolorowanki – omalovánky",
     subtitle="Klidné vybarvování pro děti",
     keywords="děti,batole,školka,malování,barvy,kreslení,zvířátka,obrázky,offline,bez reklam,klidné",
-    promo="Klidné omalovánky pro děti od 2 do 6 let. Podržet, vybrat jemnou barvu, klepnout. Bez reklam, internetu a bez sběru dat.",
-    short="Klidné omalovánky pro děti od 2 do 6 let. Offline, bez reklam a triků.",
-    intro="Kolorowanki jsou klidné omalovánky pro děti od 2 do 6 let.",
+    promo="Klidné omalovánky pro děti od 2 do 5 let. Podržet, vybrat jemnou barvu, klepnout. Bez reklam, internetu a bez sběru dat.",
+    short="Klidné omalovánky pro děti od 2 do 5 let. Offline, bez reklam a triků.",
+    intro="Kolorowanki jsou klidné omalovánky pro děti od 2 do 5 let.",
     how="Podrž prst na obrázku a kolem se objeví sedm jemných barev. Klepni na jednu a ta část obrázku se vybarví. Rychlé klepnutí použije stejnou barvu znovu. Dvěma prsty přiblížíš malé kousky, a když si to rozmyslíš, vrátíš krok. Každá stránka se ukládá sama, takže obrázek může počkat do zítřka.",
     inside_title="CO JE UVNITŘ",
     inside=[
@@ -344,9 +345,9 @@ L["sk"] = dict(
     name="Kolorowanki – omaľovánky",
     subtitle="Pokojné vyfarbovanie pre deti",
     keywords="deti,batoľa,škôlka,maľovanie,farby,kreslenie,zvieratká,obrázky,offline,bez reklám,pokojné",
-    promo="Pokojné omaľovánky pre deti od 2 do 6 rokov. Podržať, vybrať jemnú farbu, ťuknúť. Bez reklám, internetu a bez zberu údajov.",
-    short="Pokojné omaľovánky pre deti od 2 do 6 rokov. Offline, bez reklám a trikov.",
-    intro="Kolorowanki sú pokojné omaľovánky pre deti od 2 do 6 rokov.",
+    promo="Pokojné omaľovánky pre deti od 2 do 5 rokov. Podržať, vybrať jemnú farbu, ťuknúť. Bez reklám, internetu a bez zberu údajov.",
+    short="Pokojné omaľovánky pre deti od 2 do 5 rokov. Offline, bez reklám a trikov.",
+    intro="Kolorowanki sú pokojné omaľovánky pre deti od 2 do 5 rokov.",
     how="Podrž prst na obrázku a okolo sa objaví sedem jemných farieb. Ťukni na jednu a tá časť obrázka sa vyfarbí. Rýchle ťuknutie použije rovnakú farbu znova. Dvoma prstami priblížiš malé kúsky, a keď si to rozmyslíš, vrátiš krok. Každá stránka sa ukladá sama, takže obrázok môže počkať do zajtra.",
     inside_title="ČO JE VNÚTRI",
     inside=[
@@ -371,9 +372,9 @@ L["sv"] = dict(
     name="Kolorowanki – Målarbok",
     subtitle="Lugn färgläggning för små",
     keywords="barn,småbarn,förskola,måla,färger,färglägga,rita,djur,offline,ingen reklam,lugn",
-    promo="En lugn målarbok för barn mellan 2 och 6 år. Håll, välj en mjuk färg, tryck. Ingen reklam, inget internet och ingen datainsamling.",
-    short="En lugn målarbok för barn mellan 2 och 6 år. Offline, ingen reklam.",
-    intro="Kolorowanki är en lugn målarbok för barn mellan 2 och 6 år.",
+    promo="En lugn målarbok för barn mellan 2 och 5 år. Håll, välj en mjuk färg, tryck. Ingen reklam, inget internet och ingen datainsamling.",
+    short="En lugn målarbok för barn mellan 2 och 5 år. Offline, ingen reklam.",
+    intro="Kolorowanki är en lugn målarbok för barn mellan 2 och 5 år.",
     how="Håll ett finger på bilden så dyker sju mjuka färger upp runt den. Tryck på en så fylls den delen av bilden. Ett snabbt tryck tar samma färg igen. Nyp med två fingrar för att zooma in på små delar, och ångra om du ändrar dig. Varje sida sparas av sig själv, så en bild kan vänta till i morgon.",
     inside_title="DET HÄR FINNS",
     inside=[
@@ -398,9 +399,9 @@ L["ro"] = dict(
     name="Kolorowanki – De colorat",
     subtitle="Desene liniștite pentru copii",
     keywords="copii,bebe,grădiniță,preșcolar,pictură,culori,desen,animale,offline,fără reclame,calm",
-    promo="O carte de colorat liniștită pentru copii între 2 și 6 ani. Ține apăsat, alege o culoare blândă, atinge. Fără reclame, internet sau date.",
-    short="O carte de colorat liniștită pentru copii între 2 și 6 ani. Fără reclame.",
-    intro="Kolorowanki este o carte de colorat liniștită pentru copii între 2 și 6 ani.",
+    promo="O carte de colorat liniștită pentru copii între 2 și 5 ani. Ține apăsat, alege o culoare blândă, atinge. Fără reclame, internet sau date.",
+    short="O carte de colorat liniștită pentru copii între 2 și 5 ani. Fără reclame.",
+    intro="Kolorowanki este o carte de colorat liniștită pentru copii între 2 și 5 ani.",
     how="Ține un deget pe desen și în jur apar șapte culori blânde. Atinge una și acea parte a desenului se umple. O atingere scurtă folosește din nou aceeași culoare. Cu două degete poți mări detaliile mici și poți anula dacă te răzgândești. Fiecare pagină se salvează singură, așa că un desen poate aștepta până mâine.",
     inside_title="CE GĂSIȚI ÎNĂUNTRU",
     inside=[
@@ -425,9 +426,9 @@ L["hu"] = dict(
     name="Kolorowanki – Kifestő",
     subtitle="Nyugodt színezés kicsiknek",
     keywords="gyerek,kisgyerek,ovis,óvoda,festés,színek,rajzolás,állatok,offline,reklám nélkül,nyugodt",
-    promo="Nyugodt kifestő 2–6 éves gyerekeknek. Tartsd, válassz egy lágy színt, koppints. Nincs reklám, internet és adatgyűjtés.",
-    short="Nyugodt kifestő 2–6 éves gyerekeknek. Offline, reklám és trükkök nélkül.",
-    intro="A Kolorowanki nyugodt kifestő 2–6 éves gyerekeknek.",
+    promo="Nyugodt kifestő 2–5 éves gyerekeknek. Tartsd, válassz egy lágy színt, koppints. Nincs reklám, internet és adatgyűjtés.",
+    short="Nyugodt kifestő 2–5 éves gyerekeknek. Offline, reklám és trükkök nélkül.",
+    intro="A Kolorowanki nyugodt kifestő 2–5 éves gyerekeknek.",
     how="Tartsd az ujjad a képen, és körülötte megjelenik hét lágy szín. Koppints egyre, és a kép az a része kiszíneződik. Egy gyors koppintás újra ugyanazt a színt használja. Két ujjal ránagyíthatsz az apró részekre, és visszavonhatod, ha meggondolod magad. Minden oldal magától mentődik, így egy kép várhat holnapig.",
     inside_title="MI VAN BENNE",
     inside=[
@@ -452,9 +453,9 @@ L["tr"] = dict(
     name="Kolorowanki – Boyama",
     subtitle="Küçükler için sakin boyama",
     keywords="çocuk,bebek,okul öncesi,anaokulu,boya,renkler,çizim,hayvanlar,çevrimdışı,reklamsız,sakin",
-    promo="2-6 yaş arası çocuklar için sakin bir boyama kitabı. Basılı tut, yumuşak bir renk seç, dokun. Reklam, internet ve veri toplama yok.",
-    short="2-6 yaş arası çocuklar için sakin bir boyama kitabı. Çevrimdışı, reklamsız.",
-    intro="Kolorowanki, 2-6 yaş arası çocuklar için sakin bir boyama kitabıdır.",
+    promo="2-5 yaş arası çocuklar için sakin bir boyama kitabı. Basılı tut, yumuşak bir renk seç, dokun. Reklam, internet ve veri toplama yok.",
+    short="2-5 yaş arası çocuklar için sakin bir boyama kitabı. Çevrimdışı, reklamsız.",
+    intro="Kolorowanki, 2-5 yaş arası çocuklar için sakin bir boyama kitabıdır.",
     how="Parmağını resmin üzerinde tut, etrafında yedi yumuşak renk belirsin. Birine dokun, resmin o bölümü boyansın. Hızlı bir dokunuş aynı rengi yeniden kullanır. İki parmakla küçük yerleri yakınlaştırabilir, fikrini değiştirirsen geri alabilirsin. Her sayfa kendiliğinden kaydedilir; bir resim yarını bekleyebilir.",
     inside_title="İÇİNDE NELER VAR",
     inside=[
@@ -477,11 +478,11 @@ L["tr"] = dict(
 
 L["ja"] = dict(
     name="Kolorowanki – やさしいぬりえ",
-    subtitle="2〜6歳向けのおだやかなぬりえ",
+    subtitle="2〜5歳向けのおだやかなぬりえ",
     keywords="子供,幼児,知育,保育園,幼稚園,お絵かき,色,動物,オフライン,広告なし",
-    promo="2〜6歳の子どものための、おだやかなぬりえ。指で押さえて、やさしい色をえらんで、タップ。広告・インターネット接続・データ収集はありません。",
-    short="2〜6歳向けのおだやかなぬりえ。オフライン、広告なし。",
-    intro="Kolorowanki は、2〜6歳の子どものための、おだやかなぬりえアプリです。",
+    promo="2〜5歳の子どものための、おだやかなぬりえ。指で押さえて、やさしい色をえらんで、タップ。広告・インターネット接続・データ収集はありません。",
+    short="2〜5歳向けのおだやかなぬりえ。オフライン、広告なし。",
+    intro="Kolorowanki は、2〜5歳の子どものための、おだやかなぬりえアプリです。",
     how="絵の上で指を押したままにすると、まわりに7つのやさしい色があらわれます。色をタップすると、その部分がぬられます。すばやくタップすると同じ色をもう一度使えます。2本の指で細かいところを拡大でき、気が変わったら元に戻せます。どのページも自動で保存されるので、続きはまた明日でも大丈夫です。",
     inside_title="なかみ",
     inside=[
@@ -506,9 +507,9 @@ L["zh"] = dict(
     name="Kolorowanki – 安静涂色",
     subtitle="给小朋友的温柔涂色书",
     keywords="儿童,幼儿,宝宝,早教,幼儿园,画画,填色,颜色,动物,离线,无广告",
-    promo="一本给 2 到 6 岁孩子的安静涂色书。按住、选一种柔和的颜色、点一下。没有广告，不用联网，不收集任何数据。",
-    short="给 2 到 6 岁孩子的安静涂色书。离线使用，没有广告。",
-    intro="Kolorowanki 是一本给 2 到 6 岁孩子的安静涂色书。",
+    promo="一本给 2 到 5 岁孩子的安静涂色书。按住、选一种柔和的颜色、点一下。没有广告，不用联网，不收集任何数据。",
+    short="给 2 到 5 岁孩子的安静涂色书。离线使用，没有广告。",
+    intro="Kolorowanki 是一本给 2 到 5 岁孩子的安静涂色书。",
     how="用手指按住图画，周围会出现七种柔和的颜色。点一种颜色，那一块就会被涂满。轻点一下会再次使用同一种颜色。两根手指可以放大细小的地方，改变主意时可以撤销。每一页都会自动保存，一幅画可以留到明天再画。",
     inside_title="里面有什么",
     inside=[
@@ -547,7 +548,7 @@ def description(c):
     parts = [c["intro"], c["how"], c["inside_title"] + "\n" + "\n".join("• " + x for x in c["inside"]),
              c["calm_title"] + "\n" + c["calm"],
              c["parents_title"] + "\n" + "\n".join("• " + x for x in c["parents"]),
-             c["credit"] + "\n" + REPO_LINE]
+             c["credit"] + "\n" + c.get("repo_line", REPO_LINE)]
     return "\n\n".join(parts)
 
 
@@ -555,7 +556,7 @@ def check(locale, c):
     problems = []
     if len(c["name"]) > 30: problems.append(f"name {len(c['name'])}")
     if len(c["subtitle"]) > 30: problems.append(f"subtitle {len(c['subtitle'])}")
-    if len(c["keywords"].encode()) > 100: problems.append(f"keywords {len(c['keywords'].encode())}B")
+    if len(c["keywords"]) > 100: problems.append(f"keywords {len(c['keywords'])}")  # App Store counts characters, not bytes
     if len(c["promo"]) > 170: problems.append(f"promo {len(c['promo'])}")
     if len(c["short"]) > 80: problems.append(f"short {len(c['short'])}")
     if len(description(c)) > 4000: problems.append("description")
@@ -578,7 +579,7 @@ ADVISORY = {
 REVIEW_NOTES = """SCREEN RECORDING (attached): physical iPhone, latest iOS, from app launch: tutorial, colouring, gate, grown-ups area, language, save, share.
 
 PURPOSE AND AUDIENCE
-A calm first colouring book for children aged 2-6: big simple pictures, one tap fills a space, no reading, no time pressure, no failure. Made for Kids (5 and under). No in-app purchases, ads, accounts or data collection, and the app makes no network requests. The only permission prompt is iOS add-only Photos access, shown once, the first time "Save picture" is tapped.
+A calm first colouring book for children aged 2-5: big simple pictures, one tap fills a space, no reading, no time pressure, no failure. Made for Kids (5 and under). No in-app purchases, ads, accounts or data collection, and the app makes no network requests. The only permission prompt is iOS add-only Photos access, shown once, the first time "Save picture" is tapped.
 
 NO LOGIN NEEDED
 On first launch a short interactive tutorial opens: Edyta the sheep (a drawn character with a pre-recorded synthetic voice bundled in the app) asks the child to tap a colour, tap the apple, hold the leaf, colour the background and tap undo. "Skip" closes it; the "?" button on the home screen opens it again. The home screen shows four large cards (one big picture / a few friends / a little scene / a busy page). Tap a card, then a picture.

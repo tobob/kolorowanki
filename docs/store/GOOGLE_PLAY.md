@@ -18,12 +18,12 @@ Kolorowanki – Calm Coloring
 
 **Short description** (70/80)
 ```
-A calm coloring book for kids aged 2 to 6. Offline, no ads, no tricks.
+A calm coloring book for kids aged 2 to 5. Offline, no ads, no tricks.
 ```
 
 **Full description** (1287/4000)
 ```
-Kolorowanki is a calm coloring book for children aged 2 to 6.
+Kolorowanki is a calm coloring book for children aged 2 to 5.
 
 Hold a finger on the picture and a ring of seven soft colors appears. Tap one and that part of the picture fills with color. A quick tap uses the same color again. Pinch to zoom in on small parts, and undo if you change your mind. Every page saves by itself, so a picture can wait for tomorrow.
 
@@ -55,12 +55,12 @@ Kolorowanki – dla maluchów
 
 **Short description** (78/80)
 ```
-Spokojna kolorowanka dla dzieci od 2 do 6 lat. Offline, bez reklam i sztuczek.
+Spokojna kolorowanka dla dzieci od 2 do 5 lat. Offline, bez reklam i sztuczek.
 ```
 
-**Full description** (1412/4000)
+**Full description** (1422/4000)
 ```
-Kolorowanki to spokojna kolorowanka dla dzieci w wieku od 2 do 6 lat.
+Kolorowanki to spokojna kolorowanka dla dzieci w wieku od 2 do 5 lat.
 
 Przytrzymaj palec na obrazku, a dookoła pojawi się siedem miękkich kolorów. Stuknij w jeden, a ta część obrazka się wypełni. Szybkie stuknięcie używa znowu tego samego koloru. Dwoma palcami możesz powiększyć małe fragmenty, a jeśli się rozmyślisz, cofnąć ruch. Każda strona zapisuje się sama, więc obrazek może poczekać do jutra.
 
@@ -80,7 +80,7 @@ DLA RODZICÓW
 • Gotowy obrazek można jednym stuknięciem zapisać w Zdjęciach. Udostępnianie jest za bramką rodzicielską. Aplikacja tylko dodaje obrazki i nigdy nie czyta biblioteki zdjęć.
 
 Obrazki pochodzą z Pastelek, darmowej biblioteki łagodnych ilustracji dla małych dzieci.
-Kolorowanki is open source: github.com/tobob/kolorowanki
+Kolorowanki to aplikacja open source: github.com/tobob/kolorowanki
 ```
 
 ## de-DE
@@ -92,12 +92,12 @@ Kolorowanki – Ausmalbilder
 
 **Short description** (77/80)
 ```
-Ein ruhiges Malbuch für Kinder von 2 bis 6. Offline, ohne Werbung und Tricks.
+Ein ruhiges Malbuch für Kinder von 2 bis 5. Offline, ohne Werbung und Tricks.
 ```
 
 **Full description** (1454/4000)
 ```
-Kolorowanki ist ein ruhiges Malbuch für Kinder von 2 bis 6 Jahren.
+Kolorowanki ist ein ruhiges Malbuch für Kinder von 2 bis 5 Jahren.
 
 Halte einen Finger auf das Bild, und rundherum erscheinen sieben sanfte Farben. Tippe eine an, und dieser Teil des Bildes wird ausgemalt. Ein kurzes Tippen nimmt wieder dieselbe Farbe. Mit zwei Fingern vergrößerst du kleine Stellen, und du kannst jeden Schritt rückgängig machen. Jede Seite speichert sich von selbst, so kann ein Bild bis morgen warten.
 
@@ -129,12 +129,12 @@ Kolorowanki – Coloriage doux
 
 **Short description** (75/80)
 ```
-Un coloriage tout doux pour les enfants de 2 à 6 ans. Hors ligne, sans pub.
+Un coloriage tout doux pour les enfants de 2 à 5 ans. Hors ligne, sans pub.
 ```
 
 **Full description** (1531/4000)
 ```
-Kolorowanki est un livre de coloriage tout doux pour les enfants de 2 à 6 ans.
+Kolorowanki est un livre de coloriage tout doux pour les enfants de 2 à 5 ans.
 
 Garde un doigt sur le dessin et sept couleurs douces apparaissent tout autour. Touche-en une et cette partie du dessin se remplit. Une petite touche reprend la même couleur. Écarte deux doigts pour zoomer sur les petits détails, et annule si tu changes d'avis. Chaque page s'enregistre toute seule : un dessin peut attendre demain.
 
@@ -166,12 +166,12 @@ Kolorowanki – Colorear
 
 **Short description** (70/80)
 ```
-Un libro de colorear tranquilo para niños de 2 a 6 años. Sin anuncios.
+Un libro de colorear tranquilo para niños de 2 a 5 años. Sin anuncios.
 ```
 
 **Full description** (1414/4000)
 ```
-Kolorowanki es un libro de colorear tranquilo para niños de 2 a 6 años.
+Kolorowanki es un libro de colorear tranquilo para niños de 2 a 5 años.
 
 Mantén un dedo sobre el dibujo y aparecerán siete colores suaves alrededor. Toca uno y esa parte del dibujo se rellena. Un toque rápido vuelve a usar el mismo color. Con dos dedos puedes ampliar las partes pequeñas, y deshacer si cambias de idea. Cada página se guarda sola, así que un dibujo puede esperar a mañana.
 
@@ -203,12 +203,12 @@ Kolorowanki – Da colorare
 
 **Short description** (69/80)
 ```
-Un album da colorare tranquillo per bambini dai 2 ai 6 anni. Offline.
+Un album da colorare tranquillo per bambini dai 2 ai 5 anni. Offline.
 ```
 
 **Full description** (1407/4000)
 ```
-Kolorowanki è un album da colorare tranquillo per bambini dai 2 ai 6 anni.
+Kolorowanki è un album da colorare tranquillo per bambini dai 2 ai 5 anni.
 
 Tieni un dito sul disegno e intorno compaiono sette colori delicati. Toccane uno e quella parte del disegno si riempie. Un tocco veloce usa di nuovo lo stesso colore. Con due dita puoi ingrandire i dettagli e annullare se cambi idea. Ogni pagina si salva da sola, così un disegno può aspettare domani.
 
@@ -240,12 +240,12 @@ Kolorowanki – Colorir
 
 **Short description** (67/80)
 ```
-Um livro de colorir tranquilo para crianças de 2 a 6 anos. Offline.
+Um livro de colorir tranquilo para crianças de 2 a 5 anos. Offline.
 ```
 
 **Full description** (1405/4000)
 ```
-Kolorowanki é um livro de colorir tranquilo para crianças de 2 a 6 anos.
+Kolorowanki é um livro de colorir tranquilo para crianças de 2 a 5 anos.
 
 Segure um dedo no desenho e sete cores suaves aparecem ao redor. Toque em uma e aquela parte do desenho é preenchida. Um toque rápido usa a mesma cor de novo. Use dois dedos para ampliar os detalhes e desfaça se mudar de ideia. Cada página é salva sozinha, então um desenho pode esperar até amanhã.
 
@@ -277,12 +277,12 @@ Kolorowanki – Colorir
 
 **Short description** (70/80)
 ```
-Um livro de colorir tranquilo para crianças dos 2 aos 6 anos. Offline.
+Um livro de colorir tranquilo para crianças dos 2 aos 5 anos. Offline.
 ```
 
 **Full description** (1432/4000)
 ```
-Kolorowanki é um livro de colorir tranquilo para crianças dos 2 aos 6 anos.
+Kolorowanki é um livro de colorir tranquilo para crianças dos 2 aos 5 anos.
 
 Segura um dedo no desenho e aparecem sete cores suaves à volta. Toca numa e essa parte do desenho fica preenchida. Um toque rápido usa a mesma cor outra vez. Usa dois dedos para ampliar os pormenores e desfaz se mudares de ideias. Cada página guarda-se sozinha, por isso um desenho pode esperar até amanhã.
 
@@ -314,12 +314,12 @@ Kolorowanki – Kleurplaten
 
 **Short description** (75/80)
 ```
-Een rustig kleurboek voor kinderen van 2 tot 6 jaar. Offline, geen reclame.
+Een rustig kleurboek voor kinderen van 2 tot 5 jaar. Offline, geen reclame.
 ```
 
 **Full description** (1407/4000)
 ```
-Kolorowanki is een rustig kleurboek voor kinderen van 2 tot 6 jaar.
+Kolorowanki is een rustig kleurboek voor kinderen van 2 tot 5 jaar.
 
 Houd een vinger op de tekening en er verschijnen zeven zachte kleuren omheen. Tik er een aan en dat deel van de tekening kleurt in. Een snelle tik gebruikt dezelfde kleur opnieuw. Met twee vingers zoom je in op kleine stukjes, en je kunt alles ongedaan maken. Elke bladzijde wordt vanzelf bewaard, dus een tekening kan tot morgen wachten.
 
@@ -351,12 +351,12 @@ Kolorowanki – розмальовки
 
 **Short description** (69/80)
 ```
-Спокійна розмальовка для дітей від 2 до 6 років. Офлайн, без реклами.
+Спокійна розмальовка для дітей від 2 до 5 років. Офлайн, без реклами.
 ```
 
 **Full description** (1332/4000)
 ```
-Kolorowanki — спокійна розмальовка для дітей від 2 до 6 років.
+Kolorowanki — спокійна розмальовка для дітей від 2 до 5 років.
 
 Потримай пальчик на малюнку, і навколо з'явиться сім м'яких кольорів. Торкнися одного, і ця частина малюнка заповниться. Швидкий дотик знову бере той самий колір. Двома пальцями можна збільшити дрібні деталі, а якщо передумаєш — скасувати. Кожна сторінка зберігається сама, тож малюнок може почекати до завтра.
 
@@ -388,12 +388,12 @@ Kolorowanki – omalovánky
 
 **Short description** (70/80)
 ```
-Klidné omalovánky pro děti od 2 do 6 let. Offline, bez reklam a triků.
+Klidné omalovánky pro děti od 2 do 5 let. Offline, bez reklam a triků.
 ```
 
 **Full description** (1246/4000)
 ```
-Kolorowanki jsou klidné omalovánky pro děti od 2 do 6 let.
+Kolorowanki jsou klidné omalovánky pro děti od 2 do 5 let.
 
 Podrž prst na obrázku a kolem se objeví sedm jemných barev. Klepni na jednu a ta část obrázku se vybarví. Rychlé klepnutí použije stejnou barvu znovu. Dvěma prsty přiblížíš malé kousky, a když si to rozmyslíš, vrátíš krok. Každá stránka se ukládá sama, takže obrázek může počkat do zítřka.
 
@@ -425,12 +425,12 @@ Kolorowanki – omaľovánky
 
 **Short description** (74/80)
 ```
-Pokojné omaľovánky pre deti od 2 do 6 rokov. Offline, bez reklám a trikov.
+Pokojné omaľovánky pre deti od 2 do 5 rokov. Offline, bez reklám a trikov.
 ```
 
 **Full description** (1279/4000)
 ```
-Kolorowanki sú pokojné omaľovánky pre deti od 2 do 6 rokov.
+Kolorowanki sú pokojné omaľovánky pre deti od 2 do 5 rokov.
 
 Podrž prst na obrázku a okolo sa objaví sedem jemných farieb. Ťukni na jednu a tá časť obrázka sa vyfarbí. Rýchle ťuknutie použije rovnakú farbu znova. Dvoma prstami priblížiš malé kúsky, a keď si to rozmyslíš, vrátiš krok. Každá stránka sa ukladá sama, takže obrázok môže počkať do zajtra.
 
@@ -462,12 +462,12 @@ Kolorowanki – Målarbok
 
 **Short description** (67/80)
 ```
-En lugn målarbok för barn mellan 2 och 6 år. Offline, ingen reklam.
+En lugn målarbok för barn mellan 2 och 5 år. Offline, ingen reklam.
 ```
 
 **Full description** (1307/4000)
 ```
-Kolorowanki är en lugn målarbok för barn mellan 2 och 6 år.
+Kolorowanki är en lugn målarbok för barn mellan 2 och 5 år.
 
 Håll ett finger på bilden så dyker sju mjuka färger upp runt den. Tryck på en så fylls den delen av bilden. Ett snabbt tryck tar samma färg igen. Nyp med två fingrar för att zooma in på små delar, och ångra om du ändrar dig. Varje sida sparas av sig själv, så en bild kan vänta till i morgon.
 
@@ -499,12 +499,12 @@ Kolorowanki – De colorat
 
 **Short description** (73/80)
 ```
-O carte de colorat liniștită pentru copii între 2 și 6 ani. Fără reclame.
+O carte de colorat liniștită pentru copii între 2 și 5 ani. Fără reclame.
 ```
 
 **Full description** (1418/4000)
 ```
-Kolorowanki este o carte de colorat liniștită pentru copii între 2 și 6 ani.
+Kolorowanki este o carte de colorat liniștită pentru copii între 2 și 5 ani.
 
 Ține un deget pe desen și în jur apar șapte culori blânde. Atinge una și acea parte a desenului se umple. O atingere scurtă folosește din nou aceeași culoare. Cu două degete poți mări detaliile mici și poți anula dacă te răzgândești. Fiecare pagină se salvează singură, așa că un desen poate aștepta până mâine.
 
@@ -536,12 +536,12 @@ Kolorowanki – Kifestő
 
 **Short description** (72/80)
 ```
-Nyugodt kifestő 2–6 éves gyerekeknek. Offline, reklám és trükkök nélkül.
+Nyugodt kifestő 2–5 éves gyerekeknek. Offline, reklám és trükkök nélkül.
 ```
 
 **Full description** (1357/4000)
 ```
-A Kolorowanki nyugodt kifestő 2–6 éves gyerekeknek.
+A Kolorowanki nyugodt kifestő 2–5 éves gyerekeknek.
 
 Tartsd az ujjad a képen, és körülötte megjelenik hét lágy szín. Koppints egyre, és a kép az a része kiszíneződik. Egy gyors koppintás újra ugyanazt a színt használja. Két ujjal ránagyíthatsz az apró részekre, és visszavonhatod, ha meggondolod magad. Minden oldal magától mentődik, így egy kép várhat holnapig.
 
@@ -573,12 +573,12 @@ Kolorowanki – Boyama
 
 **Short description** (75/80)
 ```
-2-6 yaş arası çocuklar için sakin bir boyama kitabı. Çevrimdışı, reklamsız.
+2-5 yaş arası çocuklar için sakin bir boyama kitabı. Çevrimdışı, reklamsız.
 ```
 
 **Full description** (1392/4000)
 ```
-Kolorowanki, 2-6 yaş arası çocuklar için sakin bir boyama kitabıdır.
+Kolorowanki, 2-5 yaş arası çocuklar için sakin bir boyama kitabıdır.
 
 Parmağını resmin üzerinde tut, etrafında yedi yumuşak renk belirsin. Birine dokun, resmin o bölümü boyansın. Hızlı bir dokunuş aynı rengi yeniden kullanır. İki parmakla küçük yerleri yakınlaştırabilir, fikrini değiştirirsen geri alabilirsin. Her sayfa kendiliğinden kaydedilir; bir resim yarını bekleyebilir.
 
@@ -610,12 +610,12 @@ Kolorowanki – やさしいぬりえ
 
 **Short description** (27/80)
 ```
-2〜6歳向けのおだやかなぬりえ。オフライン、広告なし。
+2〜5歳向けのおだやかなぬりえ。オフライン、広告なし。
 ```
 
 **Full description** (727/4000)
 ```
-Kolorowanki は、2〜6歳の子どものための、おだやかなぬりえアプリです。
+Kolorowanki は、2〜5歳の子どものための、おだやかなぬりえアプリです。
 
 絵の上で指を押したままにすると、まわりに7つのやさしい色があらわれます。色をタップすると、その部分がぬられます。すばやくタップすると同じ色をもう一度使えます。2本の指で細かいところを拡大でき、気が変わったら元に戻せます。どのページも自動で保存されるので、続きはまた明日でも大丈夫です。
 
@@ -647,12 +647,12 @@ Kolorowanki – 安静涂色
 
 **Short description** (28/80)
 ```
-给 2 到 6 岁孩子的安静涂色书。离线使用，没有广告。
+给 2 到 5 岁孩子的安静涂色书。离线使用，没有广告。
 ```
 
 **Full description** (513/4000)
 ```
-Kolorowanki 是一本给 2 到 6 岁孩子的安静涂色书。
+Kolorowanki 是一本给 2 到 5 岁孩子的安静涂色书。
 
 用手指按住图画，周围会出现七种柔和的颜色。点一种颜色，那一块就会被涂满。轻点一下会再次使用同一种颜色。两根手指可以放大细小的地方，改变主意时可以撤销。每一页都会自动保存，一幅画可以留到明天再画。
 

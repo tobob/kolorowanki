@@ -1,6 +1,6 @@
 # Kolorowanki — architecture
 
-Gentle colouring pages for children 2–6, drawn from the Pastelki picture library
+Gentle colouring pages for children 2–5, drawn from the Pastelki picture library
 (https://pastelki.club, MIT). Offline, no accounts, no ads, no data leaves the device.
 Must pass the Pastelki manifest (https://pastelki.club/en/about#manifest).
 
