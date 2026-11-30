@@ -6,7 +6,7 @@ import { Pressable, ScrollView, StyleSheet, Switch, View } from 'react-native';
 
 import { useMusic } from '@/audio/music';
 import { AppText } from '@/components/app-text';
-import { AskCard, RateCard } from '@/components/feedback';
+import { AskCard, MoreCard, RateCard } from '@/components/feedback';
 import { CheckIcon } from '@/components/icons';
 import { ParentalGate } from '@/components/parental-gate';
 import { Screen } from '@/components/screen';
@@ -81,6 +81,7 @@ export default function GrownUps() {
             </AppText>
           </Card>
           <RateCard />
+          <MoreCard />
         </ScrollView>
       )}
     </Screen>

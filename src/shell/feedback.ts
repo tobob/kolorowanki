@@ -11,7 +11,7 @@ import Storage from 'expo-sqlite/kv-store';
 import * as StoreReview from 'expo-store-review';
 import { Linking, Platform } from 'react-native';
 
-import { FEEDBACK_DEFAULTS, feedbackUrl, onVisit, type Answer, type FeedbackState } from './feedback-logic';
+import { FEEDBACK_DEFAULTS, feedbackUrl, onVisit, PASUJKI_APP_STORE_URL, siteUrl, YOUTUBE_URL, type Answer, type FeedbackState } from './feedback-logic';
 
 export const APP_STORE_ID = '6836427478';
 const ANDROID_PACKAGE = 'com.tobob.kolorowanki';
@@ -96,3 +96,8 @@ export async function askForRating() {
   }
   await openStoreReviewPage();
 }
+
+/** Links to the rest of Pastelki, opened outside the app (grown-ups' area only). */
+export const openYoutube = () => openFirst([YOUTUBE_URL]);
+export const openSite = (lang: string) => openFirst([siteUrl(lang)]);
+export const openPasujki = () => openFirst([PASUJKI_APP_STORE_URL]);

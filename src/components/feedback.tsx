@@ -18,7 +18,7 @@ import { AppText } from '@/components/app-text';
 import { SoftButton } from '@/components/soft-button';
 import { RADIUS, TONE } from '@/constants/ui';
 import { useLang, useT } from '@/i18n';
-import { askForRating, openFeedbackPage, openStoreReviewPage, saveAnswer } from '@/shell/feedback';
+import { askForRating, openFeedbackPage, openPasujki, openSite, openStoreReviewPage, openYoutube, saveAnswer } from '@/shell/feedback';
 
 const ANDROID = Platform.OS === 'android';
 
@@ -88,6 +88,21 @@ export function RateCard() {
       <Wide label={t(ANDROID ? 'feedback.rate.android' : 'feedback.rate.ios')} onPress={openStoreReviewPage} />
       <Wide label={t('feedback.open')} onPress={() => openFeedbackPage(lang, null)} />
       <AppText style={styles.muted}>{t('feedback.note')}</AppText>
+    </View>
+  );
+}
+
+/** "More from Pastelki": YouTube channel, the site and (iOS only: no Google Play listing yet) our other app, Pasujki. */
+export function MoreCard() {
+  const t = useT();
+  const lang = useLang();
+  return (
+    <View style={styles.card}>
+      <AppText style={styles.h2}>{t('more.title')}</AppText>
+      {ANDROID ? null : <Wide label={t('more.pasujki')} onPress={openPasujki} />}
+      <Wide label={t('more.youtube')} onPress={openYoutube} />
+      <Wide label={t('more.site')} onPress={() => openSite(lang)} />
+      <AppText style={styles.muted}>{t('more.note')}</AppText>
     </View>
   );
 }

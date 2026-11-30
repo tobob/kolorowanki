@@ -96,6 +96,11 @@ const strings = {
   "feedback.rate.android": "Rate Kolorowanki on Google Play",
   "feedback.open": "Send us feedback",
   "feedback.note": "Both open outside the app: the store, or a short form on pastelki.club in your browser. The app itself sends nothing.",
+  "more.title": "More from Pastelki",
+  "more.youtube": "Cartoons on YouTube",
+  "more.site": "pastelki.club: pictures and printables",
+  "more.pasujki": "Pasujki, a matching game for ages 2–5 (App Store)",
+  "more.note": "The links open in your browser or the store, outside the app. The app itself sends nothing.",
   "feedback.askTitle": "Do you like Kolorowanki?",
   "feedback.askYes": "Yes",
   "feedback.askNo": "Not really",
@@ -105,7 +110,7 @@ const strings = {
   "feedback.better": "Tell us what could be better",
   "feedback.rateSmall.ios": "Rate on the App Store",
   "feedback.rateSmall.android": "Rate on Google Play",
-  "privacy.feedback": "At the bottom of this area, “Rate Kolorowanki” opens the app store and “Send us feedback” opens a short form on pastelki.club in your browser. The app itself sends nothing: the app version, system and language are only added to that link, so the form knows which app it is about.",
+  "privacy.feedback": "At the bottom of this area, “Rate Kolorowanki” opens the app store and “Send us feedback” opens a short form on pastelki.club in your browser. The app itself sends nothing: the app version, system and language are only added to that link, so the form knows which app it is about. The same area also has plain links to our YouTube channel, to pastelki.club and to our other app, Pasujki; they open outside the app, and the app itself sends nothing.",
 };
 
 export type Key = keyof typeof strings;

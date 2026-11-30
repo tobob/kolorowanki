@@ -62,3 +62,14 @@ export function feedbackUrl(p: { lang: string; version: string; build: string; p
     .join('&');
   return `https://pastelki.club/${lang}/feedback?${query}`;
 }
+
+/** Grown-ups' links to the rest of Pastelki (behind the parental gate): YouTube channel, the site, the other app. */
+export const YOUTUBE_URL = 'https://www.youtube.com/@pastelki-maluchy';
+/** Pasujki is in the App Store (iOS only; there is no Google Play listing). */
+export const PASUJKI_APP_STORE_URL = 'https://apps.apple.com/app/id6835474239';
+
+/** pastelki.club in the UI language (English when the site has none); only the plain utm_source says where it came from. */
+export function siteUrl(lang: string): string {
+  const l = (SITE_LANGS as readonly string[]).includes(lang) ? lang : 'en';
+  return `https://pastelki.club/${l}/?utm_source=kolorowanki`;
+}
