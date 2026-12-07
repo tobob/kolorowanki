@@ -162,6 +162,29 @@
       "tr": "Yetişkinler bölümünden artık bize görüş gönderebilir veya uygulamayı değerlendirebilirsiniz. İkisi de ebeveyn kilidinin arkasındadır ve uygulamanın kendisi hâlâ hiçbir şey göndermez.",
       "ja": "保護者向けのページから、ご意見を送ったりアプリを評価したりできるようになりました。どちらも保護者向けのロックの先にあり、アプリ自体は引き続き何も送信しません。",
       "zh-Hans": "现在可以在家长区给我们反馈或为应用评分。两者都在家长验证之后，应用本身仍然不发送任何内容。"
+    },
+    "1.0.8": {
+      "en-US": "Refreshed pictures and small improvements.",
+      "en-GB": "Refreshed pictures and small improvements.",
+      "pl": "Odświeżone obrazki i drobne ulepszenia.",
+      "de-DE": "Aufgefrischte Bilder und kleine Verbesserungen.",
+      "fr-FR": "Des images rafraîchies et de petites améliorations.",
+      "fr-CA": "Des images rafraîchies et de petites améliorations.",
+      "es-ES": "Imágenes renovadas y pequeñas mejoras.",
+      "es-MX": "Imágenes renovadas y pequeñas mejoras.",
+      "it": "Immagini rinnovate e piccoli miglioramenti.",
+      "pt-BR": "Imagens renovadas e pequenas melhorias.",
+      "pt-PT": "Imagens renovadas e pequenas melhorias.",
+      "nl-NL": "Opgefriste plaatjes en kleine verbeteringen.",
+      "uk": "Оновлені малюнки та невеликі покращення.",
+      "cs": "Osvěžené obrázky a drobná vylepšení.",
+      "sk": "Osviežené obrázky a drobné vylepšenia.",
+      "sv": "Uppfräschade bilder och små förbättringar.",
+      "ro": "Imagini împrospătate și mici îmbunătățiri.",
+      "hu": "Felfrissített képek és apró fejlesztések.",
+      "tr": "Yenilenen resimler ve küçük iyileştirmeler.",
+      "ja": "イラストを新しくし、細かな改善を行いました。",
+      "zh-Hans": "更新了图画，并做了一些小改进。"
     }
   }
 }

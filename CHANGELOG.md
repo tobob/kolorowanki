@@ -6,6 +6,8 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+## [1.0.8] - 2026-12-07
+
 ### Changed
 - Grey helper text is darker and easier to read (Pastelki brand colours, WCAG AA contrast).
 - Newer versions of a few pictures from Pastelki (doghouse, penguin on the ice, seahorse); every picture is still in the Pastelki library after its clean-up of duplicates.
