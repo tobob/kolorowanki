@@ -752,8 +752,8 @@
     "zh": "奶牛"
    },
    "category": "buzki",
-   "svg_url": "/files/cow/cow-v4.svg",
-   "version": 4,
+   "svg_url": "/files/cow/cow-v5.svg",
+   "version": 5,
    "color_hex": ""
   },
   {
@@ -908,8 +908,8 @@
     "zh": "鸭子"
    },
    "category": "zwierzeta",
-   "svg_url": "/files/duck/duck-v4.svg",
-   "version": 4,
+   "svg_url": "/files/duck/duck-v5.svg",
+   "version": 5,
    "color_hex": "#F6C945"
   },
   {
@@ -934,8 +934,8 @@
     "zh": "小鸭子"
    },
    "category": "maluchy",
-   "svg_url": "/files/duckling/duckling-v4.svg",
-   "version": 4,
+   "svg_url": "/files/duckling/duckling-v5.svg",
+   "version": 5,
    "color_hex": ""
   },
   {
@@ -960,8 +960,8 @@
     "zh": "大象"
    },
    "category": "buzki",
-   "svg_url": "/files/elephant/elephant-v4.svg",
-   "version": 4,
+   "svg_url": "/files/elephant/elephant-v5.svg",
+   "version": 5,
    "color_hex": ""
   },
   {
@@ -1112,13 +1112,13 @@
     "ro": "girafă",
     "hu": "zsiráf",
     "tr": "zürafa",
-    "ja": "きりん",
+    "ja": "キリン",
     "zh": "长颈鹿"
    },
    "category": "zwierzeta",
-   "svg_url": "/files/giraffe/giraffe-v4.svg",
-   "version": 4,
-   "color_hex": ""
+   "svg_url": "/files/giraffe/giraffe-v6.svg",
+   "version": 6,
+   "color_hex": "#F6C945"
   },
   {
    "slug": "gitara",
@@ -1350,8 +1350,8 @@
     "zh": "母鸡"
    },
    "category": "zwierzeta",
-   "svg_url": "/files/hen/hen-v4.svg",
-   "version": 4,
+   "svg_url": "/files/hen/hen-v5.svg",
+   "version": 5,
    "color_hex": ""
   },
   {
@@ -1376,8 +1376,8 @@
     "zh": "河马"
    },
    "category": "zwierzeta",
-   "svg_url": "/files/hipopotam/hipopotam-v2.svg",
-   "version": 2,
+   "svg_url": "/files/hipopotam/hipopotam-v3.svg",
+   "version": 3,
    "color_hex": "#A3A7AE"
   },
   {
@@ -1428,8 +1428,8 @@
     "zh": "小马"
    },
    "category": "zwierzeta",
-   "svg_url": "/files/horse/horse-v4.svg",
-   "version": 4,
+   "svg_url": "/files/horse/horse-v5.svg",
+   "version": 5,
    "color_hex": ""
   },
   {
@@ -1558,8 +1558,8 @@
     "zh": "小猫咪"
    },
    "category": "maluchy",
-   "svg_url": "/files/kitten/kitten-v4.svg",
-   "version": 4,
+   "svg_url": "/files/kitten/kitten-v5.svg",
+   "version": 5,
    "color_hex": ""
   },
   {
@@ -1584,8 +1584,8 @@
     "zh": "考拉"
    },
    "category": "zwierzeta",
-   "svg_url": "/files/koala/koala-v2.svg",
-   "version": 2,
+   "svg_url": "/files/koala/koala-v3.svg",
+   "version": 3,
    "color_hex": "#A3A7AE"
   },
   {
@@ -1818,8 +1818,8 @@
     "zh": "狮子"
    },
    "category": "buzki",
-   "svg_url": "/files/lion/lion-v4.svg",
-   "version": 4,
+   "svg_url": "/files/lion/lion-v5.svg",
+   "version": 5,
    "color_hex": ""
   },
   {
@@ -2026,8 +2026,8 @@
     "zh": "猴子"
    },
    "category": "buzki",
-   "svg_url": "/files/monkey/monkey-v4.svg",
-   "version": 4,
+   "svg_url": "/files/monkey/monkey-v5.svg",
+   "version": 5,
    "color_hex": ""
   },
   {
@@ -2182,8 +2182,8 @@
     "zh": "熊猫"
    },
    "category": "zwierzeta",
-   "svg_url": "/files/panda/panda-v2.svg",
-   "version": 2,
+   "svg_url": "/files/panda/panda-v3.svg",
+   "version": 3,
    "color_hex": "#FAF7F0"
   },
   {
@@ -2260,8 +2260,8 @@
     "zh": "小猪"
    },
    "category": "zwierzeta",
-   "svg_url": "/files/pig/pig-v4.svg",
-   "version": 4,
+   "svg_url": "/files/pig/pig-v5.svg",
+   "version": 5,
    "color_hex": ""
   },
   {
@@ -2364,8 +2364,8 @@
     "zh": "冰上的小企鹅"
    },
    "category": "zwierzeta",
-   "svg_url": "/files/pingwinek-na-lodzie/pingwinek-na-lodzie-v7.svg",
-   "version": 7,
+   "svg_url": "/files/pingwinek-na-lodzie/pingwinek-na-lodzie-v8.svg",
+   "version": 8,
    "color_hex": "#3A3A44"
   },
   {
@@ -2468,8 +2468,8 @@
     "zh": "小狗"
    },
    "category": "maluchy",
-   "svg_url": "/files/puppy/puppy-v7.svg",
-   "version": 7,
+   "svg_url": "/files/puppy/puppy-v8.svg",
+   "version": 8,
    "color_hex": "#FAF7F0"
   },
   {
@@ -2494,8 +2494,8 @@
     "zh": "兔子"
    },
    "category": "zwierzeta",
-   "svg_url": "/files/rabbit/rabbit-v4.svg",
-   "version": 4,
+   "svg_url": "/files/rabbit/rabbit-v5.svg",
+   "version": 5,
    "color_hex": "#A3A7AE"
   },
   {
@@ -2702,8 +2702,8 @@
     "zh": "绵羊"
    },
    "category": "zwierzeta",
-   "svg_url": "/files/sheep/sheep-v2.svg",
-   "version": 2,
+   "svg_url": "/files/sheep/sheep-v3.svg",
+   "version": 3,
    "color_hex": ""
   },
   {
@@ -2988,8 +2988,8 @@
     "zh": "老虎"
    },
    "category": "buzki",
-   "svg_url": "/files/tiger/tiger-v4.svg",
-   "version": 4,
+   "svg_url": "/files/tiger/tiger-v5.svg",
+   "version": 5,
    "color_hex": ""
   },
   {
@@ -3352,8 +3352,8 @@
     "zh": "斑马"
    },
    "category": "buzki",
-   "svg_url": "/files/zebra/zebra-v2.svg",
-   "version": 2,
+   "svg_url": "/files/zebra/zebra-v3.svg",
+   "version": 3,
    "color_hex": "#FAF7F0"
   },
   {
