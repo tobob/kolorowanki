@@ -53,3 +53,4 @@ Plik studia: czytaj go zanim zaczniesz pracę nad aplikacją, a po każdej istot
 - 2026-11-20 10:28 — build ios (production) wysłany na EAS
 - 2026-11-20 13:40 — 1.0.6 (8): Apple poprosił o odpowiedzi z wytycznej 1.3 (Kids); odpowiedź w Messages, sekcja KIDS CATEGORY w notatkach, „Update Review” + „Resubmit” → Waiting for Review. 1.0.7 (9) wgrane do ASC, czeka na decyzję w sprawie 1.0.6.
 - 2026-12-07 20:07 — wersja 1.0.7 → 1.0.8 (każdy upload do sklepu = nowa wersja): Refreshed pictures and small improvements.
+- 2026-12-07 20:08 — build android (production) wysłany na EAS
