@@ -6,6 +6,11 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+## [1.0.10] - 2026-12-12
+
+### Changed
+- Maintenance release, no user-facing changes.
+
 ## [1.0.9] - 2026-12-12
 
 ### Changed
