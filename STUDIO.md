@@ -55,3 +55,5 @@ Plik studia: czytaj go zanim zaczniesz pracę nad aplikacją, a po każdej istot
 - 2026-12-07 20:07 — wersja 1.0.7 → 1.0.8 (każdy upload do sklepu = nowa wersja): Refreshed pictures and small improvements.
 - 2026-12-07 20:08 — build android (production) wysłany na EAS
 - 2026-12-12 18:44 — wersja 1.0.8 → 1.0.9 (każdy upload do sklepu = nowa wersja): Refreshed pictures and small improvements.
+- 2026-12-12 18:45 — build android (production) wysłany na EAS
+- 2026-12-12 — Google Play: aplikacja założona, deklaracje (PEGI 3, 5 i mniej, Families, Teacher Approved, brak danych), listing/grafiki/zrzuty przez bin/play, build na teście zamkniętym (alpha, grupa testers-community@googlegroups.com, 178 krajów) wysłany do review Google.
