@@ -92,7 +92,7 @@ export default {
     "feedback.rate.android": "Oceń Kolorowanki w Google Play",
     "feedback.open": "Napisz do nas",
     "feedback.note": "Oba otwierają się poza aplikacją: sklep albo krótki formularz na pastelki.club w przeglądarce. Sama aplikacja niczego nie wysyła.",
-    "more.title": "Więcej od Pastelków",
+    "more.title": "Więcej od Pastelek",
     "more.youtube": "Bajki na YouTube",
     "more.site": "pastelki.club: obrazki i kolorowanki do druku",
     "more.pasujki": "Pasujki, gra w dopasowywanie dla dzieci 2–5 lat (App Store)",
