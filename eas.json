@@ -46,7 +46,8 @@
       },
       "android": {
         "track": "alpha",
-        "releaseStatus": "draft"
+        "releaseStatus": "completed",
+        "serviceAccountKeyPath": "/Users/bob/.secrets/google-play/eas-play-submit.json"
       }
     }
   }
