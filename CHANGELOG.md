@@ -6,6 +6,9 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+### Fixed
+- Pictures, colours and the tutorial now fit the iPhone Duo (they no longer run under its side status bar) and the top buttons stay clear of the window controls when the app runs in a resizable window on iPad.
+
 ## [1.0.11] - 2026-12-16
 
 ### Changed
