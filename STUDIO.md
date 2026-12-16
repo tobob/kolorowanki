@@ -61,3 +61,4 @@ Plik studia: czytaj go zanim zaczniesz pracę nad aplikacją, a po każdej istot
 - 2026-12-12 20:36 — build android (production) wysłany na EAS
 - 2026-12-16 21:49 — wersja 1.0.10 → 1.0.11 (każdy upload do sklepu = nowa wersja): Refreshed pictures and small improvements.
 - 2026-12-16 21:51 — build ios (production) wysłany na EAS
+- 2026-12-16 - ASO tekstów (docs/ASO.md): nazwy/podtytuły/słowa kluczowe pod wyszukiwania w 21 językach, zimowy promoText, nowe krótkie opisy Google Play (bez „no ads” itp.), pierwsze zdanie opisu + 48 stron i Edyta; tools/store/listings.py generuje też store/play/listing/*.json i sprawdza reguły ASO. Do wgrania przez Boba (nazwa/podtytuł/słowa kluczowe z następną wersją).

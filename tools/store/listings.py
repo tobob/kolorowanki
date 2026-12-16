@@ -293,8 +293,8 @@ L["uk"] = dict(
     keywords="діти,малюк,садочок,малювати,кольори,тварини,офлайн,малюнки,дошкільнята,розфарбовка,без реклами,ігри",
     promo="Спокійна розмальовка для дітей від 2 до 5 років. Потримай, вибери м'який колір, торкнись. Без реклами, інтернету й збору даних.",
     short="Спокійна розмальовка для дітей від 2 до 5 років. Офлайн, без реклами.",
-    intro="Kolorowanki — спокійна розмальовка для дітей від 2 до 5 років.",
-    how="Потримай пальчик на малюнку, і навколо з'явиться сім м'яких кольорів. Торкнися одного, і ця частина малюнка заповниться. Швидкий дотик знову бере той самий колір. Двома пальцями можна збільшити дрібні деталі, а якщо передумаєш — скасувати. Кожна сторінка зберігається сама, тож малюнок може почекати до завтра.",
+    intro="Kolorowanki - спокійна розмальовка для дітей від 2 до 5 років.",
+    how="Потримай пальчик на малюнку, і навколо з'явиться сім м'яких кольорів. Торкнися одного, і ця частина малюнка заповниться. Швидкий дотик знову бере той самий колір. Двома пальцями можна збільшити дрібні деталі, а якщо передумаєш, скасувати. Кожна сторінка зберігається сама, тож малюнок може почекати до завтра.",
     inside_title="ЩО ВСЕРЕДИНІ",
     inside=[
         "Чотири види сторінок, від простих до насичених: один великий малюнок, кілька друзів, маленька сценка і повна сторінка.",
@@ -311,7 +311,7 @@ L["uk"] = dict(
         "Налаштування та політика конфіденційності захищені батьківським замком. Там можна вибрати одну з 17 мов або почати все заново.",
         'Готовий малюнок зберігається у Фото одним дотиком. Поділитися ним можна лише за батьківським замком. Застосунок лише додає малюнки й ніколи не читає медіатеку.',
     ],
-    credit="Малюнки взято з Pastelki — безкоштовної бібліотеки лагідних ілюстрацій для малят.",
+    credit="Малюнки взято з Pastelki, безкоштовної бібліотеки лагідних ілюстрацій для малят.",
 )
 
 L["cs"] = dict(
@@ -530,6 +530,255 @@ L["zh"] = dict(
     credit="图画来自 Pastelki，一个为幼儿准备的温柔插画免费图库。",
 )
 
+# ─── ASO pass 2026-12-16 (docs/ASO.md) ───────────────────────────────────────
+# Overlay on the copy above: search-led name/subtitle/keywords, seasonal promo, Play short
+# description (Google policy: no "free", "no ads", "best", "new", CTAs or emoji), a hook as
+# the first sentence and two extra "inside" bullets (48 pages, Edyta's tutorial).
+ASO = {
+    "en": dict(
+        name="Kolorowanki – Toddler Coloring",
+        subtitle="Calm coloring pages for kids",
+        keywords="game,book,preschool,color,paint,drawing,art,baby,girl,boy,animal,learn,offline,no ads,year,old,2,3,4",
+        promo="Winter is here! Color a snowman, mittens and a penguin on the ice. 48 calm pages for ages 2 to 5, with Edyta the sheep to show how. Works fully offline.",
+        short="Calm coloring pages for kids aged 2-5, with Edyta the sheep to show the way.",
+        intro="Calm coloring pages for toddlers and kids aged 2 to 5: big, friendly pictures where one tap fills a space with soft color.",
+        inside_add=[
+            "48 pages to color: farm and zoo animals, sea friends, vehicles, space, music, fruit and snowy winter fun.",
+            "Edyta the sheep shows how in a short, gentle tutorial and speaks in your child's language.",
+        ],
+    ),
+    "en-GB": dict(
+        name="Kolorowanki – Kids Colouring",
+        subtitle="Calm pages for toddlers, 2-5",
+        keywords="game,book,preschool,nursery,colour,paint,drawing,art,baby,girl,boy,animal,learn,offline,no ads,year",
+        promo="Winter is here! Colour a snowman, mittens and a penguin on the ice. 48 calm pages for ages 2 to 5, with Edyta the sheep to show how. Works fully offline.",
+        short="Calm colouring pages for kids aged 2-5, with Edyta the sheep to show the way.",
+        intro="Calm colouring pages for toddlers and kids aged 2 to 5: big, friendly pictures where one tap fills a space with soft colour.",
+        inside_add=[
+            "48 pages to colour: farm and zoo animals, sea friends, vehicles, space, music, fruit and snowy winter fun.",
+            "Edyta the sheep shows how in a short, gentle tutorial and speaks in your child's language.",
+        ],
+    ),
+    "pl": dict(
+        name="Kolorowanki dla dzieci",
+        subtitle="Spokojne malowanie od 2 lat",
+        keywords="gry,gra,maluch,kolorowanka,malowanka,rysowanie,kredki,przedszkolak,zwierzęta,bez reklam,latka,3,4",
+        promo="Zima w Kolorowankach: bałwanek, rękawiczki i pingwinek na lodzie. 48 spokojnych stron dla dzieci od 2 do 5 lat, a owca Edyta pokazuje, jak kolorować. Offline.",
+        short="Spokojne kolorowanki dla dzieci 2-5 lat. Owca Edyta pokazuje, jak kolorować.",
+        intro="Spokojne kolorowanki dla dzieci od 2 do 5 lat: duże, przyjazne obrazki, które jednym stuknięciem wypełniają się miękkim kolorem.",
+        inside_add=[
+            "48 stron do kolorowania: zwierzęta z wiejskiego podwórka i z zoo, morscy przyjaciele, pojazdy, kosmos, muzyka, owoce i zimowe zabawy.",
+            "Owca Edyta w krótkim, spokojnym samouczku pokazuje, jak kolorować, i mówi w języku dziecka.",
+        ],
+    ),
+    "de": dict(
+        subtitle="Ruhiges Malbuch für Kinder 2-5",
+        keywords="kleinkind,kita,ausmalen,malen,spiel,lernspiel,farbe,zeichnen,tier,baby,mädchen,offline,ohne werbung",
+        promo="Winterzeit: Male einen Schneemann, Fäustlinge und einen Pinguin auf dem Eis aus. 48 ruhige Ausmalbilder für 2 bis 5 Jahre, mit Edyta, dem Schaf. Ganz offline.",
+        short="Ruhige Ausmalbilder für Kinder von 2-5. Edyta, das Schaf, zeigt, wie es geht.",
+        intro="Ruhige Ausmalbilder für Kinder von 2 bis 5 Jahren: große, freundliche Bilder, die sich mit einem Tippen in sanfter Farbe füllen.",
+        inside_add=[
+            "48 Ausmalbilder: Bauernhof- und Zootiere, Meeresfreunde, Fahrzeuge, Weltraum, Musik, Obst und Winterspaß.",
+            "Edyta, das Schaf, zeigt in einer kurzen, ruhigen Anleitung, wie es geht, und spricht in der Sprache Ihres Kindes.",
+        ],
+    ),
+    "fr": dict(
+        name="Kolorowanki – Coloriage enfant",
+        subtitle="Dessins doux pour les 2-5 ans",
+        keywords="jeu,maternelle,bébé,tout-petit,colorier,couleur,peinture,animal,éducatif,hors ligne,sans pub,livre",
+        promo="C'est l'hiver : colorie un bonhomme de neige, des moufles et un pingouin sur la glace. 48 coloriages doux pour les 2-5 ans, avec Edyta la brebis. Hors ligne.",
+        short="Coloriages tout doux pour les 2-5 ans. Edyta la brebis montre comment faire.",
+        intro="Des coloriages tout doux pour les enfants de 2 à 5 ans : de grands dessins amicaux qui se remplissent de couleur d'un seul toucher.",
+        inside_add=[
+            "48 coloriages : animaux de la ferme et du zoo, amis de la mer, véhicules, espace, musique, fruits et jeux d'hiver.",
+            "Edyta la brebis montre comment faire dans un court tutoriel tout en douceur et parle la langue de votre enfant.",
+        ],
+    ),
+    "es": dict(
+        name="Kolorowanki – Colorear niños",
+        keywords="juego,pintar,infantil,preescolar,bebé,niña,libro,color,animal,educativo,sin conexión,sin anuncios,3",
+        promo="Llega el invierno: colorea un muñeco de nieve, unas manoplas y un pingüino sobre el hielo. 48 dibujos tranquilos de 2 a 5 años, con la oveja Edyta. Sin internet.",
+        short="Dibujos para colorear tranquilos, de 2 a 5 años. La oveja Edyta enseña cómo.",
+        intro="Dibujos para colorear tranquilos para niños de 2 a 5 años: dibujos grandes y amables que se llenan de color con un toque.",
+        inside_add=[
+            "48 dibujos para colorear: animales de la granja y del zoo, amigos del mar, vehículos, el espacio, música, frutas y juegos de invierno.",
+            "La oveja Edyta enseña cómo se hace en un tutorial breve y tranquilo, y habla en el idioma de tu hijo.",
+        ],
+    ),
+    "it": dict(
+        subtitle="Disegni dolci per bambini 2-5",
+        keywords="gioco,bimbi,asilo,prescolare,colore,pittura,dipingere,animale,educativo,piccoli,senza pubblicità,3,4",
+        promo="È inverno: colora un pupazzo di neve, le muffole e un pinguino sul ghiaccio. 48 disegni tranquilli per i 2-5 anni, con la pecora Edyta. Funziona offline.",
+        short="Disegni da colorare tranquilli per i 2-5 anni. La pecora Edyta mostra come.",
+        intro="Disegni da colorare tranquilli per bambini dai 2 ai 5 anni: disegni grandi e amichevoli che si riempiono di colore con un tocco.",
+        inside_add=[
+            "48 disegni da colorare: animali della fattoria e dello zoo, amici del mare, veicoli, spazio, musica, frutta e giochi d'inverno.",
+            "La pecora Edyta mostra come si fa in un breve tutorial tranquillo e parla nella lingua del tuo bambino.",
+        ],
+    ),
+    "pt-BR": dict(
+        name="Kolorowanki – Colorir e Pintar",
+        keywords="jogo,infantil,bebê,pré-escola,cor,animal,livro,educativo,menina,menino,offline,sem anúncios,anos,3,4",
+        promo="Férias de verão: pinte um dia na praia, os amigos do mar e um piquenique. 48 desenhos tranquilos para crianças de 2 a 5 anos, com a ovelha Edyta. Funciona offline.",
+        short="Desenhos para colorir calmos para crianças de 2 a 5 anos, com a ovelha Edyta.",
+        intro="Desenhos para colorir tranquilos para crianças de 2 a 5 anos: desenhos grandes e amigáveis que se enchem de cor com um toque.",
+        inside_add=[
+            "48 desenhos para colorir: animais da fazenda e do zoológico, amigos do mar, veículos, espaço, música, frutas e brincadeiras de inverno.",
+            "A ovelha Edyta mostra como fazer em um tutorial curto e tranquilo e fala no idioma da criança.",
+        ],
+    ),
+    "pt-PT": dict(
+        name="Kolorowanki – Colorir e Pintar",
+        keywords="jogo,criança,bebé,infantil,pré-escolar,cor,animal,livro,educativo,menina,menino,sem anúncios,anos,3",
+        promo="Chegou o inverno: pinta um boneco de neve, luvas e um pinguim no gelo. 48 desenhos tranquilos dos 2 aos 5 anos, com a ovelha Edyta. Funciona offline.",
+        short="Desenhos para colorir calmos para crianças dos 2 aos 5 anos, com a ovelha Edyta.",
+        intro="Desenhos para colorir tranquilos para crianças dos 2 aos 5 anos: desenhos grandes e simpáticos que se enchem de cor com um toque.",
+        inside_add=[
+            "48 desenhos para colorir: animais da quinta e do jardim zoológico, amigos do mar, veículos, espaço, música, fruta e brincadeiras de inverno.",
+            "A ovelha Edyta mostra como se faz num tutorial curto e tranquilo e fala na língua da criança.",
+        ],
+    ),
+    "nl": dict(
+        keywords="kind,kleuter,kleurboek,spelletjes,tekenen,schilderen,dier,baby,meisje,educatief,offline,geen reclame",
+        promo="Het is winter: kleur een sneeuwpop, wanten en een pinguïn op het ijs. 48 rustige kleurplaten voor 2 tot 5 jaar, met Edyta het schaap. Werkt helemaal offline.",
+        short="Rustige kleurplaten voor kinderen van 2-5 jaar. Edyta het schaap doet het voor.",
+        intro="Rustige kleurplaten voor kinderen van 2 tot 5 jaar: grote, vriendelijke tekeningen die met één tik vol zachte kleur lopen.",
+        inside_add=[
+            "48 kleurplaten: boerderij- en dierentuindieren, zeevriendjes, voertuigen, de ruimte, muziek, fruit en winterpret.",
+            "Edyta het schaap laat in een korte, rustige uitleg zien hoe het werkt en praat in de taal van je kind.",
+        ],
+    ),
+    "uk": dict(
+        keywords="діти,розфарбовка,гра,ігри,садочок,малюк,кольори,тварини,офлайн,без реклами,дошкільнята,розвиваючі,3",
+        promo="Зима прийшла: розфарбуй сніговика, рукавички й пінгвіна на кризі. 48 спокійних розмальовок для дітей 2-5 років, з вівцею Едитою. Працює офлайн.",
+        short="Спокійні розмальовки для дітей 2-5 років. Вівця Едита показує, як малювати.",
+        intro="Спокійні розмальовки для дітей від 2 до 5 років: великі привітні малюнки, які одним дотиком наповнюються м'яким кольором.",
+        inside_add=[
+            "48 розмальовок: тварини з ферми й зоопарку, морські друзі, транспорт, космос, музика, фрукти та зимові забави.",
+            "Вівця Едита в короткому спокійному навчанні показує, як розфарбовувати, і говорить мовою дитини.",
+        ],
+    ),
+    "cs": dict(
+        keywords="hra,hry,batole,školka,malování,barvy,kreslení,zvířátka,obrázky,naučné,omalovánka,bez reklam,dítě,3,4",
+        promo="Je tu zima: vybarvi sněhuláka, palčáky a tučňáka na ledu. 48 klidných omalovánek pro děti od 2 do 5 let s ovečkou Edytou. Funguje offline.",
+        short="Klidné omalovánky pro děti 2-5 let. Ovečka Edyta ukáže, jak vybarvovat.",
+        intro="Klidné omalovánky pro děti od 2 do 5 let: velké, přátelské obrázky, které se jedním klepnutím vyplní jemnou barvou.",
+        inside_add=[
+            "48 omalovánek: zvířátka ze statku a ze zoo, mořští kamarádi, dopravní prostředky, vesmír, hudba, ovoce a zimní radovánky.",
+            "Ovečka Edyta v krátkém klidném návodu ukáže, jak vybarvovat, a mluví jazykem vašeho dítěte.",
+        ],
+    ),
+    "sk": dict(
+        keywords="hra,hry,batoľa,škôlka,maľovanie,farby,kreslenie,zvieratká,obrázky,náučné,omaľovanka,bez reklám,dieťa",
+        promo="Je tu zima: vyfarbi snehuliaka, palčiaky a tučniaka na ľade. 48 pokojných omaľovánok pre deti od 2 do 5 rokov s ovečkou Edytou. Funguje offline.",
+        short="Pokojné omaľovánky pre deti 2-5 rokov. Ovečka Edyta ukáže, ako vyfarbovať.",
+        intro="Pokojné omaľovánky pre deti od 2 do 5 rokov: veľké, priateľské obrázky, ktoré sa jedným ťuknutím vyplnia jemnou farbou.",
+        inside_add=[
+            "48 omaľovánok: zvieratká z farmy a zo zoo, morskí kamaráti, dopravné prostriedky, vesmír, hudba, ovocie a zimné radovánky.",
+            "Ovečka Edyta v krátkom pokojnom návode ukáže, ako vyfarbovať, a hovorí jazykom vášho dieťaťa.",
+        ],
+    ),
+    "sv": dict(
+        subtitle="Lugn färgläggning för barn",
+        keywords="småbarn,förskola,måla,färg,färglägga,rita,djur,spel,bebis,pyssel,målarbilder,offline,ingen reklam,3",
+        promo="Vintern är här: färglägg en snögubbe, vantar och en pingvin på isen. 48 lugna målarbilder för barn 2 till 5 år, med fåret Edyta. Fungerar offline.",
+        short="Lugna målarbilder för barn 2-5 år. Fåret Edyta visar hur man färglägger.",
+        intro="Lugna målarbilder för barn mellan 2 och 5 år: stora, vänliga bilder som fylls med mjuk färg med ett tryck.",
+        inside_add=[
+            "48 målarbilder: djur från bondgården och zoo, havsvänner, fordon, rymden, musik, frukt och vinterlek.",
+            "Fåret Edyta visar hur man gör i en kort, lugn genomgång och pratar ditt barns språk.",
+        ],
+    ),
+    "ro": dict(
+        keywords="joc,jocuri,bebe,grădiniță,preșcolar,pictură,culori,colorare,animale,educativ,planșe,fără reclame,3",
+        promo="A venit iarna: colorează un om de zăpadă, mănuși și un pinguin pe gheață. 48 de desene liniștite pentru copii de 2-5 ani, cu oița Edyta. Merge offline.",
+        short="Desene de colorat liniștite pentru copii de 2-5 ani. Oița Edyta arată cum.",
+        intro="Desene de colorat liniștite pentru copii între 2 și 5 ani: desene mari și prietenoase care se umplu de culoare cu o atingere.",
+        inside_add=[
+            "48 de desene de colorat: animale de la fermă și de la zoo, prieteni din mare, vehicule, spațiu, muzică, fructe și joacă de iarnă.",
+            "Oița Edyta arată cum se face într-un tutorial scurt și liniștit și vorbește în limba copilului.",
+        ],
+    ),
+    "hu": dict(
+        subtitle="Nyugodt színező gyerekeknek",
+        keywords="kisgyerek,ovis,óvoda,festés,színezés,rajzolás,állatok,játék,baba,tanulás,offline,reklám nélkül,lány",
+        promo="Itt a tél: színezz ki egy hóembert, egy kesztyűt és egy pingvint a jégen. 48 nyugodt kifestő 2-5 éveseknek, Edyta, a bárány segít. Offline is működik.",
+        short="Nyugodt kifestő 2-5 éves gyerekeknek. Edyta, a bárány megmutatja, hogyan kell.",
+        intro="Nyugodt kifestő 2-5 éves gyerekeknek: nagy, barátságos képek, amelyek egy koppintással megtelnek lágy színnel.",
+        inside_add=[
+            "48 kifestő oldal: tanyasi és állatkerti állatok, tengeri barátok, járművek, világűr, zene, gyümölcsök és téli játékok.",
+            "Edyta, a bárány egy rövid, nyugodt bemutatóban megmutatja, hogyan kell színezni, és a gyermek nyelvén beszél.",
+        ],
+    ),
+    "tr": dict(
+        subtitle="Çocuklar için sakin boyama",
+        keywords="bebek,okul öncesi,anaokulu,boya,renk,çizim,hayvan,oyun,kitabı,eğitici,resim,yaş,reklamsız,kız,erkek",
+        promo="Kış geldi: kardan adamı, eldivenleri ve buzdaki pengueni boya. 2-5 yaş için 48 sakin boyama sayfası, Koyun Edyta ile. İnternetsiz çalışır.",
+        short="2-5 yaş için sakin boyama sayfaları. Koyun Edyta nasıl boyanacağını gösterir.",
+        intro="2-5 yaş çocuklar için sakin boyama sayfaları: tek dokunuşla yumuşak renklerle dolan büyük, sevimli resimler.",
+        inside_add=[
+            "48 boyama sayfası: çiftlik ve hayvanat bahçesi hayvanları, deniz arkadaşları, taşıtlar, uzay, müzik, meyveler ve kış eğlencesi.",
+            "Koyun Edyta kısa ve sakin bir eğitimde nasıl boyanacağını gösterir ve çocuğunuzun dilinde konuşur.",
+        ],
+    ),
+    "ja": dict(
+        keywords="子供,子ども,幼児,知育,保育園,幼稚園,お絵かき,塗り絵,色塗り,色,動物,ゲーム,知育ゲーム,赤ちゃん,キッズ,女の子,男の子,遊び,2歳,3歳,4歳,オフライン,広告なし,幼児向け,こども,5歳",
+        promo="冬がきました。ゆきだるま、てぶくろ、氷の上のペンギンをぬってみよう。2〜5歳向けのおだやかなぬりえ48ページ。ひつじのエディタがやさしく教えます。オフラインで遊べます。",
+        short="2〜5歳向けのおだやかなぬりえ。ひつじのエディタがぬりかたを教えます。",
+        intro="2〜5歳の子どものための、おだやかなぬりえ。大きくてやさしい絵が、タップひとつでやわらかい色にそまります。",
+        inside_add=[
+            "ぬりえは48ページ。牧場と動物園の動物、海のなかま、のりもの、宇宙、音楽、くだもの、冬のあそび。",
+            "ひつじのエディタが、短くておだやかなチュートリアルでぬりかたを教えてくれます。お子さまの言語で話します。",
+        ],
+    ),
+    "zh": dict(
+        keywords="儿童,幼儿,宝宝,早教,幼儿园,画画,填色,颜色,动物,离线,无广告,涂鸦,绘画,画板,益智,游戏,女孩,男孩,启蒙,小孩,2岁,3岁,4岁,填色本,儿童画,涂色游戏,画画游戏,儿童游戏,宝宝游戏",
+        promo="冬天来了：给雪人、手套和冰上的小企鹅涂上颜色。48 页适合 2 到 5 岁孩子的安静涂色画，小羊伊迪塔教你怎么涂。完全离线。",
+        short="给 2 到 5 岁孩子的安静涂色画，小羊伊迪塔教孩子怎么涂。",
+        intro="给 2 到 5 岁孩子的安静涂色画：大大的、可爱的图画，轻点一下就填满柔和的颜色。",
+        inside_add=[
+            "48 页涂色画：农场和动物园的动物、海洋朋友、交通工具、太空、音乐、水果和冬天的游戏。",
+            "小羊伊迪塔用一段简短、安静的教程示范怎么涂色，并用孩子的语言说话。",
+        ],
+    ),
+}
+for _k, _v in ASO.items():
+    L[_k] = dict(L[_k], **_v)
+
+# Same language, different storefront: own keyword sets (docs/ASO.md, cross-localization).
+APPLE_OVERRIDES = {
+    # Mexico store indexes es-MX + en-US; the US store indexes en-US + es-MX. Latin American terms.
+    "es-MX": dict(keywords="juego,pintar,kínder,preescolar,bebé,nena,niña,infantil,animalito,color,didáctico,sin anuncios,libro"),
+    # Canada store: Québec vocabulary.
+    "fr-CA": dict(keywords="jeu,garderie,préscolaire,bambin,bébé,tout-petit,colorier,couleur,peinture,animal,hors ligne,sans pub"),
+}
+PLAY_OVERRIDES = {
+    "es-419": dict(short="Dibujos para colorear para niños de 2 a 5 años, con la oveja Edyta como guía."),
+}
+# Play says "gallery" where the App Store says "Photos" (last FOR PARENTS bullet).
+PLAY_SAVE = {
+    'en': 'A finished picture can be saved to the gallery with one tap. Sharing it is behind the parental gate. The app only adds pictures and never reads your photo library.',
+    'pl': 'Gotowy obrazek można jednym stuknięciem zapisać w galerii. Udostępnianie jest za bramką rodzicielską. Aplikacja tylko dodaje obrazki i nigdy nie czyta biblioteki zdjęć.',
+    'de': 'Ein fertiges Bild lässt sich mit einem Tippen in der Galerie sichern. Teilen liegt hinter der Elternsperre. Die App fügt nur Bilder hinzu und liest die Fotomediathek nie.',
+    'fr': "Un dessin fini s'enregistre dans la galerie d'un seul toucher. Le partage est protégé par le contrôle parental. L'application ajoute seulement des dessins et ne lit jamais la photothèque.",
+    'es': 'Un dibujo terminado se guarda en la galería con un toque. Compartirlo está tras el control parental. La app solo añade dibujos y nunca lee tu fototeca.',
+    'it': "Un disegno finito si salva nella galleria con un tocco. La condivisione è dietro il controllo per adulti. L'app aggiunge solo disegni e non legge mai la libreria foto.",
+    'pt-BR': 'Um desenho pronto é salvo na galeria com um toque. Compartilhar fica atrás do controle para adultos. O app só adiciona desenhos e nunca lê sua biblioteca de fotos.',
+    'pt-PT': 'Um desenho pronto é guardado na galeria com um toque. Partilhar fica atrás do controlo para adultos. A app só adiciona desenhos e nunca lê a sua biblioteca de fotografias.',
+    'nl': 'Een klare tekening bewaar je met één tik in de galerij. Delen zit achter het ouderslot. De app voegt alleen tekeningen toe en leest je fotobibliotheek nooit.',
+    'uk': 'Готовий малюнок зберігається в галереї одним дотиком. Поділитися ним можна лише за батьківським замком. Застосунок лише додає малюнки й ніколи не читає медіатеку.',
+    'cs': 'Hotový obrázek se jedním klepnutím uloží do galerie. Sdílení je za rodičovským zámkem. Aplikace obrázky jen přidává a nikdy nečte knihovnu fotek.',
+    'sk': 'Hotový obrázok sa jedným ťuknutím uloží do galérie. Zdieľanie je za rodičovským zámkom. Aplikácia obrázky len pridáva a nikdy nečíta knižnicu fotiek.',
+    'sv': 'En färdig bild sparas i galleriet med ett tryck. Delning finns bakom föräldralåset. Appen lägger bara till bilder och läser aldrig ditt bildbibliotek.',
+    'ro': 'Un desen terminat se salvează în galerie cu o singură atingere. Distribuirea este după bariera pentru părinți. Aplicația doar adaugă desene și nu citește niciodată biblioteca foto.',
+    'hu': 'A kész kép egy koppintással a galériába menthető. A megosztás a szülői zár mögött van. Az alkalmazás csak hozzáad képeket, és soha nem olvassa a fotókönyvtárat.',
+    'tr': "Biten resim tek dokunuşla Galeri'ye kaydedilir. Paylaşma ebeveyn kilidinin arkasındadır. Uygulama yalnızca resim ekler ve fotoğraf arşivinizi asla okumaz.",
+    'ja': 'できあがった絵は、ワンタップでギャラリーに保存できます。共有は保護者向けのロックの先にあります。アプリは絵を追加するだけで、フォトライブラリを読むことはありません。',
+    'zh': '完成的图画轻点一下即可保存到相册。分享需先通过家长验证。应用只添加图画，从不读取您的照片图库。',
+    'en-GB': 'A finished picture can be saved to the gallery with one tap. Sharing it is behind the parental gate. The app only adds pictures and never reads your photo library.',
+}
+
+
 # Store locale -> copy key.
 APPLE = {
     "en-US": "en", "en-GB": "en-GB", "pl": "pl", "de-DE": "de", "fr-FR": "fr", "fr-CA": "fr",
@@ -541,11 +790,22 @@ PLAY = {
     "en-US": "en", "pl-PL": "pl", "de-DE": "de", "fr-FR": "fr", "es-ES": "es", "it-IT": "it",
     "pt-BR": "pt-BR", "pt-PT": "pt-PT", "nl-NL": "nl", "uk": "uk", "cs-CZ": "cs", "sk": "sk",
     "sv-SE": "sv", "ro": "ro", "hu-HU": "hu", "tr-TR": "tr", "ja-JP": "ja", "zh-CN": "zh",
+    "en-GB": "en-GB", "fr-CA": "fr", "es-419": "es",
 }
 
 
+def copy_for(key, store_locale=None, play=False):
+    """Copy for one storefront: language copy + per-store overrides (keywords, short, gallery wording)."""
+    c = dict(L[key])
+    c.update((PLAY_OVERRIDES if play else APPLE_OVERRIDES).get(store_locale, {}))
+    if play:
+        c["parents"] = c["parents"][:-1] + [PLAY_SAVE[key]]
+    return c
+
+
 def description(c):
-    parts = [c["intro"], c["how"], c["inside_title"] + "\n" + "\n".join("• " + x for x in c["inside"]),
+    inside = c.get("inside_add", []) + c["inside"]
+    parts = [c["intro"], c["how"], c["inside_title"] + "\n" + "\n".join("• " + x for x in inside),
              c["calm_title"] + "\n" + c["calm"],
              c["parents_title"] + "\n" + "\n".join("• " + x for x in c["parents"]),
              c["credit"] + "\n" + c.get("repo_line", REPO_LINE)]
@@ -561,6 +821,37 @@ def check(locale, c):
     if len(c["short"]) > 80: problems.append(f"short {len(c['short'])}")
     if len(description(c)) > 4000: problems.append("description")
     if problems: raise SystemExit(f"{locale}: over limit: {', '.join(problems)}")
+
+
+# Google Play: short description must not carry price/ads/ranking claims, "new" or calls to action.
+PLAY_SHORT_BANNED = [
+    "free", "no ads", "ad-free", "best", "#1", "new", "download", "install", "darmow", "bez reklam",
+    "kostenlos", "werbung", "gratuit", "sans pub", "gratis", "anuncio", "pubblicit", "grátis", "anúncio",
+    "reclame", "безкоштов", "реклам", "zdarma", "reklam", "ingyen", "ücretsiz", "無料", "広告", "免费", "广告",
+]
+
+
+def aso_lint(locale, c, play=False):
+    """ASO hygiene (docs/ASO.md): no em dash; Apple keywords without title/subtitle words,
+    repeats, spaces after commas or "app"; Play short description policy words."""
+    import re
+    problems = []
+    texts = [c["name"], c["subtitle"], c["promo"], c["short"], description(c)]
+    if any("\u2014" in t for t in texts): problems.append("em dash")
+    if play:
+        low = c["short"].lower()
+        problems += [f"short has {w!r}" for w in PLAY_SHORT_BANNED if w in low]
+        if c["short"] in description(c): problems.append("short repeated in full description")
+    else:
+        kws = c["keywords"].split(",")
+        tokens = lambda t: {w for w in re.split(r"[\s,:;.!?()\-–]+", t.lower()) if w}
+        shown = tokens(c["name"] + " " + c["subtitle"])
+        if any(k != k.strip() or not k for k in kws): problems.append("keyword spacing")
+        if len(kws) != len(set(kws)): problems.append("repeated keyword")
+        for k in kws:
+            if tokens(k) & shown and not re.fullmatch(r"\d+", k): problems.append(f"keyword {k!r} already in name/subtitle")
+            if "app" in tokens(k): problems.append("keyword 'app'")
+    if problems: raise SystemExit(f"{locale}: {', '.join(problems)}")
 
 
 ADVISORY = {
@@ -624,9 +915,15 @@ def main():
         prev = {}
     for k, c in L.items():
         check(k, c)
+    for loc, key in APPLE.items():
+        check(loc, copy_for(key, loc))
+        aso_lint(loc, copy_for(key, loc))
+    for loc, key in PLAY.items():
+        check(loc, copy_for(key, loc, play=True))
+        aso_lint(loc, copy_for(key, loc, play=True), play=True)
     info = {}
     for loc, key in APPLE.items():
-        c = L[key]
+        c = copy_for(key, loc)
         info[loc] = {
             "title": c["name"], "subtitle": c["subtitle"], "description": description(c),
             "keywords": c["keywords"].split(","), "promoText": c["promo"],
@@ -657,16 +954,23 @@ def main():
           "- Declarations: Ads **No** · Advertising ID **No** (AD_ID is blocked in app.json) · Data safety **No data collected or shared** · App access **all functionality available without special access** · IARC: no to everything (expected PEGI 3 / ESRB Everyone).",
           "- Graphics: icon 512×512 (`assets/images/icon.png` downscaled), feature graphic 1024×500 (to do), ≥ 4 phone screenshots + 7\"/10\" tablet screenshots.", ""]
     for loc, key in PLAY.items():
-        c = L[key]
+        c = copy_for(key, loc, play=True)
         d = description(c)
+        # store/play/listing/<locale>.json (bin/play push-listing); release_notes are kept.
+        f = ROOT / "store/play/listing" / f"{loc}.json"
+        prev_play = json.loads(f.read_text()) if f.exists() else {}
+        listing = {"title": c["name"], "short_description": c["short"], "full_description": d}
+        if prev_play.get("release_notes"):
+            listing["release_notes"] = prev_play["release_notes"]
+        f.write_text(json.dumps(listing, ensure_ascii=False, indent=2) + "\n")
         md += [f"## {loc}", "", f"**App name** ({len(c['name'])}/30)", "```", c["name"], "```", "",
                f"**Short description** ({len(c['short'])}/80)", "```", c["short"], "```", "",
                f"**Full description** ({len(d)}/4000)", "```", d, "```", ""]
     (ROOT / "docs/store").mkdir(parents=True, exist_ok=True)
     (ROOT / "docs/store/GOOGLE_PLAY.md").write_text("\n".join(md))
     for loc, key in APPLE.items():
-        c = L[key]
-        print(f"{loc:8} name {len(c['name']):2}/30  sub {len(c['subtitle']):2}/30  kw {len(c['keywords'].encode()):3}/100B  promo {len(c['promo']):3}/170  desc {len(description(c))}")
+        c = copy_for(key, loc)
+        print(f"{loc:8} name {len(c['name']):2}/30  sub {len(c['subtitle']):2}/30  kw {len(c['keywords']):3}/100  promo {len(c['promo']):3}/170  desc {len(description(c))}")
 
 
 main()

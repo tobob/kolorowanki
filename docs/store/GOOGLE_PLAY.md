@@ -11,23 +11,25 @@ Limits (checked by the script): app name ≤ 30, short description ≤ 80, full 
 
 ## en-US
 
-**App name** (27/30)
+**App name** (30/30)
 ```
-Kolorowanki – Calm Coloring
-```
-
-**Short description** (70/80)
-```
-A calm coloring book for kids aged 2 to 5. Offline, no ads, no tricks.
+Kolorowanki – Toddler Coloring
 ```
 
-**Full description** (1287/4000)
+**Short description** (76/80)
 ```
-Kolorowanki is a calm coloring book for children aged 2 to 5.
+Calm coloring pages for kids aged 2-5, with Edyta the sheep to show the way.
+```
+
+**Full description** (1554/4000)
+```
+Calm coloring pages for toddlers and kids aged 2 to 5: big, friendly pictures where one tap fills a space with soft color.
 
 Hold a finger on the picture and a ring of seven soft colors appears. Tap one and that part of the picture fills with color. A quick tap uses the same color again. Pinch to zoom in on small parts, and undo if you change your mind. Every page saves by itself, so a picture can wait for tomorrow.
 
 WHAT'S INSIDE
+• 48 pages to color: farm and zoo animals, sea friends, vehicles, space, music, fruit and snowy winter fun.
+• Edyta the sheep shows how in a short, gentle tutorial and speaks in your child's language.
 • Four kinds of pages, from easy to busy: one big picture, a few friends, a little scene and a full page.
 • Animals, food, toys and everyday things, drawn in a gentle, friendly style.
 • Seven soft colors chosen for each page.
@@ -40,7 +42,7 @@ FOR PARENTS
 • Works fully offline.
 • We collect no data. Colorings stay on the device.
 • Settings and the privacy policy are behind a parental gate. There you can pick one of 17 languages or start all pages again.
-• A finished picture can be saved to Photos with one tap. Sharing it is behind the parental gate. The app only adds pictures and never reads your photo library.
+• A finished picture can be saved to the gallery with one tap. Sharing it is behind the parental gate. The app only adds pictures and never reads your photo library.
 
 The pictures come from Pastelki, a free library of gentle illustrations for small children.
 Kolorowanki is open source: github.com/tobob/kolorowanki
@@ -48,23 +50,25 @@ Kolorowanki is open source: github.com/tobob/kolorowanki
 
 ## pl-PL
 
-**App name** (26/30)
+**App name** (22/30)
 ```
-Kolorowanki – dla maluchów
-```
-
-**Short description** (78/80)
-```
-Spokojna kolorowanka dla dzieci od 2 do 5 lat. Offline, bez reklam i sztuczek.
+Kolorowanki dla dzieci
 ```
 
-**Full description** (1422/4000)
+**Short description** (76/80)
 ```
-Kolorowanki to spokojna kolorowanka dla dzieci w wieku od 2 do 5 lat.
+Spokojne kolorowanki dla dzieci 2-5 lat. Owca Edyta pokazuje, jak kolorować.
+```
+
+**Full description** (1709/4000)
+```
+Spokojne kolorowanki dla dzieci od 2 do 5 lat: duże, przyjazne obrazki, które jednym stuknięciem wypełniają się miękkim kolorem.
 
 Przytrzymaj palec na obrazku, a dookoła pojawi się siedem miękkich kolorów. Stuknij w jeden, a ta część obrazka się wypełni. Szybkie stuknięcie używa znowu tego samego koloru. Dwoma palcami możesz powiększyć małe fragmenty, a jeśli się rozmyślisz, cofnąć ruch. Każda strona zapisuje się sama, więc obrazek może poczekać do jutra.
 
 CO JEST W ŚRODKU
+• 48 stron do kolorowania: zwierzęta z wiejskiego podwórka i z zoo, morscy przyjaciele, pojazdy, kosmos, muzyka, owoce i zimowe zabawy.
+• Owca Edyta w krótkim, spokojnym samouczku pokazuje, jak kolorować, i mówi w języku dziecka.
 • Cztery rodzaje stron, od łatwych do pełnych: jeden duży obrazek, kilku przyjaciół, mała scenka i pełna strona.
 • Zwierzęta, jedzenie, zabawki i rzeczy z codzienności, narysowane łagodnie i przyjaźnie.
 • Siedem miękkich kolorów dobranych do każdej strony.
@@ -77,7 +81,7 @@ DLA RODZICÓW
 • Działa całkowicie offline.
 • Nie zbieramy żadnych danych. Kolorowanki zostają na urządzeniu.
 • Ustawienia i polityka prywatności są za bramką rodzicielską. Możesz tam wybrać jeden z 17 języków albo zacząć wszystkie strony od nowa.
-• Gotowy obrazek można jednym stuknięciem zapisać w Zdjęciach. Udostępnianie jest za bramką rodzicielską. Aplikacja tylko dodaje obrazki i nigdy nie czyta biblioteki zdjęć.
+• Gotowy obrazek można jednym stuknięciem zapisać w galerii. Udostępnianie jest za bramką rodzicielską. Aplikacja tylko dodaje obrazki i nigdy nie czyta biblioteki zdjęć.
 
 Obrazki pochodzą z Pastelek, darmowej biblioteki łagodnych ilustracji dla małych dzieci.
 Kolorowanki to aplikacja open source: github.com/tobob/kolorowanki
@@ -92,16 +96,18 @@ Kolorowanki – Ausmalbilder
 
 **Short description** (77/80)
 ```
-Ein ruhiges Malbuch für Kinder von 2 bis 5. Offline, ohne Werbung und Tricks.
+Ruhige Ausmalbilder für Kinder von 2-5. Edyta, das Schaf, zeigt, wie es geht.
 ```
 
-**Full description** (1454/4000)
+**Full description** (1746/4000)
 ```
-Kolorowanki ist ein ruhiges Malbuch für Kinder von 2 bis 5 Jahren.
+Ruhige Ausmalbilder für Kinder von 2 bis 5 Jahren: große, freundliche Bilder, die sich mit einem Tippen in sanfter Farbe füllen.
 
 Halte einen Finger auf das Bild, und rundherum erscheinen sieben sanfte Farben. Tippe eine an, und dieser Teil des Bildes wird ausgemalt. Ein kurzes Tippen nimmt wieder dieselbe Farbe. Mit zwei Fingern vergrößerst du kleine Stellen, und du kannst jeden Schritt rückgängig machen. Jede Seite speichert sich von selbst, so kann ein Bild bis morgen warten.
 
 WAS IST DRIN
+• 48 Ausmalbilder: Bauernhof- und Zootiere, Meeresfreunde, Fahrzeuge, Weltraum, Musik, Obst und Winterspaß.
+• Edyta, das Schaf, zeigt in einer kurzen, ruhigen Anleitung, wie es geht, und spricht in der Sprache Ihres Kindes.
 • Vier Arten von Seiten, von leicht bis voll: ein großes Bild, ein paar Freunde, eine kleine Szene und eine volle Seite.
 • Tiere, Essen, Spielsachen und Dinge aus dem Alltag, sanft und freundlich gezeichnet.
 • Sieben sanfte Farben, passend zu jeder Seite.
@@ -114,7 +120,7 @@ FÜR ELTERN
 • Funktioniert komplett offline.
 • Wir erheben keine Daten. Die Bilder bleiben auf dem Gerät.
 • Einstellungen und Datenschutzerklärung liegen hinter einer Elternsperre. Dort lässt sich eine von 17 Sprachen wählen oder alles neu beginnen.
-• Ein fertiges Bild lässt sich mit einem Tippen in Fotos sichern. Teilen liegt hinter der Elternsperre. Die App fügt nur Bilder hinzu und liest die Fotomediathek nie.
+• Ein fertiges Bild lässt sich mit einem Tippen in der Galerie sichern. Teilen liegt hinter der Elternsperre. Die App fügt nur Bilder hinzu und liest die Fotomediathek nie.
 
 Die Bilder stammen aus Pastelki, einer freien Sammlung sanfter Illustrationen für kleine Kinder.
 Kolorowanki is open source: github.com/tobob/kolorowanki
@@ -122,23 +128,25 @@ Kolorowanki is open source: github.com/tobob/kolorowanki
 
 ## fr-FR
 
-**App name** (28/30)
+**App name** (30/30)
 ```
-Kolorowanki – Coloriage doux
-```
-
-**Short description** (75/80)
-```
-Un coloriage tout doux pour les enfants de 2 à 5 ans. Hors ligne, sans pub.
+Kolorowanki – Coloriage enfant
 ```
 
-**Full description** (1531/4000)
+**Short description** (76/80)
 ```
-Kolorowanki est un livre de coloriage tout doux pour les enfants de 2 à 5 ans.
+Coloriages tout doux pour les 2-5 ans. Edyta la brebis montre comment faire.
+```
+
+**Full description** (1819/4000)
+```
+Des coloriages tout doux pour les enfants de 2 à 5 ans : de grands dessins amicaux qui se remplissent de couleur d'un seul toucher.
 
 Garde un doigt sur le dessin et sept couleurs douces apparaissent tout autour. Touche-en une et cette partie du dessin se remplit. Une petite touche reprend la même couleur. Écarte deux doigts pour zoomer sur les petits détails, et annule si tu changes d'avis. Chaque page s'enregistre toute seule : un dessin peut attendre demain.
 
 CE QU'IL Y A DEDANS
+• 48 coloriages : animaux de la ferme et du zoo, amis de la mer, véhicules, espace, musique, fruits et jeux d'hiver.
+• Edyta la brebis montre comment faire dans un court tutoriel tout en douceur et parle la langue de votre enfant.
 • Quatre sortes de pages, des plus simples aux plus remplies : un grand dessin, quelques amis, une petite scène et une page bien remplie.
 • Des animaux, des aliments, des jouets et des objets du quotidien, dessinés avec douceur.
 • Sept couleurs douces choisies pour chaque page.
@@ -151,7 +159,7 @@ POUR LES PARENTS
 • Fonctionne entièrement hors ligne.
 • Nous ne collectons aucune donnée. Les coloriages restent sur l'appareil.
 • Les réglages et la politique de confidentialité sont protégés par un contrôle parental. On peut y choisir l'une des 17 langues ou tout recommencer.
-• Un dessin fini s'enregistre dans Photos d'un seul toucher. Le partage est protégé par le contrôle parental. L'application ajoute seulement des dessins et ne lit jamais la photothèque.
+• Un dessin fini s'enregistre dans la galerie d'un seul toucher. Le partage est protégé par le contrôle parental. L'application ajoute seulement des dessins et ne lit jamais la photothèque.
 
 Les dessins viennent de Pastelki, une bibliothèque gratuite d'illustrations douces pour les petits.
 Kolorowanki is open source: github.com/tobob/kolorowanki
@@ -159,23 +167,25 @@ Kolorowanki is open source: github.com/tobob/kolorowanki
 
 ## es-ES
 
-**App name** (22/30)
+**App name** (28/30)
 ```
-Kolorowanki – Colorear
-```
-
-**Short description** (70/80)
-```
-Un libro de colorear tranquilo para niños de 2 a 5 años. Sin anuncios.
+Kolorowanki – Colorear niños
 ```
 
-**Full description** (1414/4000)
+**Short description** (76/80)
 ```
-Kolorowanki es un libro de colorear tranquilo para niños de 2 a 5 años.
+Dibujos para colorear tranquilos, de 2 a 5 años. La oveja Edyta enseña cómo.
+```
+
+**Full description** (1710/4000)
+```
+Dibujos para colorear tranquilos para niños de 2 a 5 años: dibujos grandes y amables que se llenan de color con un toque.
 
 Mantén un dedo sobre el dibujo y aparecerán siete colores suaves alrededor. Toca uno y esa parte del dibujo se rellena. Un toque rápido vuelve a usar el mismo color. Con dos dedos puedes ampliar las partes pequeñas, y deshacer si cambias de idea. Cada página se guarda sola, así que un dibujo puede esperar a mañana.
 
 QUÉ HAY DENTRO
+• 48 dibujos para colorear: animales de la granja y del zoo, amigos del mar, vehículos, el espacio, música, frutas y juegos de invierno.
+• La oveja Edyta enseña cómo se hace en un tutorial breve y tranquilo, y habla en el idioma de tu hijo.
 • Cuatro tipos de páginas, de fáciles a llenas: un dibujo grande, unos amigos, una pequeña escena y una página llena.
 • Animales, comida, juguetes y cosas de cada día, con un dibujo suave y amable.
 • Siete colores suaves elegidos para cada página.
@@ -188,7 +198,7 @@ PARA MADRES Y PADRES
 • Funciona totalmente sin conexión.
 • No recogemos ningún dato. Los dibujos se quedan en el dispositivo.
 • Los ajustes y la política de privacidad están protegidos por un control parental. Allí puedes elegir uno de 17 idiomas o empezar todo de nuevo.
-• Un dibujo terminado se guarda en Fotos con un toque. Compartirlo está tras el control parental. La app solo añade dibujos y nunca lee tu fototeca.
+• Un dibujo terminado se guarda en la galería con un toque. Compartirlo está tras el control parental. La app solo añade dibujos y nunca lee tu fototeca.
 
 Los dibujos vienen de Pastelki, una biblioteca gratuita de ilustraciones suaves para niños pequeños.
 Kolorowanki is open source: github.com/tobob/kolorowanki
@@ -201,18 +211,20 @@ Kolorowanki is open source: github.com/tobob/kolorowanki
 Kolorowanki – Da colorare
 ```
 
-**Short description** (69/80)
+**Short description** (75/80)
 ```
-Un album da colorare tranquillo per bambini dai 2 ai 5 anni. Offline.
+Disegni da colorare tranquilli per i 2-5 anni. La pecora Edyta mostra come.
 ```
 
-**Full description** (1407/4000)
+**Full description** (1704/4000)
 ```
-Kolorowanki è un album da colorare tranquillo per bambini dai 2 ai 5 anni.
+Disegni da colorare tranquilli per bambini dai 2 ai 5 anni: disegni grandi e amichevoli che si riempiono di colore con un tocco.
 
 Tieni un dito sul disegno e intorno compaiono sette colori delicati. Toccane uno e quella parte del disegno si riempie. Un tocco veloce usa di nuovo lo stesso colore. Con due dita puoi ingrandire i dettagli e annullare se cambi idea. Ogni pagina si salva da sola, così un disegno può aspettare domani.
 
 COSA C'È DENTRO
+• 48 disegni da colorare: animali della fattoria e dello zoo, amici del mare, veicoli, spazio, musica, frutta e giochi d'inverno.
+• La pecora Edyta mostra come si fa in un breve tutorial tranquillo e parla nella lingua del tuo bambino.
 • Quattro tipi di pagine, dalle più facili alle più piene: un disegno grande, qualche amico, una piccola scena e una pagina piena.
 • Animali, cibo, giocattoli e oggetti di tutti i giorni, disegnati con dolcezza.
 • Sette colori delicati scelti per ogni pagina.
@@ -225,7 +237,7 @@ PER I GENITORI
 • Funziona completamente offline.
 • Non raccogliamo alcun dato. I disegni restano sul dispositivo.
 • Le impostazioni e l'informativa sulla privacy sono protette da un controllo per adulti. Lì puoi scegliere una di 17 lingue o ricominciare tutto.
-• Un disegno finito si salva in Foto con un tocco. La condivisione è dietro il controllo per adulti. L'app aggiunge solo disegni e non legge mai la libreria foto.
+• Un disegno finito si salva nella galleria con un tocco. La condivisione è dietro il controllo per adulti. L'app aggiunge solo disegni e non legge mai la libreria foto.
 
 I disegni vengono da Pastelki, una raccolta gratuita di illustrazioni delicate per bambini piccoli.
 Kolorowanki is open source: github.com/tobob/kolorowanki
@@ -233,23 +245,25 @@ Kolorowanki is open source: github.com/tobob/kolorowanki
 
 ## pt-BR
 
-**App name** (21/30)
+**App name** (30/30)
 ```
-Kolorowanki – Colorir
-```
-
-**Short description** (67/80)
-```
-Um livro de colorir tranquilo para crianças de 2 a 5 anos. Offline.
+Kolorowanki – Colorir e Pintar
 ```
 
-**Full description** (1405/4000)
+**Short description** (77/80)
 ```
-Kolorowanki é um livro de colorir tranquilo para crianças de 2 a 5 anos.
+Desenhos para colorir calmos para crianças de 2 a 5 anos, com a ovelha Edyta.
+```
+
+**Full description** (1695/4000)
+```
+Desenhos para colorir tranquilos para crianças de 2 a 5 anos: desenhos grandes e amigáveis que se enchem de cor com um toque.
 
 Segure um dedo no desenho e sete cores suaves aparecem ao redor. Toque em uma e aquela parte do desenho é preenchida. Um toque rápido usa a mesma cor de novo. Use dois dedos para ampliar os detalhes e desfaça se mudar de ideia. Cada página é salva sozinha, então um desenho pode esperar até amanhã.
 
 O QUE TEM DENTRO
+• 48 desenhos para colorir: animais da fazenda e do zoológico, amigos do mar, veículos, espaço, música, frutas e brincadeiras de inverno.
+• A ovelha Edyta mostra como fazer em um tutorial curto e tranquilo e fala no idioma da criança.
 • Quatro tipos de página, das mais fáceis às mais cheias: um desenho grande, alguns amigos, uma pequena cena e uma página cheia.
 • Animais, comidas, brinquedos e coisas do dia a dia, com um traço suave e amigável.
 • Sete cores suaves escolhidas para cada página.
@@ -262,7 +276,7 @@ PARA PAIS E MÃES
 • Funciona totalmente offline.
 • Não coletamos nenhum dado. Os desenhos ficam no aparelho.
 • As configurações e a política de privacidade ficam atrás de um controle para adultos. Lá você escolhe um de 17 idiomas ou recomeça tudo.
-• Um desenho pronto é salvo em Fotos com um toque. Compartilhar fica atrás do controle para adultos. O app só adiciona desenhos e nunca lê sua biblioteca de fotos.
+• Um desenho pronto é salvo na galeria com um toque. Compartilhar fica atrás do controle para adultos. O app só adiciona desenhos e nunca lê sua biblioteca de fotos.
 
 Os desenhos vêm do Pastelki, uma biblioteca gratuita de ilustrações suaves para crianças pequenas.
 Kolorowanki is open source: github.com/tobob/kolorowanki
@@ -270,23 +284,25 @@ Kolorowanki is open source: github.com/tobob/kolorowanki
 
 ## pt-PT
 
-**App name** (21/30)
+**App name** (30/30)
 ```
-Kolorowanki – Colorir
-```
-
-**Short description** (70/80)
-```
-Um livro de colorir tranquilo para crianças dos 2 aos 5 anos. Offline.
+Kolorowanki – Colorir e Pintar
 ```
 
-**Full description** (1432/4000)
+**Short description** (80/80)
 ```
-Kolorowanki é um livro de colorir tranquilo para crianças dos 2 aos 5 anos.
+Desenhos para colorir calmos para crianças dos 2 aos 5 anos, com a ovelha Edyta.
+```
+
+**Full description** (1721/4000)
+```
+Desenhos para colorir tranquilos para crianças dos 2 aos 5 anos: desenhos grandes e simpáticos que se enchem de cor com um toque.
 
 Segura um dedo no desenho e aparecem sete cores suaves à volta. Toca numa e essa parte do desenho fica preenchida. Um toque rápido usa a mesma cor outra vez. Usa dois dedos para ampliar os pormenores e desfaz se mudares de ideias. Cada página guarda-se sozinha, por isso um desenho pode esperar até amanhã.
 
 O QUE TEM DENTRO
+• 48 desenhos para colorir: animais da quinta e do jardim zoológico, amigos do mar, veículos, espaço, música, fruta e brincadeiras de inverno.
+• A ovelha Edyta mostra como se faz num tutorial curto e tranquilo e fala na língua da criança.
 • Quatro tipos de página, das mais fáceis às mais cheias: um desenho grande, alguns amigos, uma pequena cena e uma página cheia.
 • Animais, comidas, brinquedos e coisas do dia a dia, com um traço suave e amigável.
 • Sete cores suaves escolhidas para cada página.
@@ -299,7 +315,7 @@ PARA OS PAIS
 • Funciona totalmente offline.
 • Não recolhemos nenhum dado. Os desenhos ficam no dispositivo.
 • As definições e a política de privacidade estão protegidas por um controlo para adultos. Aí podes escolher um de 17 idiomas ou recomeçar tudo.
-• Um desenho pronto é guardado em Fotografias com um toque. Partilhar fica atrás do controlo para adultos. A app só adiciona desenhos e nunca lê a sua biblioteca de fotografias.
+• Um desenho pronto é guardado na galeria com um toque. Partilhar fica atrás do controlo para adultos. A app só adiciona desenhos e nunca lê a sua biblioteca de fotografias.
 
 Os desenhos vêm do Pastelki, uma biblioteca gratuita de ilustrações suaves para crianças pequenas.
 Kolorowanki is open source: github.com/tobob/kolorowanki
@@ -312,18 +328,20 @@ Kolorowanki is open source: github.com/tobob/kolorowanki
 Kolorowanki – Kleurplaten
 ```
 
-**Short description** (75/80)
+**Short description** (79/80)
 ```
-Een rustig kleurboek voor kinderen van 2 tot 5 jaar. Offline, geen reclame.
+Rustige kleurplaten voor kinderen van 2-5 jaar. Edyta het schaap doet het voor.
 ```
 
-**Full description** (1407/4000)
+**Full description** (1687/4000)
 ```
-Kolorowanki is een rustig kleurboek voor kinderen van 2 tot 5 jaar.
+Rustige kleurplaten voor kinderen van 2 tot 5 jaar: grote, vriendelijke tekeningen die met één tik vol zachte kleur lopen.
 
 Houd een vinger op de tekening en er verschijnen zeven zachte kleuren omheen. Tik er een aan en dat deel van de tekening kleurt in. Een snelle tik gebruikt dezelfde kleur opnieuw. Met twee vingers zoom je in op kleine stukjes, en je kunt alles ongedaan maken. Elke bladzijde wordt vanzelf bewaard, dus een tekening kan tot morgen wachten.
 
 WAT ZIT ERIN
+• 48 kleurplaten: boerderij- en dierentuindieren, zeevriendjes, voertuigen, de ruimte, muziek, fruit en winterpret.
+• Edyta het schaap laat in een korte, rustige uitleg zien hoe het werkt en praat in de taal van je kind.
 • Vier soorten bladzijden, van makkelijk tot vol: één grote tekening, een paar vriendjes, een klein tafereel en een volle bladzijde.
 • Dieren, eten, speelgoed en dingen van elke dag, zacht en vriendelijk getekend.
 • Zeven zachte kleuren, gekozen per bladzijde.
@@ -336,7 +354,7 @@ VOOR OUDERS
 • Werkt volledig offline.
 • We verzamelen geen gegevens. De kleurplaten blijven op het apparaat.
 • Instellingen en het privacybeleid zitten achter een ouderslot. Daar kies je een van 17 talen of begin je alles opnieuw.
-• Een klare tekening bewaar je met één tik in Foto's. Delen zit achter het ouderslot. De app voegt alleen tekeningen toe en leest je fotobibliotheek nooit.
+• Een klare tekening bewaar je met één tik in de galerij. Delen zit achter het ouderslot. De app voegt alleen tekeningen toe en leest je fotobibliotheek nooit.
 
 De tekeningen komen uit Pastelki, een gratis verzameling zachte illustraties voor jonge kinderen.
 Kolorowanki is open source: github.com/tobob/kolorowanki
@@ -349,18 +367,20 @@ Kolorowanki is open source: github.com/tobob/kolorowanki
 Kolorowanki – розмальовки
 ```
 
-**Short description** (69/80)
+**Short description** (75/80)
 ```
-Спокійна розмальовка для дітей від 2 до 5 років. Офлайн, без реклами.
+Спокійні розмальовки для дітей 2-5 років. Вівця Едита показує, як малювати.
 ```
 
-**Full description** (1332/4000)
+**Full description** (1604/4000)
 ```
-Kolorowanki — спокійна розмальовка для дітей від 2 до 5 років.
+Спокійні розмальовки для дітей від 2 до 5 років: великі привітні малюнки, які одним дотиком наповнюються м'яким кольором.
 
-Потримай пальчик на малюнку, і навколо з'явиться сім м'яких кольорів. Торкнися одного, і ця частина малюнка заповниться. Швидкий дотик знову бере той самий колір. Двома пальцями можна збільшити дрібні деталі, а якщо передумаєш — скасувати. Кожна сторінка зберігається сама, тож малюнок може почекати до завтра.
+Потримай пальчик на малюнку, і навколо з'явиться сім м'яких кольорів. Торкнися одного, і ця частина малюнка заповниться. Швидкий дотик знову бере той самий колір. Двома пальцями можна збільшити дрібні деталі, а якщо передумаєш, скасувати. Кожна сторінка зберігається сама, тож малюнок може почекати до завтра.
 
 ЩО ВСЕРЕДИНІ
+• 48 розмальовок: тварини з ферми й зоопарку, морські друзі, транспорт, космос, музика, фрукти та зимові забави.
+• Вівця Едита в короткому спокійному навчанні показує, як розфарбовувати, і говорить мовою дитини.
 • Чотири види сторінок, від простих до насичених: один великий малюнок, кілька друзів, маленька сценка і повна сторінка.
 • Тварини, їжа, іграшки та звичні речі, намальовані лагідно й привітно.
 • Сім м'яких кольорів, дібраних для кожної сторінки.
@@ -373,9 +393,9 @@ Kolorowanki — спокійна розмальовка для дітей від
 • Працює повністю офлайн.
 • Ми не збираємо жодних даних. Розмальовки залишаються на пристрої.
 • Налаштування та політика конфіденційності захищені батьківським замком. Там можна вибрати одну з 17 мов або почати все заново.
-• Готовий малюнок зберігається у Фото одним дотиком. Поділитися ним можна лише за батьківським замком. Застосунок лише додає малюнки й ніколи не читає медіатеку.
+• Готовий малюнок зберігається в галереї одним дотиком. Поділитися ним можна лише за батьківським замком. Застосунок лише додає малюнки й ніколи не читає медіатеку.
 
-Малюнки взято з Pastelki — безкоштовної бібліотеки лагідних ілюстрацій для малят.
+Малюнки взято з Pastelki, безкоштовної бібліотеки лагідних ілюстрацій для малят.
 Kolorowanki is open source: github.com/tobob/kolorowanki
 ```
 
@@ -386,18 +406,20 @@ Kolorowanki is open source: github.com/tobob/kolorowanki
 Kolorowanki – omalovánky
 ```
 
-**Short description** (70/80)
+**Short description** (71/80)
 ```
-Klidné omalovánky pro děti od 2 do 5 let. Offline, bez reklam a triků.
+Klidné omalovánky pro děti 2-5 let. Ovečka Edyta ukáže, jak vybarvovat.
 ```
 
-**Full description** (1246/4000)
+**Full description** (1523/4000)
 ```
-Kolorowanki jsou klidné omalovánky pro děti od 2 do 5 let.
+Klidné omalovánky pro děti od 2 do 5 let: velké, přátelské obrázky, které se jedním klepnutím vyplní jemnou barvou.
 
 Podrž prst na obrázku a kolem se objeví sedm jemných barev. Klepni na jednu a ta část obrázku se vybarví. Rychlé klepnutí použije stejnou barvu znovu. Dvěma prsty přiblížíš malé kousky, a když si to rozmyslíš, vrátíš krok. Každá stránka se ukládá sama, takže obrázek může počkat do zítřka.
 
 CO JE UVNITŘ
+• 48 omalovánek: zvířátka ze statku a ze zoo, mořští kamarádi, dopravní prostředky, vesmír, hudba, ovoce a zimní radovánky.
+• Ovečka Edyta v krátkém klidném návodu ukáže, jak vybarvovat, a mluví jazykem vašeho dítěte.
 • Čtyři druhy stránek, od snadných po plné: jeden velký obrázek, pár kamarádů, malá scénka a plná stránka.
 • Zvířátka, jídlo, hračky a věci kolem nás, nakreslené jemně a přátelsky.
 • Sedm jemných barev vybraných ke každé stránce.
@@ -410,7 +432,7 @@ PRO RODIČE
 • Funguje úplně offline.
 • Nesbíráme žádná data. Omalovánky zůstávají v zařízení.
 • Nastavení a zásady ochrany soukromí jsou za rodičovským zámkem. Tam vyberete jeden ze 17 jazyků nebo začnete vše znovu.
-• Hotový obrázek se jedním klepnutím uloží do Fotek. Sdílení je za rodičovským zámkem. Aplikace obrázky jen přidává a nikdy nečte knihovnu fotek.
+• Hotový obrázek se jedním klepnutím uloží do galerie. Sdílení je za rodičovským zámkem. Aplikace obrázky jen přidává a nikdy nečte knihovnu fotek.
 
 Obrázky pocházejí z Pastelki, bezplatné knihovny jemných ilustrací pro malé děti.
 Kolorowanki is open source: github.com/tobob/kolorowanki
@@ -425,16 +447,18 @@ Kolorowanki – omaľovánky
 
 **Short description** (74/80)
 ```
-Pokojné omaľovánky pre deti od 2 do 5 rokov. Offline, bez reklám a trikov.
+Pokojné omaľovánky pre deti 2-5 rokov. Ovečka Edyta ukáže, ako vyfarbovať.
 ```
 
-**Full description** (1279/4000)
+**Full description** (1561/4000)
 ```
-Kolorowanki sú pokojné omaľovánky pre deti od 2 do 5 rokov.
+Pokojné omaľovánky pre deti od 2 do 5 rokov: veľké, priateľské obrázky, ktoré sa jedným ťuknutím vyplnia jemnou farbou.
 
 Podrž prst na obrázku a okolo sa objaví sedem jemných farieb. Ťukni na jednu a tá časť obrázka sa vyfarbí. Rýchle ťuknutie použije rovnakú farbu znova. Dvoma prstami priblížiš malé kúsky, a keď si to rozmyslíš, vrátiš krok. Každá stránka sa ukladá sama, takže obrázok môže počkať do zajtra.
 
 ČO JE VNÚTRI
+• 48 omaľovánok: zvieratká z farmy a zo zoo, morskí kamaráti, dopravné prostriedky, vesmír, hudba, ovocie a zimné radovánky.
+• Ovečka Edyta v krátkom pokojnom návode ukáže, ako vyfarbovať, a hovorí jazykom vášho dieťaťa.
 • Štyri druhy stránok, od ľahkých po plné: jeden veľký obrázok, pár kamarátov, malá scénka a plná stránka.
 • Zvieratká, jedlo, hračky a veci okolo nás, nakreslené jemne a priateľsky.
 • Sedem jemných farieb vybraných ku každej stránke.
@@ -447,7 +471,7 @@ PRE RODIČOV
 • Funguje úplne offline.
 • Nezbierame žiadne údaje. Omaľovánky zostávajú v zariadení.
 • Nastavenia a zásady ochrany súkromia sú za rodičovským zámkom. Tam vyberiete jeden zo 17 jazykov alebo začnete všetko odznova.
-• Hotový obrázok sa jedným ťuknutím uloží do Fotiek. Zdieľanie je za rodičovským zámkom. Aplikácia obrázky len pridáva a nikdy nečíta knižnicu fotiek.
+• Hotový obrázok sa jedným ťuknutím uloží do galérie. Zdieľanie je za rodičovským zámkom. Aplikácia obrázky len pridáva a nikdy nečíta knižnicu fotiek.
 
 Obrázky pochádzajú z Pastelki, bezplatnej knižnice jemných ilustrácií pre malé deti.
 Kolorowanki is open source: github.com/tobob/kolorowanki
@@ -460,18 +484,20 @@ Kolorowanki is open source: github.com/tobob/kolorowanki
 Kolorowanki – Målarbok
 ```
 
-**Short description** (67/80)
+**Short description** (72/80)
 ```
-En lugn målarbok för barn mellan 2 och 5 år. Offline, ingen reklam.
+Lugna målarbilder för barn 2-5 år. Fåret Edyta visar hur man färglägger.
 ```
 
-**Full description** (1307/4000)
+**Full description** (1548/4000)
 ```
-Kolorowanki är en lugn målarbok för barn mellan 2 och 5 år.
+Lugna målarbilder för barn mellan 2 och 5 år: stora, vänliga bilder som fylls med mjuk färg med ett tryck.
 
 Håll ett finger på bilden så dyker sju mjuka färger upp runt den. Tryck på en så fylls den delen av bilden. Ett snabbt tryck tar samma färg igen. Nyp med två fingrar för att zooma in på små delar, och ångra om du ändrar dig. Varje sida sparas av sig själv, så en bild kan vänta till i morgon.
 
 DET HÄR FINNS
+• 48 målarbilder: djur från bondgården och zoo, havsvänner, fordon, rymden, musik, frukt och vinterlek.
+• Fåret Edyta visar hur man gör i en kort, lugn genomgång och pratar ditt barns språk.
 • Fyra sorters sidor, från lätta till fulla: en stor bild, några kompisar, en liten scen och en full sida.
 • Djur, mat, leksaker och vardagssaker, ritade mjukt och vänligt.
 • Sju mjuka färger utvalda för varje sida.
@@ -484,7 +510,7 @@ FÖR FÖRÄLDRAR
 • Fungerar helt offline.
 • Vi samlar inte in några data. Målningarna stannar på enheten.
 • Inställningar och integritetspolicy ligger bakom ett föräldralås. Där kan du välja ett av 17 språk eller börja om alla sidor.
-• En färdig bild sparas i Bilder med ett tryck. Delning finns bakom föräldralåset. Appen lägger bara till bilder och läser aldrig ditt bildbibliotek.
+• En färdig bild sparas i galleriet med ett tryck. Delning finns bakom föräldralåset. Appen lägger bara till bilder och läser aldrig ditt bildbibliotek.
 
 Bilderna kommer från Pastelki, ett gratis bibliotek med mjuka illustrationer för små barn.
 Kolorowanki is open source: github.com/tobob/kolorowanki
@@ -497,18 +523,20 @@ Kolorowanki is open source: github.com/tobob/kolorowanki
 Kolorowanki – De colorat
 ```
 
-**Short description** (73/80)
+**Short description** (74/80)
 ```
-O carte de colorat liniștită pentru copii între 2 și 5 ani. Fără reclame.
+Desene de colorat liniștite pentru copii de 2-5 ani. Oița Edyta arată cum.
 ```
 
-**Full description** (1418/4000)
+**Full description** (1700/4000)
 ```
-Kolorowanki este o carte de colorat liniștită pentru copii între 2 și 5 ani.
+Desene de colorat liniștite pentru copii între 2 și 5 ani: desene mari și prietenoase care se umplu de culoare cu o atingere.
 
 Ține un deget pe desen și în jur apar șapte culori blânde. Atinge una și acea parte a desenului se umple. O atingere scurtă folosește din nou aceeași culoare. Cu două degete poți mări detaliile mici și poți anula dacă te răzgândești. Fiecare pagină se salvează singură, așa că un desen poate aștepta până mâine.
 
 CE GĂSIȚI ÎNĂUNTRU
+• 48 de desene de colorat: animale de la fermă și de la zoo, prieteni din mare, vehicule, spațiu, muzică, fructe și joacă de iarnă.
+• Oița Edyta arată cum se face într-un tutorial scurt și liniștit și vorbește în limba copilului.
 • Patru feluri de pagini, de la ușoare la pline: un desen mare, câțiva prieteni, o scenă mică și o pagină plină.
 • Animale, mâncare, jucării și lucruri de zi cu zi, desenate blând și prietenos.
 • Șapte culori blânde alese pentru fiecare pagină.
@@ -521,7 +549,7 @@ PENTRU PĂRINȚI
 • Funcționează complet offline.
 • Nu colectăm niciun fel de date. Desenele rămân pe dispozitiv.
 • Setările și politica de confidențialitate sunt protejate de o barieră pentru părinți. Acolo poți alege una din 17 limbi sau poți lua totul de la capăt.
-• Un desen terminat se salvează în Poze cu o singură atingere. Distribuirea este după bariera pentru părinți. Aplicația doar adaugă desene și nu citește niciodată biblioteca foto.
+• Un desen terminat se salvează în galerie cu o singură atingere. Distribuirea este după bariera pentru părinți. Aplicația doar adaugă desene și nu citește niciodată biblioteca foto.
 
 Desenele vin din Pastelki, o bibliotecă gratuită de ilustrații blânde pentru copii mici.
 Kolorowanki is open source: github.com/tobob/kolorowanki
@@ -534,18 +562,20 @@ Kolorowanki is open source: github.com/tobob/kolorowanki
 Kolorowanki – Kifestő
 ```
 
-**Short description** (72/80)
+**Short description** (78/80)
 ```
-Nyugodt kifestő 2–5 éves gyerekeknek. Offline, reklám és trükkök nélkül.
+Nyugodt kifestő 2-5 éves gyerekeknek. Edyta, a bárány megmutatja, hogyan kell.
 ```
 
-**Full description** (1357/4000)
+**Full description** (1651/4000)
 ```
-A Kolorowanki nyugodt kifestő 2–5 éves gyerekeknek.
+Nyugodt kifestő 2-5 éves gyerekeknek: nagy, barátságos képek, amelyek egy koppintással megtelnek lágy színnel.
 
 Tartsd az ujjad a képen, és körülötte megjelenik hét lágy szín. Koppints egyre, és a kép az a része kiszíneződik. Egy gyors koppintás újra ugyanazt a színt használja. Két ujjal ránagyíthatsz az apró részekre, és visszavonhatod, ha meggondolod magad. Minden oldal magától mentődik, így egy kép várhat holnapig.
 
 MI VAN BENNE
+• 48 kifestő oldal: tanyasi és állatkerti állatok, tengeri barátok, járművek, világűr, zene, gyümölcsök és téli játékok.
+• Edyta, a bárány egy rövid, nyugodt bemutatóban megmutatja, hogyan kell színezni, és a gyermek nyelvén beszél.
 • Négyféle oldal, a könnyűtől a zsúfoltig: egy nagy kép, néhány barát, egy kis jelenet és egy teli oldal.
 • Állatok, ételek, játékok és hétköznapi tárgyak, szelíd, barátságos rajzokon.
 • Hét lágy szín minden oldalhoz válogatva.
@@ -558,7 +588,7 @@ SZÜLŐKNEK
 • Teljesen offline működik.
 • Semmilyen adatot nem gyűjtünk. A színezések az eszközön maradnak.
 • A beállítások és az adatvédelmi tájékoztató szülői zár mögött vannak. Ott 17 nyelv közül választhatsz, vagy újrakezdheted az összes oldalt.
-• A kész kép egy koppintással a Fotókba menthető. A megosztás a szülői zár mögött van. Az alkalmazás csak hozzáad képeket, és soha nem olvassa a fotókönyvtárat.
+• A kész kép egy koppintással a galériába menthető. A megosztás a szülői zár mögött van. Az alkalmazás csak hozzáad képeket, és soha nem olvassa a fotókönyvtárat.
 
 A képek a Pastelki gyűjteményből származnak, amely kisgyerekeknek készült szelíd illusztrációk ingyenes könyvtára.
 Kolorowanki is open source: github.com/tobob/kolorowanki
@@ -571,18 +601,20 @@ Kolorowanki is open source: github.com/tobob/kolorowanki
 Kolorowanki – Boyama
 ```
 
-**Short description** (75/80)
+**Short description** (77/80)
 ```
-2-5 yaş arası çocuklar için sakin bir boyama kitabı. Çevrimdışı, reklamsız.
+2-5 yaş için sakin boyama sayfaları. Koyun Edyta nasıl boyanacağını gösterir.
 ```
 
-**Full description** (1392/4000)
+**Full description** (1659/4000)
 ```
-Kolorowanki, 2-5 yaş arası çocuklar için sakin bir boyama kitabıdır.
+2-5 yaş çocuklar için sakin boyama sayfaları: tek dokunuşla yumuşak renklerle dolan büyük, sevimli resimler.
 
 Parmağını resmin üzerinde tut, etrafında yedi yumuşak renk belirsin. Birine dokun, resmin o bölümü boyansın. Hızlı bir dokunuş aynı rengi yeniden kullanır. İki parmakla küçük yerleri yakınlaştırabilir, fikrini değiştirirsen geri alabilirsin. Her sayfa kendiliğinden kaydedilir; bir resim yarını bekleyebilir.
 
 İÇİNDE NELER VAR
+• 48 boyama sayfası: çiftlik ve hayvanat bahçesi hayvanları, deniz arkadaşları, taşıtlar, uzay, müzik, meyveler ve kış eğlencesi.
+• Koyun Edyta kısa ve sakin bir eğitimde nasıl boyanacağını gösterir ve çocuğunuzun dilinde konuşur.
 • Kolaydan doluya dört tür sayfa: tek büyük resim, birkaç arkadaş, küçük bir sahne ve dolu bir sayfa.
 • Hayvanlar, yiyecekler, oyuncaklar ve günlük eşyalar, yumuşak ve sevimli çizimlerle.
 • Her sayfa için seçilmiş yedi yumuşak renk.
@@ -595,7 +627,7 @@ EBEVEYNLER İÇİN
 • Tamamen çevrimdışı çalışır.
 • Hiçbir veri toplamıyoruz. Boyamalar cihazda kalır.
 • Ayarlar ve gizlilik politikası bir ebeveyn kilidinin arkasındadır. Orada 17 dilden birini seçebilir ya da tüm sayfalara yeniden başlayabilirsiniz.
-• Biten resim tek dokunuşla Fotoğraflar'a kaydedilir. Paylaşma ebeveyn kilidinin arkasındadır. Uygulama yalnızca resim ekler ve fotoğraf arşivinizi asla okumaz.
+• Biten resim tek dokunuşla Galeri'ye kaydedilir. Paylaşma ebeveyn kilidinin arkasındadır. Uygulama yalnızca resim ekler ve fotoğraf arşivinizi asla okumaz.
 
 Resimler, küçük çocuklar için yumuşak çizimlerden oluşan ücretsiz Pastelki kütüphanesinden geliyor.
 Kolorowanki is open source: github.com/tobob/kolorowanki
@@ -608,18 +640,20 @@ Kolorowanki is open source: github.com/tobob/kolorowanki
 Kolorowanki – やさしいぬりえ
 ```
 
-**Short description** (27/80)
+**Short description** (35/80)
 ```
-2〜5歳向けのおだやかなぬりえ。オフライン、広告なし。
+2〜5歳向けのおだやかなぬりえ。ひつじのエディタがぬりかたを教えます。
 ```
 
-**Full description** (727/4000)
+**Full description** (848/4000)
 ```
-Kolorowanki は、2〜5歳の子どものための、おだやかなぬりえアプリです。
+2〜5歳の子どものための、おだやかなぬりえ。大きくてやさしい絵が、タップひとつでやわらかい色にそまります。
 
 絵の上で指を押したままにすると、まわりに7つのやさしい色があらわれます。色をタップすると、その部分がぬられます。すばやくタップすると同じ色をもう一度使えます。2本の指で細かいところを拡大でき、気が変わったら元に戻せます。どのページも自動で保存されるので、続きはまた明日でも大丈夫です。
 
 なかみ
+• ぬりえは48ページ。牧場と動物園の動物、海のなかま、のりもの、宇宙、音楽、くだもの、冬のあそび。
+• ひつじのエディタが、短くておだやかなチュートリアルでぬりかたを教えてくれます。お子さまの言語で話します。
 • かんたんなものからにぎやかなものまで、4種類のページ：おおきな絵ひとつ、なかよしの仲間、ちいさな景色、にぎやかなページ。
 • 動物、食べもの、おもちゃ、身のまわりのものを、やさしいタッチで描いています。
 • ページごとに選んだ7つのやさしい色。
@@ -632,7 +666,7 @@ Kolorowanki は、2〜5歳の子どものための、おだやかなぬりえア
 • 完全にオフラインで動作します。
 • データは一切収集しません。ぬりえは端末の中だけに保存されます。
 • 設定とプライバシーポリシーは保護者向けのロックの先にあります。17の言語から選んだり、すべてのページを最初からやり直したりできます。
-• できあがった絵は、ワンタップで写真に保存できます。共有は保護者向けのロックの先にあります。アプリは絵を追加するだけで、フォトライブラリを読むことはありません。
+• できあがった絵は、ワンタップでギャラリーに保存できます。共有は保護者向けのロックの先にあります。アプリは絵を追加するだけで、フォトライブラリを読むことはありません。
 
 絵は、小さな子ども向けのやさしいイラストを集めた無料ライブラリ Pastelki のものです。
 Kolorowanki is open source: github.com/tobob/kolorowanki
@@ -645,18 +679,20 @@ Kolorowanki is open source: github.com/tobob/kolorowanki
 Kolorowanki – 安静涂色
 ```
 
-**Short description** (28/80)
+**Short description** (30/80)
 ```
-给 2 到 5 岁孩子的安静涂色书。离线使用，没有广告。
+给 2 到 5 岁孩子的安静涂色画，小羊伊迪塔教孩子怎么涂。
 ```
 
-**Full description** (513/4000)
+**Full description** (603/4000)
 ```
-Kolorowanki 是一本给 2 到 5 岁孩子的安静涂色书。
+给 2 到 5 岁孩子的安静涂色画：大大的、可爱的图画，轻点一下就填满柔和的颜色。
 
 用手指按住图画，周围会出现七种柔和的颜色。点一种颜色，那一块就会被涂满。轻点一下会再次使用同一种颜色。两根手指可以放大细小的地方，改变主意时可以撤销。每一页都会自动保存，一幅画可以留到明天再画。
 
 里面有什么
+• 48 页涂色画：农场和动物园的动物、海洋朋友、交通工具、太空、音乐、水果和冬天的游戏。
+• 小羊伊迪塔用一段简短、安静的教程示范怎么涂色，并用孩子的语言说话。
 • 从简单到丰富的四种页面：一幅大图、几个好朋友、一个小场景和满满一页。
 • 动物、食物、玩具和日常物品，画风温柔可爱。
 • 每一页都配好了七种柔和的颜色。
@@ -669,8 +705,125 @@ Kolorowanki 是一本给 2 到 5 岁孩子的安静涂色书。
 • 完全离线使用。
 • 我们不收集任何数据。涂色作品只保存在设备上。
 • 设置和隐私政策在家长验证之后。您可以在那里选择 17 种语言之一，或让所有页面重新开始。
-• 完成的图画轻点一下即可保存到照片。分享需先通过家长验证。应用只添加图画，从不读取您的照片图库。
+• 完成的图画轻点一下即可保存到相册。分享需先通过家长验证。应用只添加图画，从不读取您的照片图库。
 
 图画来自 Pastelki，一个为幼儿准备的温柔插画免费图库。
+Kolorowanki is open source: github.com/tobob/kolorowanki
+```
+
+## en-GB
+
+**App name** (28/30)
+```
+Kolorowanki – Kids Colouring
+```
+
+**Short description** (77/80)
+```
+Calm colouring pages for kids aged 2-5, with Edyta the sheep to show the way.
+```
+
+**Full description** (1563/4000)
+```
+Calm colouring pages for toddlers and kids aged 2 to 5: big, friendly pictures where one tap fills a space with soft colour.
+
+Hold a finger on the picture and a ring of seven soft colours appears. Tap one and that part of the picture fills with colour. A quick tap uses the same colour again. Pinch to zoom in on small parts, and undo if you change your mind. Every page saves by itself, so a picture can wait for tomorrow.
+
+WHAT'S INSIDE
+• 48 pages to colour: farm and zoo animals, sea friends, vehicles, space, music, fruit and snowy winter fun.
+• Edyta the sheep shows how in a short, gentle tutorial and speaks in your child's language.
+• Four kinds of pages, from easy to busy: one big picture, a few friends, a little scene and a full page.
+• Animals, food, toys and everyday things, drawn in a gentle, friendly style.
+• Seven soft colours chosen for each page.
+
+CALM BY DESIGN
+No timers, no scores, no streaks and no rewards for playing longer. Nothing flashes and nothing is loud. There is no wrong way to colour.
+
+FOR PARENTS
+• No ads.
+• Works fully offline.
+• We collect no data. Colourings stay on the device.
+• Settings and the privacy policy are behind a parental gate. There you can pick one of 17 languages or start all pages again.
+• A finished picture can be saved to the gallery with one tap. Sharing it is behind the parental gate. The app only adds pictures and never reads your photo library.
+
+The pictures come from Pastelki, a free library of gentle illustrations for small children.
+Kolorowanki is open source: github.com/tobob/kolorowanki
+```
+
+## fr-CA
+
+**App name** (30/30)
+```
+Kolorowanki – Coloriage enfant
+```
+
+**Short description** (76/80)
+```
+Coloriages tout doux pour les 2-5 ans. Edyta la brebis montre comment faire.
+```
+
+**Full description** (1819/4000)
+```
+Des coloriages tout doux pour les enfants de 2 à 5 ans : de grands dessins amicaux qui se remplissent de couleur d'un seul toucher.
+
+Garde un doigt sur le dessin et sept couleurs douces apparaissent tout autour. Touche-en une et cette partie du dessin se remplit. Une petite touche reprend la même couleur. Écarte deux doigts pour zoomer sur les petits détails, et annule si tu changes d'avis. Chaque page s'enregistre toute seule : un dessin peut attendre demain.
+
+CE QU'IL Y A DEDANS
+• 48 coloriages : animaux de la ferme et du zoo, amis de la mer, véhicules, espace, musique, fruits et jeux d'hiver.
+• Edyta la brebis montre comment faire dans un court tutoriel tout en douceur et parle la langue de votre enfant.
+• Quatre sortes de pages, des plus simples aux plus remplies : un grand dessin, quelques amis, une petite scène et une page bien remplie.
+• Des animaux, des aliments, des jouets et des objets du quotidien, dessinés avec douceur.
+• Sept couleurs douces choisies pour chaque page.
+
+PENSÉ POUR LE CALME
+Pas de chrono, pas de score, pas de séries ni de récompenses pour jouer plus longtemps. Rien ne clignote et rien n'est bruyant. On ne peut pas mal colorier.
+
+POUR LES PARENTS
+• Sans publicité.
+• Fonctionne entièrement hors ligne.
+• Nous ne collectons aucune donnée. Les coloriages restent sur l'appareil.
+• Les réglages et la politique de confidentialité sont protégés par un contrôle parental. On peut y choisir l'une des 17 langues ou tout recommencer.
+• Un dessin fini s'enregistre dans la galerie d'un seul toucher. Le partage est protégé par le contrôle parental. L'application ajoute seulement des dessins et ne lit jamais la photothèque.
+
+Les dessins viennent de Pastelki, une bibliothèque gratuite d'illustrations douces pour les petits.
+Kolorowanki is open source: github.com/tobob/kolorowanki
+```
+
+## es-419
+
+**App name** (28/30)
+```
+Kolorowanki – Colorear niños
+```
+
+**Short description** (77/80)
+```
+Dibujos para colorear para niños de 2 a 5 años, con la oveja Edyta como guía.
+```
+
+**Full description** (1710/4000)
+```
+Dibujos para colorear tranquilos para niños de 2 a 5 años: dibujos grandes y amables que se llenan de color con un toque.
+
+Mantén un dedo sobre el dibujo y aparecerán siete colores suaves alrededor. Toca uno y esa parte del dibujo se rellena. Un toque rápido vuelve a usar el mismo color. Con dos dedos puedes ampliar las partes pequeñas, y deshacer si cambias de idea. Cada página se guarda sola, así que un dibujo puede esperar a mañana.
+
+QUÉ HAY DENTRO
+• 48 dibujos para colorear: animales de la granja y del zoo, amigos del mar, vehículos, el espacio, música, frutas y juegos de invierno.
+• La oveja Edyta enseña cómo se hace en un tutorial breve y tranquilo, y habla en el idioma de tu hijo.
+• Cuatro tipos de páginas, de fáciles a llenas: un dibujo grande, unos amigos, una pequeña escena y una página llena.
+• Animales, comida, juguetes y cosas de cada día, con un dibujo suave y amable.
+• Siete colores suaves elegidos para cada página.
+
+PENSADO PARA LA CALMA
+Sin tiempo límite, sin puntos, sin rachas y sin premios por jugar más rato. Nada parpadea y nada suena fuerte. No hay forma de colorear mal.
+
+PARA MADRES Y PADRES
+• Sin anuncios.
+• Funciona totalmente sin conexión.
+• No recogemos ningún dato. Los dibujos se quedan en el dispositivo.
+• Los ajustes y la política de privacidad están protegidos por un control parental. Allí puedes elegir uno de 17 idiomas o empezar todo de nuevo.
+• Un dibujo terminado se guarda en la galería con un toque. Compartirlo está tras el control parental. La app solo añade dibujos y nunca lee tu fototeca.
+
+Los dibujos vienen de Pastelki, una biblioteca gratuita de ilustraciones suaves para niños pequeños.
 Kolorowanki is open source: github.com/tobob/kolorowanki
 ```
