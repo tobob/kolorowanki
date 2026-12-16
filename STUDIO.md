@@ -60,3 +60,4 @@ Plik studia: czytaj go zanim zaczniesz pracę nad aplikacją, a po każdej istot
 - 2026-12-12 20:35 — wersja 1.0.9 → 1.0.10 (każdy upload do sklepu = nowa wersja): Refreshed pictures and small improvements.
 - 2026-12-12 20:36 — build android (production) wysłany na EAS
 - 2026-12-16 21:49 — wersja 1.0.10 → 1.0.11 (każdy upload do sklepu = nowa wersja): Refreshed pictures and small improvements.
+- 2026-12-16 21:51 — build ios (production) wysłany na EAS
