@@ -562,7 +562,7 @@ ASO = {
     "pl": dict(
         name="Kolorowanki dla dzieci",
         subtitle="Spokojne malowanie od 2 lat",
-        keywords="gry,gra,maluch,kolorowanka,malowanka,rysowanie,kredki,przedszkolak,zwierzęta,bez reklam,latka,3,4",
+        keywords="gra,maluch,malowanka,rysowanie,kredki,przedszkolak,zwierzęta,bez reklam,latka,3,4,obrazki,edukacyjna",
         promo="Zima w Kolorowankach: bałwanek, rękawiczki i pingwinek na lodzie. 48 spokojnych stron dla dzieci od 2 do 5 lat, a owca Edyta pokazuje, jak kolorować. Offline.",
         short="Spokojne kolorowanki dla dzieci 2-5 lat. Owca Edyta pokazuje, jak kolorować.",
         intro="Spokojne kolorowanki dla dzieci od 2 do 5 lat: duże, przyjazne obrazki, które jednym stuknięciem wypełniają się miękkim kolorem.",
