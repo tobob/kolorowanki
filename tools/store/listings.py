@@ -560,7 +560,8 @@ ASO = {
         ],
     ),
     "pl": dict(
-        name="Kolorowanki dla dzieci",
+        name="Kolorowanki dla dzieci – Edyta",
+        play_name="Kolorowanki dla dzieci",   # App Store: "Kolorowanki dla dzieci" is taken by another app (Bob 2026-12-16)
         subtitle="Spokojne malowanie od 2 lat",
         keywords="gra,maluch,malowanka,rysowanie,kredki,przedszkolak,zwierzęta,bez reklam,latka,3,4,obrazki,edukacyjna",
         promo="Zima w Kolorowankach: bałwanek, rękawiczki i pingwinek na lodzie. 48 spokojnych stron dla dzieci od 2 do 5 lat, a owca Edyta pokazuje, jak kolorować. Offline.",
@@ -959,7 +960,7 @@ def main():
         # store/play/listing/<locale>.json (bin/play push-listing); release_notes are kept.
         f = ROOT / "store/play/listing" / f"{loc}.json"
         prev_play = json.loads(f.read_text()) if f.exists() else {}
-        listing = {"title": c["name"], "short_description": c["short"], "full_description": d}
+        listing = {"title": c.get("play_name", c["name"]), "short_description": c["short"], "full_description": d}
         if prev_play.get("release_notes"):
             listing["release_notes"] = prev_play["release_notes"]
         f.write_text(json.dumps(listing, ensure_ascii=False, indent=2) + "\n")

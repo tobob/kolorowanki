@@ -50,9 +50,9 @@ Kolorowanki is open source: github.com/tobob/kolorowanki
 
 ## pl-PL
 
-**App name** (22/30)
+**App name** (30/30)
 ```
-Kolorowanki dla dzieci
+Kolorowanki dla dzieci – Edyta
 ```
 
 **Short description** (76/80)
