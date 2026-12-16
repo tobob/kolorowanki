@@ -2,7 +2,6 @@ import { router, useRootNavigationState } from 'expo-router';
 import { useEffect, useMemo, type ReactNode } from 'react';
 import { Pressable, ScrollView, StyleSheet, useWindowDimensions, View, type StyleProp, type ViewStyle } from 'react-native';
 import Animated, { useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Path } from 'react-native-svg';
 
 import { useMusic } from '@/audio/music';
@@ -19,6 +18,7 @@ import { useColoredIds } from '@/coloring/store';
 import type { Fills, Level, Page } from '@/coloring/types';
 import { MOTION, RADIUS, SHADOW, TONE } from '@/constants/ui';
 import { useLang, useT } from '@/i18n';
+import { useAppInsets } from '@/shell/insets';
 import { isTutorialSeen, usePrefs } from '@/shell/prefs';
 
 const LEVELS: Level[] = [1, 2, 3, 4];
@@ -35,7 +35,7 @@ export default function Home() {
   const t = useT();
   const lang = useLang();
   const { width, height } = useWindowDimensions();
-  const insets = useSafeAreaInsets();
+  const insets = useAppInsets();
   const colored = useColoredIds();
   const { lastPageId } = usePrefs();
   useMusic('theme');
@@ -49,18 +49,20 @@ export default function Home() {
     router.push('/tutorial');
   }, [navKey]);
 
-  const wide = width >= 600;
+  // the Screen pads left/right by the insets (the iPhone Duo's rail): lay out in what is left
+  const avail = width - insets.left - insets.right;
+  const wide = avail >= 600;
   const pad = wide ? 40 : 20;
   const gap = wide ? 24 : 14;
-  const content = Math.min(width - 2 * pad, 880);
+  const content = Math.min(avail - 2 * pad, 880);
   const hero = wide ? 200 : 124;
   const last = lastPageId && colored.has(lastPageId) ? getPage(lastPageId) : undefined;
   const cont = last ? (wide ? 104 : 84) + gap : 0;
 
   // Four cards in two columns that fit on one screen when they can (small phones scroll a little).
-  const avail = height - insets.top - insets.bottom - TOP - hero - cont - gap - 20;
+  const availH = height - insets.top - insets.bottom - TOP - hero - cont - gap - 20;
   const byWidth = (content - gap) / 2 - 2 * CARD_PAD;
-  const byHeight = (((avail - gap) / 2 - 2 * CARD_PAD - (wide ? FOOTER_WIDE : FOOTER)) * 3) / 4;
+  const byHeight = (((availH - gap) / 2 - 2 * CARD_PAD - (wide ? FOOTER_WIDE : FOOTER)) * 3) / 4;
   const thumb = Math.floor(Math.max(110, Math.min(byWidth, byHeight)));
 
   return (

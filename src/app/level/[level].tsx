@@ -1,4 +1,5 @@
 import { router, useLocalSearchParams } from 'expo-router';
+import { useAppInsets } from '@/shell/insets';
 import { goBack } from '@/shell/nav';
 import { FlatList, Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
 import Animated, { useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
@@ -25,7 +26,10 @@ export default function LevelScreen() {
   const t = useT();
   const level = toLevel(useLocalSearchParams<{ level: string }>().level);
   const pages = pagesOfLevel(level);
-  const { width } = useWindowDimensions();
+  const { width: winW } = useWindowDimensions();
+  const insets = useAppInsets();
+  // the Screen pads left/right by the insets (the iPhone Duo's rail): lay the grid out in what is left
+  const width = winW - insets.left - insets.right;
   useMusic('theme');
 
   const pad = width >= 600 ? 36 : 20;

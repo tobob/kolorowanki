@@ -28,10 +28,10 @@ import { StatusBar } from 'expo-status-bar';
 import { useEffect, useRef, useState } from 'react';
 import { StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import Animated, { FadeIn, FadeOut, makeMutable, useAnimatedStyle, useSharedValue, withDelay, withRepeat, withSequence, withTiming } from 'react-native-reanimated';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { MusicToggle } from '@/components/music-toggle';
 import { useT } from '@/i18n';
+import { useAppInsets } from '@/shell/insets';
 import { goBack } from '@/shell/nav';
 
 import { samplePage } from './__fixtures__/sample-page';
@@ -87,7 +87,7 @@ export function ColoringScreen({ pageId }: { pageId: string }) {
 }
 
 function Missing() {
-  const insets = useSafeAreaInsets();
+  const insets = useAppInsets();
   const { width } = useWindowDimensions();
   const bar = toolbarSizes(width);
   return <Toolbar sizes={bar} inset={insets} left={<BackButton size={bar.big} onPress={goBack} />} />;
@@ -97,7 +97,7 @@ type Ring = { r: number; x: number; y: number };
 
 function Coloring({ page }: { page: Page }) {
   const t = useT();
-  const insets = useSafeAreaInsets();
+  const insets = useAppInsets();
 
   // ----- state -----
   const [fills, setFills] = useState<Fills>(() => loadFills(page.id));
@@ -165,7 +165,8 @@ function Coloring({ page }: { page: Page }) {
     const progress = makeMutable(0);
     setHighlight({ r, progress });
     progress.set(withTiming(1, { duration: 220, easing: MOTION.easeOut }));
-    setRing({ r, x, y: y + areaTop });
+    // x is relative to the drawing area, which sits inside the left inset (the iPhone Duo's rail)
+    setRing({ r, x: x + insets.left, y: y + areaTop });
   };
 
   const closeRing = () => {
@@ -239,31 +240,34 @@ function Coloring({ page }: { page: Page }) {
         }
       />
 
-      <ZoomCanvas page={page} fills={fills} fade={fade} highlight={highlight} onTap={onTap} onHold={onHold} active={pageActive} radius={RADIUS} shadow={SHADOW.soft} style={styles.area}>
-        {showHint && <FirstHint text={t('coloring.hint')} />}
-      </ZoomCanvas>
+      {/* the picture and the tray stay clear of the side insets (the iPhone Duo's vertical status-bar rail) */}
+      <View style={[styles.body, { paddingLeft: insets.left, paddingRight: insets.right }]}>
+        <ZoomCanvas page={page} fills={fills} fade={fade} highlight={highlight} onTap={onTap} onHold={onHold} active={pageActive} radius={RADIUS} shadow={SHADOW.soft} style={styles.area}>
+          {showHint && <FirstHint text={t('coloring.hint')} />}
+        </ZoomCanvas>
 
-      {/* When the picture is finished the "All done!" card takes the tray's place (never covering the picture). */}
-      {done && !ring ? (
-        <DoneCard
-          page={page}
-          fills={fills}
-          bottomInset={insets.bottom}
-          hasNext={next !== null}
-          onNext={goNext}
-          onSave={saver.ask}
-          onKeep={() => setDone(false)}
-        />
-      ) : (
-        <PaletteTray
-          colors={page.palette}
-          selected={lastColor}
-          onSelect={selectFromTray}
-          width={w - insets.left - insets.right}
-          bottomInset={insets.bottom}
-          label={(n) => t('coloring.color', { n })}
-        />
-      )}
+        {/* When the picture is finished the "All done!" card takes the tray's place (never covering the picture). */}
+        {done && !ring ? (
+          <DoneCard
+            page={page}
+            fills={fills}
+            bottomInset={insets.bottom}
+            hasNext={next !== null}
+            onNext={goNext}
+            onSave={saver.ask}
+            onKeep={() => setDone(false)}
+          />
+        ) : (
+          <PaletteTray
+            colors={page.palette}
+            selected={lastColor}
+            onSelect={selectFromTray}
+            width={w - insets.left - insets.right}
+            bottomInset={insets.bottom}
+            label={(n) => t('coloring.color', { n })}
+          />
+        )}
+      </View>
 
       {ring && (
         <PaletteRing
@@ -315,6 +319,7 @@ function FirstHint({ text }: { text: string }) {
 
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: TONE.bg },
+  body: { flex: 1 },
   area: { flex: 1, overflow: 'hidden' },
   hintWrap: {
     position: 'absolute',

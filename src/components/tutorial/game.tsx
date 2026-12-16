@@ -135,9 +135,11 @@ function Game({ page, onFinish }: { page: Page; onFinish: () => void }) {
   const lang = useLang();
   const { voice } = usePrefs();
   const insets = useSafeAreaInsets();
-  const { width: W, height: winH } = useWindowDimensions();
-  const [rootH, setRootH] = useState(0);
-  const H = rootH || winH - insets.top;
+  const { width: winW, height: winH } = useWindowDimensions();
+  const [root, setRoot] = useState({ w: 0, h: 0 });
+  // the game's own box (inside the tutorial's SafeAreaView, so without the side insets: the iPhone Duo's rail)
+  const W = root.w || winW - insets.left - insets.right;
+  const H = root.h || winH - insets.top;
   const wide = W >= 600;
   const role = useMemo(() => roles(page), [page]);
   useEffect(() => warmHitMap(page), [page]);
@@ -423,7 +425,7 @@ function Game({ page, onFinish }: { page: Page; onFinish: () => void }) {
   const tailX = Math.max(28, Math.min(E * 0.56 - PAD, bubbleW - 40));
 
   return (
-    <View style={StyleSheet.absoluteFill} onLayout={(e) => setRootH(e.nativeEvent.layout.height)}>
+    <View style={StyleSheet.absoluteFill} onLayout={(e) => setRoot({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height })}>
       {/* picture: the colouring screen's own zoomable canvas */}
       <ZoomCanvas
         page={page}
