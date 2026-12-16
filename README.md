@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6836427478"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" height="48" alt="Download on the App Store" /></a><br/>
+  <a href="https://apps.apple.com/app/apple-store/id6836427478?pt=124114369&amp;ct=github-readme&amp;mt=8"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" height="48" alt="Download on the App Store" /></a><br/>
   <a href="https://pastelki.club/en/apps/kolorowanki?utm_source=github&utm_medium=readme&utm_campaign=kolorowanki">pastelki.club/en/apps/kolorowanki</a>
 </p>
 
