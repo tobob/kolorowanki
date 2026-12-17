@@ -8,6 +8,7 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ### Fixed
 - Pictures, colours and the tutorial now fit the iPhone Duo (they no longer run under its side status bar) and the top buttons stay clear of the window controls when the app runs in a resizable window on iPad.
+- Kolorowanki now turns with the iPad and fills the unfolded iPhone Duo instead of showing a small portrait picture with black bars: in landscape the colours stand beside the picture, the levels sit in one row and the tutorial puts Edyta next to the picture. Turning the device or resizing the window keeps the colouring.
 
 ## [1.0.11] - 2026-12-16
 
