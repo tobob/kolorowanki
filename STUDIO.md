@@ -66,3 +66,7 @@ Plik studia: czytaj go zanim zaczniesz pracę nad aplikacją, a po każdej istot
 - 2026-12-16 22:50 — metadata:push 1.0.11 (bez apple.review)
 - 2026-12-16 22:53 — metadata:push 1.0.11 (bez apple.review)
 - 2026-12-17 10:58 — wersja 1.0.11 → 1.0.12 (każdy upload do sklepu = nowa wersja): Now in landscape too: on iPad and on an unfolded iPhone the app fills the whole screen. Plus small fixes.
+- 2026-12-17 10:58 — build ios (production) wysłany na EAS
+- 2026-12-17 11:06 — metadata:push 1.0.12 (bez apple.review)
+- 2026-12-17 — auto-submit 1.0.12 (11) nie dotarł do ASC; ponownie eas submit --id 6956f095 (OK). Zrzuty APP_IPHONE_DUO (21 języków) wgrane.
+- 2026-12-17 — 1.0.12 (11) wysłane do App Review przez Chrome/iris (What's New 21 języków, zrzuty Duo); automatyczne wydanie po akceptacji.
