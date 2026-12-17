@@ -64,3 +64,5 @@ Plik studia: czytaj go zanim zaczniesz pracę nad aplikacją, a po każdej istot
 - 2026-12-16 - ASO tekstów (docs/ASO.md): nazwy/podtytuły/słowa kluczowe pod wyszukiwania w 21 językach, zimowy promoText, nowe krótkie opisy Google Play (bez „no ads” itp.), pierwsze zdanie opisu + 48 stron i Edyta; tools/store/listings.py generuje też store/play/listing/*.json i sprawdza reguły ASO. Do wgrania przez Boba (nazwa/podtytuł/słowa kluczowe z następną wersją).
 - 2026-12-16 22:49 — metadata:push 1.0.11 (bez apple.review)
 - 2026-12-16 22:50 — metadata:push 1.0.11 (bez apple.review)
+- 2026-12-16 22:53 — metadata:push 1.0.11 (bez apple.review)
+- 2026-12-17 10:58 — wersja 1.0.11 → 1.0.12 (każdy upload do sklepu = nowa wersja): Now in landscape too: on iPad and on an unfolded iPhone the app fills the whole screen. Plus small fixes.

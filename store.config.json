@@ -72,7 +72,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Refreshed pictures and small improvements."
+        "releaseNotes": "Now in landscape too: on iPad and on an unfolded iPhone the app fills the whole screen. Plus small fixes."
       },
       "en-GB": {
         "title": "Kolorowanki – Kids Colouring",
@@ -100,7 +100,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Refreshed pictures and small improvements."
+        "releaseNotes": "Now in landscape too: on iPad and on an unfolded iPhone the app fills the whole screen. Plus small fixes."
       },
       "pl": {
         "title": "Kolorowanki dla dzieci – Edyta",
@@ -125,7 +125,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/pl/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/pl/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Odświeżone obrazki i drobne ulepszenia."
+        "releaseNotes": "Teraz także w poziomie: na iPadzie i na rozłożonym iPhonie aplikacja wypełnia cały ekran. Do tego drobne poprawki."
       },
       "de-DE": {
         "title": "Kolorowanki – Ausmalbilder",
@@ -150,7 +150,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/de/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/de/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Aufgefrischte Bilder und kleine Verbesserungen."
+        "releaseNotes": "Jetzt auch im Querformat: Auf dem iPad und auf einem aufgeklappten iPhone füllt die App den ganzen Bildschirm. Dazu kleine Verbesserungen."
       },
       "fr-FR": {
         "title": "Kolorowanki – Coloriage enfant",
@@ -174,7 +174,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/fr/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/fr/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Des images rafraîchies et de petites améliorations."
+        "releaseNotes": "Désormais aussi en paysage : sur iPad et sur un iPhone déplié, l'app occupe tout l'écran. Et quelques petites corrections."
       },
       "fr-CA": {
         "title": "Kolorowanki – Coloriage enfant",
@@ -198,7 +198,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/fr/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/fr/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Des images rafraîchies et de petites améliorations."
+        "releaseNotes": "Désormais aussi en paysage : sur iPad et sur un iPhone déplié, l'app occupe tout l'écran. Et quelques petites corrections."
       },
       "es-ES": {
         "title": "Kolorowanki – Colorear niños",
@@ -223,7 +223,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/es/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/es/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Imágenes renovadas y pequeñas mejoras."
+        "releaseNotes": "Ahora también en horizontal: en el iPad y en un iPhone desplegado la app ocupa toda la pantalla. Además, pequeñas mejoras."
       },
       "es-MX": {
         "title": "Kolorowanki – Colorear niños",
@@ -248,7 +248,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/es/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/es/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Imágenes renovadas y pequeñas mejoras."
+        "releaseNotes": "Ahora también en horizontal: en el iPad y en un iPhone desplegado la app ocupa toda la pantalla. Además, pequeñas mejoras."
       },
       "it": {
         "title": "Kolorowanki – Da colorare",
@@ -273,7 +273,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/it/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/it/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Immagini rinnovate e piccoli miglioramenti."
+        "releaseNotes": "Ora anche in orizzontale: su iPad e su un iPhone aperto l'app riempie tutto lo schermo. In più piccole correzioni."
       },
       "pt-BR": {
         "title": "Kolorowanki – Colorir e Pintar",
@@ -300,7 +300,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/pt/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/pt/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Imagens renovadas e pequenas melhorias."
+        "releaseNotes": "Agora também na horizontal: no iPad e em um iPhone aberto o app ocupa a tela inteira. E pequenas correções."
       },
       "pt-PT": {
         "title": "Kolorowanki – Colorir e Pintar",
@@ -326,7 +326,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/pt/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/pt/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Imagens renovadas e pequenas melhorias."
+        "releaseNotes": "Agora também na horizontal: no iPad e num iPhone aberto a app ocupa o ecrã inteiro. E pequenas correções."
       },
       "nl-NL": {
         "title": "Kolorowanki – Kleurplaten",
@@ -350,7 +350,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/nl/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/nl/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Opgefriste plaatjes en kleine verbeteringen."
+        "releaseNotes": "Nu ook liggend: op de iPad en op een opengevouwen iPhone vult de app het hele scherm. Plus kleine verbeteringen."
       },
       "uk": {
         "title": "Kolorowanki – розмальовки",
@@ -375,7 +375,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/uk/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/uk/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Оновлені малюнки та невеликі покращення."
+        "releaseNotes": "Тепер і в горизонтальному режимі: на iPad і на розгорнутому iPhone застосунок заповнює весь екран. А також дрібні виправлення."
       },
       "cs": {
         "title": "Kolorowanki – omalovánky",
@@ -402,7 +402,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/cs/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/cs/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Osvěžené obrázky a drobná vylepšení."
+        "releaseNotes": "Nově i na šířku: na iPadu a na rozloženém iPhonu aplikace vyplní celou obrazovku. K tomu drobná vylepšení."
       },
       "sk": {
         "title": "Kolorowanki – omaľovánky",
@@ -427,7 +427,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/sk/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/sk/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Osviežené obrázky a drobné vylepšenia."
+        "releaseNotes": "Teraz aj na šírku: na iPade a na rozloženom iPhone aplikácia vyplní celú obrazovku. K tomu drobné vylepšenia."
       },
       "sv": {
         "title": "Kolorowanki – Målarbok",
@@ -453,7 +453,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/sv/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/sv/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Uppfräschade bilder och små förbättringar."
+        "releaseNotes": "Nu även liggande: på iPad och på en uppfälld iPhone fyller appen hela skärmen. Plus små förbättringar."
       },
       "ro": {
         "title": "Kolorowanki – De colorat",
@@ -478,7 +478,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/ro/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/ro/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Imagini împrospătate și mici îmbunătățiri."
+        "releaseNotes": "Acum și pe orizontală: pe iPad și pe un iPhone desfăcut aplicația umple tot ecranul. Plus mici îmbunătățiri."
       },
       "hu": {
         "title": "Kolorowanki – Kifestő",
@@ -503,7 +503,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/hu/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/hu/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Felfrissített képek és apró fejlesztések."
+        "releaseNotes": "Mostantól fekvő helyzetben is: iPaden és kinyitott iPhone-on az alkalmazás kitölti az egész képernyőt. Plusz apró javítások."
       },
       "tr": {
         "title": "Kolorowanki – Boyama",
@@ -530,7 +530,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/tr/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/tr/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "Yenilenen resimler ve küçük iyileştirmeler."
+        "releaseNotes": "Artık yatay modda da: iPad'de ve açılmış iPhone'da uygulama tüm ekranı kaplıyor. Ayrıca küçük düzeltmeler."
       },
       "ja": {
         "title": "Kolorowanki – やさしいぬりえ",
@@ -568,7 +568,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/ja/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/ja/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "イラストを新しくし、細かな改善を行いました。"
+        "releaseNotes": "横向きにも対応しました。iPadや開いたiPhoneでは画面いっぱいに表示されます。ほかにも細かな改善をしました。"
       },
       "zh-Hans": {
         "title": "Kolorowanki – 安静涂色",
@@ -609,7 +609,7 @@
         "supportUrl": "https://tobob.github.io/kolorowanki-site/zh/",
         "privacyPolicyUrl": "https://tobob.github.io/kolorowanki-site/zh/privacy/",
         "marketingUrl": "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore",
-        "releaseNotes": "更新了图画，并做了一些小改进。"
+        "releaseNotes": "现在也支持横屏：在 iPad 和展开的 iPhone 上，应用会铺满整个屏幕。另有一些小改进。"
       }
     }
   }
