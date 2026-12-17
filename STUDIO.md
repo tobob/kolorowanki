@@ -70,3 +70,4 @@ Plik studia: czytaj go zanim zaczniesz pracę nad aplikacją, a po każdej istot
 - 2026-12-17 11:06 — metadata:push 1.0.12 (bez apple.review)
 - 2026-12-17 — auto-submit 1.0.12 (11) nie dotarł do ASC; ponownie eas submit --id 6956f095 (OK). Zrzuty APP_IPHONE_DUO (21 języków) wgrane.
 - 2026-12-17 — 1.0.12 (11) wysłane do App Review przez Chrome/iris (What's New 21 języków, zrzuty Duo); automatyczne wydanie po akceptacji.
+- 2026-12-17 13:45 — 2026-12-17 - Google Play: tablet screenshots 7" and 10" (portrait, Android emulator, pl + en) pushed to all listings via the API (additive); audit, text/graphic proposals and production checklist in docs/PLAY_ASO.md (proposals not live, waiting for Bob).
