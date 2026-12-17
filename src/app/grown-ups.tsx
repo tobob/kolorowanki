@@ -1,12 +1,12 @@
 import Constants from 'expo-constants';
 import { router, useLocalSearchParams } from 'expo-router';
 import { goBack } from '@/shell/nav';
-import { useState, type ReactNode } from 'react';
-import { Pressable, ScrollView, StyleSheet, Switch, View } from 'react-native';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { Pressable, ScrollView, StyleSheet, Switch, View, type ScrollViewInstance } from 'react-native';
 
 import { useMusic } from '@/audio/music';
 import { AppText } from '@/components/app-text';
-import { BrowserNotice } from '@/components/browser-notice';
+import { askToOpen, BrowserNotice } from '@/components/browser-notice';
 import { AskCard, MoreCard, RateCard, SiteCard } from '@/components/feedback';
 import { CheckIcon } from '@/components/icons';
 import { ParentalGate } from '@/components/parental-gate';
@@ -18,19 +18,28 @@ import { LANGS } from '@/coloring/types';
 import { CONTACT, DEVELOPER, PASTELKI, PASTELKI_MUSIC, PRIVACY_URL, REPO } from '@/constants/contact';
 import { RADIUS, TONE } from '@/constants/ui';
 import { countGrownUpsVisit } from '@/shell/feedback';
+import { appPageUrl } from '@/shell/feedback-logic';
 import { setMusicOn, setVoiceOn, usePrefs } from '@/shell/prefs';
-import { LANG_NAMES, setLangSetting, useDeviceLang, useLangSetting, useT, type LangSetting } from '@/i18n';
+import { LANG_NAMES, setLangSetting, useDeviceLang, useLang, useLangSetting, useT, type LangSetting } from '@/i18n';
 
 export default function GrownUps() {
   const t = useT();
   // Dev builds only: `kolorowanki:///grown-ups?dev=open` skips the gate for screenshots (`dev=ask` also shows the
-  // "Do you like Kolorowanki?" card). Ignored in release.
+  // "Do you like Kolorowanki?" card, `dev=site` the browser notice for the support page). Ignored in release.
   const { dev } = useLocalSearchParams<{ dev?: string }>();
-  const devOpen = __DEV__ && (dev === 'open' || dev === 'ask');
+  const devOpen = __DEV__ && (dev === 'open' || dev === 'ask' || dev === 'site' || dev === 'end');
   const [passed, setPassed] = useState(devOpen);
   // Each pass through the gate is one grown-ups visit; the card shows on the 3rd (rules: shell/feedback-logic).
   const [ask, setAsk] = useState(() => devOpen && (dev === 'ask' || countGrownUpsVisit()));
   useMusic(null);
+  const lang = useLang();
+  const scroll = useRef<ScrollViewInstance>(null);
+  // dev=end scrolls to the last cards ("On our website"); dev=site also shows its browser notice
+  useEffect(() => {
+    if (!__DEV__ || (dev !== 'site' && dev !== 'end')) return;
+    setTimeout(() => scroll.current?.scrollToEnd({ animated: false }), 600);
+    if (dev === 'site') askToOpen(appPageUrl(lang, 'support'));
+  }, [dev, lang]);
 
   return (
     <Screen tint={TONE.bgAlt} edges={['top', 'left', 'right']}>
@@ -46,7 +55,7 @@ export default function GrownUps() {
           />
         </View>
       ) : (
-        <ScrollView contentContainerStyle={styles.content}>
+        <ScrollView ref={scroll} contentContainerStyle={styles.content}>
           <AppText style={styles.h1}>{t('settings.title')}</AppText>
           {ask ? <AskCard /> : null}
           <LanguageCard />
