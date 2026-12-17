@@ -52,17 +52,21 @@ export default function Home() {
   // the Screen pads left/right by the insets (the iPhone Duo's rail): lay out in what is left
   const avail = width - insets.left - insets.right;
   const wide = avail >= 600;
+  // landscape (rotated iPad, unfolded iPhone Duo, a wide window): the four levels in one row under a lower hero
+  const land = avail > height * 1.15;
+  const cols = land ? 4 : 2;
   const pad = wide ? 40 : 20;
   const gap = wide ? 24 : 14;
-  const content = Math.min(avail - 2 * pad, 880);
-  const hero = wide ? 200 : 124;
+  const content = Math.min(avail - 2 * pad, land ? 1240 : 880);
+  const hero = land ? (wide ? 150 : 110) : wide ? 200 : 124;
   const last = lastPageId && colored.has(lastPageId) ? getPage(lastPageId) : undefined;
   const cont = last ? (wide ? 104 : 84) + gap : 0;
 
-  // Four cards in two columns that fit on one screen when they can (small phones scroll a little).
+  // Four cards in two columns (one row in landscape) that fit on one screen when they can (small phones scroll a little).
+  const rows = 4 / cols;
   const availH = height - insets.top - insets.bottom - TOP - hero - cont - gap - 20;
-  const byWidth = (content - gap) / 2 - 2 * CARD_PAD;
-  const byHeight = (((availH - gap) / 2 - 2 * CARD_PAD - (wide ? FOOTER_WIDE : FOOTER)) * 3) / 4;
+  const byWidth = (content - gap * (cols - 1)) / cols - 2 * CARD_PAD;
+  const byHeight = (((availH - gap * (rows - 1)) / rows - 2 * CARD_PAD - (wide ? FOOTER_WIDE : FOOTER)) * 3) / 4;
   const thumb = Math.floor(Math.max(110, Math.min(byWidth, byHeight)));
 
   return (
@@ -92,7 +96,7 @@ export default function Home() {
 
         <View style={[styles.grid, { gap, width: content }]}>
           {LEVELS.map((level) => (
-            <LevelCard key={level} level={level} thumb={thumb} width={(content - gap) / 2} wide={wide} />
+            <LevelCard key={level} level={level} thumb={thumb} width={(content - gap * (cols - 1)) / cols} wide={wide} />
           ))}
         </View>
       </ScrollView>

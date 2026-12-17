@@ -3,7 +3,7 @@
     "name": "Kolorowanki",
     "slug": "kolorowanki",
     "version": "1.0.11",
-    "orientation": "portrait",
+    "orientation": "default",
     "icon": "./assets/images/icon.png",
     "scheme": "kolorowanki",
     "userInterfaceStyle": "light",
@@ -29,7 +29,6 @@
     },
     "ios": {
       "supportsTablet": true,
-      "requireFullScreen": true,
       "icon": {
         "light": "./assets/images/icon.png",
         "dark": "./assets/images/ios-icon-dark.png",

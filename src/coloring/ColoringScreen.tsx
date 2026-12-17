@@ -212,6 +212,9 @@ function Coloring({ page }: { page: Page }) {
   const pageActive = ring === null;
   const w = screen.w || 390;
   const bar = toolbarSizes(w);
+  // a landscape window (rotated iPad, the unfolded iPhone Duo, a wide iPad window): the colours stand in a column
+  // beside the picture instead of a row under it
+  const side = screen.w > screen.h && screen.h > 0;
   return (
     <View style={styles.root} onLayout={(e) => setScreen({ w: e.nativeEvent.layout.width, h: e.nativeEvent.layout.height })}>
       <Toolbar
@@ -241,7 +244,7 @@ function Coloring({ page }: { page: Page }) {
       />
 
       {/* the picture and the tray stay clear of the side insets (the iPhone Duo's vertical status-bar rail) */}
-      <View style={[styles.body, { paddingLeft: insets.left, paddingRight: insets.right }]}>
+      <View style={[styles.body, side && styles.bodySide, { paddingLeft: insets.left, paddingRight: insets.right }]}>
         <ZoomCanvas page={page} fills={fills} fade={fade} highlight={highlight} onTap={onTap} onHold={onHold} active={pageActive} radius={RADIUS} shadow={SHADOW.soft} style={styles.area}>
           {showHint && <FirstHint text={t('coloring.hint')} />}
         </ZoomCanvas>
@@ -256,14 +259,16 @@ function Coloring({ page }: { page: Page }) {
             onNext={goNext}
             onSave={saver.ask}
             onKeep={() => setDone(false)}
+            side={side}
           />
         ) : (
           <PaletteTray
             colors={page.palette}
             selected={lastColor}
             onSelect={selectFromTray}
-            width={w - insets.left - insets.right}
+            width={side ? screen.h - areaTop - insets.bottom - 16 : w - insets.left - insets.right}
             bottomInset={insets.bottom}
+            vertical={side}
             label={(n) => t('coloring.color', { n })}
           />
         )}
@@ -320,6 +325,7 @@ function FirstHint({ text }: { text: string }) {
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: TONE.bg },
   body: { flex: 1 },
+  bodySide: { flexDirection: 'row' },
   area: { flex: 1, overflow: 'hidden' },
   hintWrap: {
     position: 'absolute',

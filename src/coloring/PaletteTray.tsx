@@ -2,6 +2,7 @@
  * The always-visible palette at the bottom: the page's 7 colours as big round crayon-like swatches in a soft
  * rounded tray. The selected colour sits raised and larger with a white ring and a small check.
  * Child flow: tap a colour here → tap the picture → it fills.
+ * In a landscape window (`vertical`) the tray stands as a column beside the picture, sized from the height.
  */
 import { useEffect } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
@@ -25,13 +26,26 @@ type Props = {
   colors: string[];
   selected: string | null;
   onSelect: (color: string) => void;
+  /** the tray's length: the width (row) or, `vertical`, the height available for the column */
   width: number;
   bottomInset: number;
   label: (n: number) => string;
+  vertical?: boolean;
 };
 
-export function PaletteTray({ colors, selected, onSelect, width, bottomInset, label }: Props) {
+export function PaletteTray({ colors, selected, onSelect, width, bottomInset, label, vertical }: Props) {
   const size = traySwatchSize(width, colors.length);
+  if (vertical) {
+    return (
+      <View style={[styles.wrapV, { paddingBottom: Math.max(bottomInset, 10) }]}>
+        <View style={[styles.trayV, { paddingHorizontal: Math.round(size * 0.22) + 4 }]}>
+          {colors.map((c, i) => (
+            <TraySwatch key={`${i}-${c}`} color={c} size={size} selected={c === selected} onPress={() => onSelect(c)} label={label(i + 1)} vertical />
+          ))}
+        </View>
+      </View>
+    );
+  }
   return (
     <View style={[styles.wrap, { paddingBottom: Math.max(bottomInset, 10) }]}>
       <View style={[styles.tray, { paddingVertical: Math.round(size * 0.22) + 4 }]}>
@@ -43,13 +57,28 @@ export function PaletteTray({ colors, selected, onSelect, width, bottomInset, la
   );
 }
 
-function TraySwatch({ color, size, selected, onPress, label }: { color: string; size: number; selected: boolean; onPress: () => void; label: string }) {
+function TraySwatch({
+  color,
+  size,
+  selected,
+  onPress,
+  label,
+  vertical,
+}: {
+  color: string;
+  size: number;
+  selected: boolean;
+  onPress: () => void;
+  label: string;
+  vertical?: boolean;
+}) {
   const on = useSharedValue(selected ? 1 : 0);
   useEffect(() => {
     on.set(withTiming(selected ? 1 : 0, { duration: 220, easing: MOTION.easing, reduceMotion: MOTION.reduce }));
   }, [selected, on]);
   const anim = useAnimatedStyle(() => ({
-    transform: [{ translateY: -on.get() * size * 0.14 }, { scale: 1 + on.get() * (SELECTED - 1) }],
+    // the selected crayon steps out towards the picture: up from a row, left from a column
+    transform: [vertical ? { translateX: -on.get() * size * 0.14 } : { translateY: -on.get() * size * 0.14 }, { scale: 1 + on.get() * (SELECTED - 1) }],
   }));
   const check = useAnimatedStyle(() => ({ opacity: on.get() }));
   return (
@@ -58,8 +87,8 @@ function TraySwatch({ color, size, selected, onPress, label }: { color: string; 
       accessibilityLabel={label}
       accessibilityState={{ selected }}
       onPress={onPress}
-      hitSlop={{ top: 14, bottom: 14, left: GAP / 2, right: GAP / 2 }}
-      style={{ marginHorizontal: GAP / 2 }}
+      hitSlop={vertical ? { left: 14, right: 14, top: GAP / 2, bottom: GAP / 2 } : { top: 14, bottom: 14, left: GAP / 2, right: GAP / 2 }}
+      style={vertical ? { marginVertical: GAP / 2 } : { marginHorizontal: GAP / 2 }}
     >
       <Animated.View
         style={[
@@ -88,6 +117,16 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     paddingHorizontal: PAD - GAP / 2,
+    borderRadius: 999,
+    backgroundColor: '#F6EEDF',
+    boxShadow: 'inset 0px 2px 6px rgba(75, 68, 83, 0.08)',
+  },
+  wrapV: { justifyContent: 'center', paddingLeft: 6, paddingRight: 12, paddingTop: 6 },
+  trayV: {
+    flexDirection: 'column',
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingVertical: PAD - GAP / 2,
     borderRadius: 999,
     backgroundColor: '#F6EEDF',
     boxShadow: 'inset 0px 2px 6px rgba(75, 68, 83, 0.08)',

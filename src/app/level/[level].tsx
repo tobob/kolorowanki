@@ -26,7 +26,7 @@ export default function LevelScreen() {
   const t = useT();
   const level = toLevel(useLocalSearchParams<{ level: string }>().level);
   const pages = pagesOfLevel(level);
-  const { width: winW } = useWindowDimensions();
+  const { width: winW, height: winH } = useWindowDimensions();
   const insets = useAppInsets();
   // the Screen pads left/right by the insets (the iPhone Duo's rail): lay the grid out in what is left
   const width = winW - insets.left - insets.right;
@@ -34,7 +34,9 @@ export default function LevelScreen() {
 
   const pad = width >= 600 ? 36 : 20;
   const gap = width >= 600 ? 24 : 16;
-  const cols = width >= 1000 ? 4 : width >= 600 ? 3 : 2;
+  // landscape: one more column so a row of pictures fits the lower screen
+  const land = width > winH * 1.15;
+  const cols = (width >= 1000 ? 4 : width >= 600 ? 3 : 2) + (land && width >= 600 ? 1 : 0);
   const cell = Math.floor((width - 2 * pad - (cols - 1) * gap) / cols);
   const thumb = cell - 2 * CARD_PAD;
   const tint = TONE.level[level - 1];

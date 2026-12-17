@@ -25,11 +25,13 @@ type Props = {
   onNext: () => void;
   onSave: () => void;
   onKeep: () => void;
+  /** landscape: the card stands in the column beside the picture (where the colour tray was) */
+  side?: boolean;
 };
 
 const ARM_MS = 1200;
 
-export function DoneCard({ page, fills, bottomInset, hasNext, onNext, onSave, onKeep }: Props) {
+export function DoneCard({ page, fills, bottomInset, hasNext, onNext, onSave, onKeep, side }: Props) {
   const t = useT();
   const [armed, setArmed] = useState(false);
   useEffect(() => {
@@ -38,7 +40,7 @@ export function DoneCard({ page, fills, bottomInset, hasNext, onNext, onSave, on
   }, []);
   return (
     <Animated.View
-      style={[styles.card, { marginBottom: Math.max(bottomInset, 10) }]}
+      style={[styles.card, side && styles.side, { marginBottom: Math.max(bottomInset, 10) }]}
       entering={FadeInDown.duration(500).withInitialValues({ transform: [{ translateY: 24 }] })}
       exiting={FadeOut.duration(300)}
     >
@@ -90,6 +92,7 @@ const styles = StyleSheet.create({
     gap: 14,
     boxShadow: SHADOW.lifted,
   },
+  side: { width: 300, marginHorizontal: 0, marginRight: 12, marginLeft: 6 },
   head: { flexDirection: 'row', alignItems: 'center', gap: 14 },
   preview: { borderRadius: 10, overflow: 'hidden', borderWidth: 1, borderColor: TONE.dot },
   title: { flex: 1, fontFamily: FONT, fontSize: 26, fontWeight: '700', color: TONE.text },

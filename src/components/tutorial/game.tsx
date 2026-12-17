@@ -141,16 +141,20 @@ function Game({ page, onFinish }: { page: Page; onFinish: () => void }) {
   const W = root.w || winW - insets.left - insets.right;
   const H = root.h || winH - insets.top;
   const wide = W >= 600;
+  // landscape (rotated iPad, unfolded iPhone Duo, a wide window): Edyta and her bubble in a column on the left,
+  // the picture with its tray on the right; portrait: the picture on top, Edyta and the bubble under it
+  const land = W > H * 1.15;
+  const colW = land ? Math.round(Math.min(W * 0.42, 480)) : W;
   const role = useMemo(() => roles(page), [page]);
   useEffect(() => warmHitMap(page), [page]);
 
   // ----- layout (all absolute, so the hand knows where everything is) -----
-  const E = Math.round(Math.min(W * 0.44, H * 0.27)); // Edyta: the star of the bottom-left corner
+  const E = Math.round(land ? Math.min(colW * 0.5, H * 0.3) : Math.min(W * 0.44, H * 0.27)); // Edyta: the star of the bottom-left corner
   const bottomPad = Math.max(insets.bottom - 18, 6);
   const bottomRow = Math.round(E * 0.8) + bottomPad;
   const font = wide ? 24 : H < 700 ? 17 : 19;
   const lineH = Math.round(font * 1.3);
-  const bubbleW = Math.min(W - 2 * PAD, wide ? 760 : 600);
+  const bubbleW = Math.min(colW - 2 * PAD, wide ? 760 : 600);
   const [textH, setTextH] = useState<Record<string, number>>({});
   const measured = Object.values(textH);
   const bubbleH = (measured.length ? Math.max(...measured) : lineH * 3) + 2 * 16;
@@ -158,17 +162,20 @@ function Game({ page, onFinish }: { page: Page; onFinish: () => void }) {
   // inside the tutorial's SafeAreaView: the insets are already applied
   const bar = toolbarSizes(W);
   const topBar = toolbarHeight(bar, NO_INSET);
-  const trayW = Math.min(W, 720);
+  // the picture's area: right of the column in landscape, above the bubble in portrait
+  const areaX = land ? colW : 0;
+  const areaW = W - areaX;
+  const trayW = Math.min(areaW, 720);
   const ts = traySwatchSize(trayW, page.palette.length);
   const trayInner = Math.round(ts * 0.22) + 4;
   const trayH = 6 + 2 * trayInner + ts + 10;
-  const areaH = bubbleTop - 10 - topBar;
-  const size = Math.floor(Math.max(120, Math.min(W - 48, wide ? 600 : 460, ((areaH - trayH - 8) * 3) / 4)));
+  const areaH = (land ? H - bottomPad : bubbleTop - 10) - topBar;
+  const size = Math.floor(Math.max(120, Math.min(areaW - 48, wide ? 600 : 460, ((areaH - trayH - 8) * 3) / 4)));
   const picH = (size * PAGE_H) / PAGE_W;
   const picTop = topBar + Math.max(0, (areaH - picH - 8 - trayH) / 2);
-  const picLeft = (W - size) / 2;
+  const picLeft = areaX + (areaW - size) / 2;
   const trayTop = picTop + picH + 8;
-  const trayLeft = (W - trayW) / 2;
+  const trayLeft = areaX + (areaW - trayW) / 2;
   const rowW = page.palette.length * (ts + 6) + 2 * 7;
   const swatchAt = (i: number) => ({
     x: trayLeft + (trayW - rowW) / 2 + 7 + i * (ts + 6) + 3 + ts / 2,
@@ -528,7 +535,7 @@ function Game({ page, onFinish }: { page: Page; onFinish: () => void }) {
       </View>
 
       {/* right of Edyta: progress dots, and at the end the big "Let's colour!" */}
-      <View style={[styles.side, { left: E + 12, bottom: bottomPad, height: Math.round(E * 0.8) - 4 }]}>
+      <View style={[styles.side, { left: E + 12, right: W - colW + PAD, bottom: bottomPad, height: Math.round(E * 0.8) - 4 }]}>
         {phase === 'done' ? (
           <Animated.View entering={FadeIn.duration(500)}>
             <SoftButton size={wide ? 72 : 60} radius={RADIUS.pill} color={TONE.accent} style={styles.go} onPress={finish} accessibilityLabel={t('tutorial.start')}>
@@ -552,7 +559,7 @@ function Game({ page, onFinish }: { page: Page; onFinish: () => void }) {
           y={ring.y}
           colors={page.palette}
           current={color}
-          bounds={{ left: 0, top: topBar, right: W, bottom: bubbleTop }}
+          bounds={land ? { left: areaX, top: topBar, right: W, bottom: H } : { left: 0, top: topBar, right: W, bottom: bubbleTop }}
           onPick={pickRing}
           onClose={closeRing}
           label={(n) => t('coloring.color', { n })}
