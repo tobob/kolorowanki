@@ -6,7 +6,8 @@ import { Pressable, ScrollView, StyleSheet, Switch, View } from 'react-native';
 
 import { useMusic } from '@/audio/music';
 import { AppText } from '@/components/app-text';
-import { AskCard, MoreCard, RateCard } from '@/components/feedback';
+import { BrowserNotice } from '@/components/browser-notice';
+import { AskCard, MoreCard, RateCard, SiteCard } from '@/components/feedback';
 import { CheckIcon } from '@/components/icons';
 import { ParentalGate } from '@/components/parental-gate';
 import { Screen } from '@/components/screen';
@@ -80,10 +81,12 @@ export default function GrownUps() {
               {t('privacy.p5', { developer: DEVELOPER, contact: CONTACT, url: PRIVACY_URL })}
             </AppText>
           </Card>
+          <SiteCard />
           <RateCard />
           <MoreCard />
         </ScrollView>
       )}
+      {passed ? <BrowserNotice /> : null}
     </Screen>
   );
 }

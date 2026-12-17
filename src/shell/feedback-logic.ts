@@ -73,3 +73,9 @@ export function siteUrl(lang: string): string {
   const l = (SITE_LANGS as readonly string[]).includes(lang) ? lang : 'en';
   return `https://pastelki.club/${l}/?utm_source=kolorowanki`;
 }
+
+/** This app's own pages on pastelki.club (support, privacy, terms) in the UI language (English when the site has none). */
+export function appPageUrl(lang: string, page: 'support' | 'privacy' | 'terms'): string {
+  const l = (SITE_LANGS as readonly string[]).includes(lang) ? lang : 'en';
+  return `https://pastelki.club/${l}/apps/kolorowanki/${page}`;
+}

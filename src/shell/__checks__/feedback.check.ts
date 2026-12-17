@@ -1,7 +1,7 @@
 /** Self-check for the grown-ups rating card rules and the feedback link. Run: npx tsx src/shell/__checks__/feedback.check.ts */
 import assert from 'node:assert/strict';
 
-import { FEEDBACK_DEFAULTS, feedbackUrl, MAX_ASKS, onVisit, PASUJKI_APP_STORE_URL, siteUrl, SNOOZE_DAYS, YOUTUBE_URL, type FeedbackState } from '../feedback-logic';
+import { appPageUrl, FEEDBACK_DEFAULTS, feedbackUrl, MAX_ASKS, onVisit, PASUJKI_APP_STORE_URL, siteUrl, SNOOZE_DAYS, YOUTUBE_URL, type FeedbackState } from '../feedback-logic';
 
 const DAY = 24 * 60 * 60 * 1000;
 const t0 = Date.UTC(2026, 10, 19);
@@ -46,5 +46,9 @@ assert.equal(siteUrl('de'), 'https://pastelki.club/de/?utm_source=kolorowanki');
 assert.equal(siteUrl('xx'), 'https://pastelki.club/en/?utm_source=kolorowanki');
 assert.equal(YOUTUBE_URL, 'https://www.youtube.com/@pastelki-maluchy');
 assert.match(PASUJKI_APP_STORE_URL, /^https:\/\/apps\.apple\.com\/app\/id6835474239$/);
+
+// This app's pages on pastelki.club (grown-ups' "On our website"): UI language, else English.
+assert.equal(appPageUrl('pl', 'privacy'), 'https://pastelki.club/pl/apps/kolorowanki/privacy');
+assert.equal(appPageUrl('xx', 'terms'), 'https://pastelki.club/en/apps/kolorowanki/terms');
 
 console.log('feedback checks ok');

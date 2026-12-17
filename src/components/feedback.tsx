@@ -7,7 +7,9 @@
  *   Not really → "Tell us what could be better" (the pastelki.club feedback page with liked=0) and, just as
  *   visible, "Rate on the App Store", so the rating path never depends on the answer (no review gating).
  * - `<RateCard>`: always at the bottom of the area: "Rate Kolorowanki on the App Store" + "Send us feedback".
- * Links open outside the app (store / external browser). Everything is in-screen; no RN Modal, so a system
+ * - `<SiteCard>`: "On our website": support, the full privacy policy and the terms on pastelki.club.
+ * Links open outside the app (store / external browser); web pages first show the browser notice
+ * (components/browser-notice.tsx, Cancel / Open). Everything is in-screen; no RN Modal, so a system
  * sheet such as the rating prompt never collides with a modal that is still dismissing (RN 0.88 Fabric).
  */
 import { useState } from 'react';
@@ -15,10 +17,12 @@ import { Platform, Pressable, StyleSheet, View } from 'react-native';
 import Animated, { FadeIn } from 'react-native-reanimated';
 
 import { AppText } from '@/components/app-text';
+import { askToOpen } from '@/components/browser-notice';
 import { SoftButton } from '@/components/soft-button';
 import { RADIUS, TONE } from '@/constants/ui';
 import { useLang, useT } from '@/i18n';
-import { askForRating, openFeedbackPage, openPasujki, openSite, openStoreReviewPage, openYoutube, saveAnswer } from '@/shell/feedback';
+import { askForRating, feedbackPageUrl, openFeedbackPage, openPasujki, openSite, openStoreReviewPage, openYoutube, saveAnswer } from '@/shell/feedback';
+import { appPageUrl, siteUrl } from '@/shell/feedback-logic';
 
 const ANDROID = Platform.OS === 'android';
 
@@ -46,7 +50,7 @@ export function AskCard() {
     return (
       <Animated.View entering={FadeIn.duration(300)} style={styles.card}>
         <AppText style={styles.p}>{t('feedback.sorry')}</AppText>
-        <Wide label={t('feedback.better')} accent onPress={() => openFeedbackPage(lang, false)} />
+        <Wide label={t('feedback.better')} accent onPress={() => askToOpen(feedbackPageUrl(lang, false), () => openFeedbackPage(lang, false))} />
         <Wide label={rateSmall} onPress={openStoreReviewPage} />
         <SmallLink label={t('feedback.askLater')} onPress={() => setStage('gone')} />
       </Animated.View>
@@ -86,7 +90,7 @@ export function RateCard() {
     <View style={styles.card}>
       <AppText style={styles.h2}>{t('feedback.title')}</AppText>
       <Wide label={t(ANDROID ? 'feedback.rate.android' : 'feedback.rate.ios')} onPress={openStoreReviewPage} />
-      <Wide label={t('feedback.open')} onPress={() => openFeedbackPage(lang, null)} />
+      <Wide label={t('feedback.open')} onPress={() => askToOpen(feedbackPageUrl(lang, null), () => openFeedbackPage(lang, null))} />
       <AppText style={styles.muted}>{t('feedback.note')}</AppText>
     </View>
   );
@@ -101,8 +105,27 @@ export function MoreCard() {
       <AppText style={styles.h2}>{t('more.title')}</AppText>
       {ANDROID ? null : <Wide label={t('more.pasujki')} onPress={openPasujki} />}
       <Wide label={t('more.youtube')} onPress={openYoutube} />
-      <Wide label={t('more.site')} onPress={() => openSite(lang)} />
+      <Wide label={t('more.site')} onPress={() => askToOpen(siteUrl(lang), () => openSite(lang))} />
       <AppText style={styles.muted}>{t('more.note')}</AppText>
+    </View>
+  );
+}
+
+/** "On our website": this app's pages on pastelki.club (all 17 languages there), each after the browser notice. */
+export function SiteCard() {
+  const t = useT();
+  const lang = useLang();
+  const pages = [
+    { key: 'site.support', url: appPageUrl(lang, 'support') },
+    { key: 'site.privacy', url: appPageUrl(lang, 'privacy') },
+    { key: 'site.terms', url: appPageUrl(lang, 'terms') },
+  ] as const;
+  return (
+    <View style={styles.card}>
+      <AppText style={styles.h2}>{t('site.title')}</AppText>
+      {pages.map((p) => (
+        <Wide key={p.key} label={t(p.key)} onPress={() => askToOpen(p.url)} />
+      ))}
     </View>
   );
 }

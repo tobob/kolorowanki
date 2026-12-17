@@ -111,6 +111,15 @@ const strings = {
   "feedback.rateSmall.ios": "Rate on the App Store",
   "feedback.rateSmall.android": "Rate on Google Play",
   "privacy.feedback": "At the bottom of this area, “Rate Kolorowanki” opens the app store and “Send us feedback” opens a short form on pastelki.club in your browser. The app itself sends nothing: the app version, system and language are only added to that link, so the form knows which app it is about. The same area also has plain links to our YouTube channel, to pastelki.club and to our other app, Pasujki; they open outside the app, and the app itself sends nothing.",
+  "site.title": "On our website",
+  "site.support": "Help and contact",
+  "site.privacy": "Privacy policy (full version)",
+  "site.terms": "Terms of use",
+  "site.leaveTitle": "Opening the page in your browser",
+  "site.leaveIos": "We are opening {url} in your browser (Safari), outside the app.",
+  "site.leaveAndroid": "We are opening {url} in your browser, outside the app.",
+  "site.open": "Open",
+  "site.cancel": "Cancel",
 };
 
 export type Key = keyof typeof strings;

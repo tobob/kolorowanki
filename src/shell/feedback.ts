@@ -66,16 +66,18 @@ export function openStoreReviewPage() {
 }
 
 /** Opens the pastelki.club feedback form in the browser, in the UI language. `liked` = the card's answer, if any. */
+export function feedbackPageUrl(lang: string, liked: boolean | null) {
+  return feedbackUrl({
+    lang,
+    liked,
+    version: Application.nativeApplicationVersion ?? Constants.expoConfig?.version ?? '',
+    build: Application.nativeBuildVersion ?? '',
+    platform: Platform.OS,
+  });
+}
+
 export function openFeedbackPage(lang: string, liked: boolean | null) {
-  return openFirst([
-    feedbackUrl({
-      lang,
-      liked,
-      version: Application.nativeApplicationVersion ?? Constants.expoConfig?.version ?? '',
-      build: Application.nativeBuildVersion ?? '',
-      platform: Platform.OS,
-    }),
-  ]);
+  return openFirst([feedbackPageUrl(lang, liked)]);
 }
 
 /**
