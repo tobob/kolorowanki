@@ -6,9 +6,9 @@
 
 <p align="center">
   Gentle colouring pages for children aged 2–5. Offline, no ads, no data collected.<br/>
-  <a href="https://tobob.github.io/kolorowanki-site/">Website</a> ·
-  <a href="https://tobob.github.io/kolorowanki-site/privacy/">Privacy</a> ·
-  <a href="https://tobob.github.io/kolorowanki-site/terms/">Terms</a> ·
+  <a href="https://pastelki.club/en/apps/kolorowanki/support">Website</a> ·
+  <a href="https://pastelki.club/en/apps/kolorowanki/privacy">Privacy</a> ·
+  <a href="https://pastelki.club/en/apps/kolorowanki/terms">Terms</a> ·
   <a href="https://pastelki.club/?utm_source=github&utm_medium=readme&utm_campaign=kolorowanki">Pictures from Pastelki</a>
 </p>
 
@@ -121,11 +121,7 @@ npm run brand -- --candidates    # also render the other designs to tools/brand/
 npm run brand -- --fetch         # refresh the pinned crayon (tools/brand/art/) from the Pastelki API first
 ```
 
-**The website** ([tobob.github.io/kolorowanki-site](https://tobob.github.io/kolorowanki-site/)) is generated from the same texts as the app, so the privacy policy on the web and in the app always match. Pass the path to a checkout of `tobob/kolorowanki-site`:
-
-```bash
-npm run site -- ../kolorowanki-site
-```
+**The website**: support, privacy policy and terms live on pastelki.club, [pastelki.club/en/apps/kolorowanki/support](https://pastelki.club/en/apps/kolorowanki/support) (`/{lang}/apps/kolorowanki/privacy`, `/terms`). Their texts are in the [Pastelki](https://pastelki.club) repo (`frontend/src/data/app-legal/kolorowanki.json`); a change to the privacy text in the app goes there too. The old `tobob/kolorowanki-site` (GitHub Pages) only redirects; `tools/site/gen-site.ts` is kept for history.
 
 ## Contributing
 

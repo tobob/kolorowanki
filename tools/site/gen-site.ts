@@ -31,6 +31,9 @@ import type { Key } from '../../src/i18n/types';
 import { EULA_NAME, EULA_URL, SITE, type Policy } from './site-text';
 import { SUPPORT } from './support';
 
+// 2026-12-17 (Bob): support, privacy and terms moved to pastelki.club (/{lang}/apps/kolorowanki/…, texts in the pastelki repo,
+// frontend/src/data/app-legal/kolorowanki.json); tobob/kolorowanki-site only redirects there. This generator is kept for its texts' history.
+if (!process.env.FORCE_OLD_SITE) throw new Error('The kolorowanki site moved to pastelki.club/{lang}/apps/kolorowanki/: edit the texts in the pastelki repo.');
 const out = process.argv[2];
 if (!out) throw new Error('usage: gen-site.ts <out-dir>');
 

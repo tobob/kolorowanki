@@ -18,8 +18,8 @@ store texts: `tools/store/listings.py`.
 | Phone screenshots | 4, the same Polish-UI frames ("Jeden duży obrazek", "Mała scenka", "Pomiń") in all 21 locales, no captions | Weak: below 6-8, Polish UI for every language |
 | 7" / 10" tablet screenshots | none | **Fixed 2026-12-17** (see 2) |
 | Video | none | Optional |
-| Contact | `https://tobob.github.io/kolorowanki-site/`, public email set | OK |
-| Privacy policy | `https://tobob.github.io/kolorowanki-site/privacy/` answers 200 | OK (Console value not readable through the API) |
+| Contact | `https://pastelki.club/en/apps/kolorowanki/support`, public email set | OK |
+| Privacy policy | `https://pastelki.club/en/apps/kolorowanki/privacy` answers 200 | OK (Console value not readable through the API) |
 
 Check in Play Console (expected answers in `store/play/console-answers.md`; STUDIO.md says they were filed on
 2026-12-12): category Education, tags, target audience "5 and under", Families, Teacher Approved, PEGI 3, Data safety

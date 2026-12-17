@@ -81,7 +81,7 @@ Dlaczego tylko 5 i mniej: opisy obu aplikacji mówią „od 2 do 5 lat”, treś
 | Czy aplikacja zbiera lub udostępnia wymagane typy danych? | **Nie** |
 | Szyfrowanie / usuwanie danych | nie dotyczy |
 | Znacznik zgodności z Play Families | zaznacz, jeśli oferowany |
-| Polityka prywatności | `https://tobob.github.io/kolorowanki-site/privacy/` (wersja angielska; jedna na całą aplikację; wersje językowe są pod `/<język>/privacy/`) |
+| Polityka prywatności | `https://pastelki.club/en/apps/kolorowanki/privacy` (wersja angielska; jedna na całą aplikację; wersje językowe są pod `/<język>/privacy/`) |
 
 Sprawdzone w kodzie (`src/`):
 - Brak `fetch`/XHR/pobierania paczek z sieci: ilustracje z Pastelek są wbudowane w aplikację (potwierdza docs/PRIVACY.md: „nothing is downloaded from there while your child plays”). Nic nie wychodzi z urządzenia poza linkami otwieranymi w przeglądarce przez rodzica po bramce.
@@ -105,7 +105,7 @@ Sprawdzone w kodzie (`src/`):
 | COVID-19 | **Nie** (jeśli sekcja jest) |
 | Foreground service | brak |
 | Uprawnienia do zdjęć i filmów | **nie dotyczy / nie używa** — po buildzie upewnij się w App bundle explorer, że w manifeście nie ma READ_MEDIA_IMAGES ani READ_MEDIA_VIDEO (w app.json `permissions` wymienia READ/WRITE_EXTERNAL_STORAGE i READ_MEDIA_VISUAL_USER_SELECTED, ale `blockedPermissions` je usuwa; blokada wygrywa — do potwierdzenia na realnym manifeście) |
-| Polityka prywatności | `https://tobob.github.io/kolorowanki-site/privacy/` |
+| Polityka prywatności | `https://pastelki.club/en/apps/kolorowanki/privacy` |
 | DSA (UE) | zgodnie z kontem (osoba fizyczna) |
 
 ## 8. Kategoria i tagi
@@ -115,7 +115,7 @@ Sprawdzone w kodzie (`src/`):
 | Aplikacja/gra | Aplikacja |
 | Kategoria | **Edukacja** (rekomendacja; alternatywa: Sztuka i projektowanie). Powód: odbiorca to maluchy, dostępne w Edukacji obok Families/Teacher Approved; „Sztuka i projektowanie” kieruje do dorosłych narzędzi do rysowania i słabo pasuje; Apple ma Education/Entertainment. Kategorię można zmienić później. |
 | Tagi | do 5 z listy Konsoli: dziecięce/dla maluchów, kolorowanki / rysowanie, edukacja (przedszkole), kreatywne, offline |
-| Dane kontaktowe | E-mail `<publiczny e-mail kontaktowy>` (wymagany), strona `https://tobob.github.io/kolorowanki-site/` (pl: `.../pl/`), telefon opcjonalnie |
+| Dane kontaktowe | E-mail `<publiczny e-mail kontaktowy>` (wymagany), strona `https://pastelki.club/en/apps/kolorowanki/support` (pl: `.../pl/`), telefon opcjonalnie |
 
 ## 9. Główna wersja sklepowa
 

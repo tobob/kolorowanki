@@ -10,19 +10,22 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 REPO_LINE = "Kolorowanki is open source: github.com/tobob/kolorowanki"
-SITE_URL = "https://tobob.github.io/kolorowanki-site/"
-SUPPORT_URL = SITE_URL
-PRIVACY_URL = SITE_URL + "privacy/"
-MARKETING_URL = "https://pastelki.club/?utm_source=kolorowanki&utm_medium=appstore"
-# Languages the site (tools/site/gen-site.ts) has; English lives at the root.
+# Support, privacy and terms live on pastelki.club (Bob 2026-12-17; never GitHub Pages): /{lang}/apps/kolorowanki/…
+SITE_URL = "https://pastelki.club/"
+SUPPORT_URL = SITE_URL + "en/apps/kolorowanki/support"
+PRIVACY_URL = SITE_URL + "en/apps/kolorowanki/privacy"
+# Languages the pages have (pastelki frontend/src/data/app-legal/kolorowanki.json)
 SITE_LANGS = {"pl", "en", "de", "fr", "es", "it", "pt", "nl", "uk", "cs", "sk", "sv", "ro", "hu", "tr", "ja", "zh"}
 
 
-def site_url(key, page=""):
-    """Site page in the listing's language (store key like "pt-BR" -> /pt/), English at the root."""
+def site_url(key, page="support"):
+    """The app's page on pastelki.club in the listing's language (store key like "pt-BR" -> /pt/), else English."""
     lang = key.split("-")[0]
-    prefix = "" if lang == "en" or lang not in SITE_LANGS else lang + "/"
-    return SITE_URL + prefix + page
+    return f"{SITE_URL}{lang if lang in SITE_LANGS else 'en'}/apps/kolorowanki/{page}"
+
+
+def marketing_url(key):
+    return site_url(key, "").rstrip("/") + "?utm_source=kolorowanki&utm_medium=appstore"
 
 # Each language: name, subtitle, keywords, promo, short (Play), and body sections.
 # body = (intro, how, inside_title, inside[], calm_title, calm, parents_title, parents[], credit)
@@ -928,8 +931,8 @@ def main():
         info[loc] = {
             "title": c["name"], "subtitle": c["subtitle"], "description": description(c),
             "keywords": c["keywords"].split(","), "promoText": c["promo"],
-            "supportUrl": site_url(key), "privacyPolicyUrl": site_url(key, "privacy/"),
-            "marketingUrl": MARKETING_URL,
+            "supportUrl": site_url(key), "privacyPolicyUrl": site_url(key, "privacy"),
+            "marketingUrl": marketing_url(key),
         }
         if prev.get(loc, {}).get("releaseNotes"):
             info[loc]["releaseNotes"] = prev[loc]["releaseNotes"]
