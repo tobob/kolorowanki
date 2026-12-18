@@ -116,6 +116,10 @@ export default {
     "site.leaveAndroid": "Otevíráme {url} v prohlížeči, mimo aplikaci.",
     "site.open": "Otevřít",
     "site.cancel": "Zrušit",
+    "site.update": "Zkontrolovat aktualizace",
+    "site.storeTitle": "Otevíráme stránku v obchodě",
+    "site.storeIos": "Otevíráme {url} v App Storu, mimo aplikaci.",
+    "site.storeAndroid": "Otevíráme {url} v Google Play, mimo aplikaci.",
   },
   numbers: ["nula", "jedna", "dva", "tři", "čtyři", "pět", "šest", "sedm", "osm", "devět"],
 } satisfies Locale;

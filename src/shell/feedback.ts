@@ -102,4 +102,6 @@ export async function askForRating() {
 /** Links to the rest of Pastelki, opened outside the app (grown-ups' area only). */
 export const openYoutube = () => openFirst([YOUTUBE_URL]);
 export const openSite = (lang: string) => openFirst([siteUrl(lang)]);
+/** The installed version (shown next to "Check for updates"). */
+export const installedVersion = () => Application.nativeApplicationVersion ?? Constants.expoConfig?.version ?? '';
 export const openPasujki = () => openFirst([PASUJKI_APP_STORE_URL]);

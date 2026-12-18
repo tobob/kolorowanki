@@ -7,7 +7,8 @@
  *   Not really → "Tell us what could be better" (the pastelki.club feedback page with liked=0) and, just as
  *   visible, "Rate on the App Store", so the rating path never depends on the answer (no review gating).
  * - `<RateCard>`: always at the bottom of the area: "Rate Kolorowanki on the App Store" + "Send us feedback".
- * - `<SiteCard>`: "On our website": support, the full privacy policy and the terms on pastelki.club.
+ * - `<SiteCard>`: "On our website": support, the full privacy policy and the terms on pastelki.club, and "Check for
+ *   updates" (the installed version; the notice, then this app's own store page; no version check).
  * Links open outside the app (store / external browser); web pages first show the browser notice
  * (components/browser-notice.tsx, Cancel / Open). Everything is in-screen; no RN Modal, so a system
  * sheet such as the rating prompt never collides with a modal that is still dismissing (RN 0.88 Fabric).
@@ -17,12 +18,12 @@ import { Platform, Pressable, StyleSheet, View } from 'react-native';
 import Animated, { FadeIn } from 'react-native-reanimated';
 
 import { AppText } from '@/components/app-text';
-import { askToOpen } from '@/components/browser-notice';
+import { askToOpen, askToOpenStore } from '@/components/browser-notice';
 import { SoftButton } from '@/components/soft-button';
 import { RADIUS, TONE } from '@/constants/ui';
 import { useLang, useT } from '@/i18n';
-import { askForRating, feedbackPageUrl, openFeedbackPage, openPasujki, openSite, openStoreReviewPage, openYoutube, saveAnswer } from '@/shell/feedback';
-import { appPageUrl, siteUrl } from '@/shell/feedback-logic';
+import { askForRating, feedbackPageUrl, installedVersion, openFeedbackPage, openPasujki, openSite, openStoreReviewPage, openYoutube, saveAnswer } from '@/shell/feedback';
+import { appPageUrl, siteUrl, STORE_PAGE_URL } from '@/shell/feedback-logic';
 
 const ANDROID = Platform.OS === 'android';
 
@@ -126,6 +127,8 @@ export function SiteCard() {
       {pages.map((p) => (
         <Wide key={p.key} label={t(p.key)} onPress={() => askToOpen(p.url)} />
       ))}
+      <Wide label={t('site.update')} onPress={() => askToOpenStore(ANDROID ? STORE_PAGE_URL.android : STORE_PAGE_URL.ios)} />
+      <AppText style={styles.muted}>{t('about.version', { v: installedVersion() })}</AppText>
     </View>
   );
 }

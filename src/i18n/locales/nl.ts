@@ -116,6 +116,10 @@ export default {
     "site.leaveAndroid": "We openen {url} in de browser, buiten de app.",
     "site.open": "Openen",
     "site.cancel": "Annuleren",
+    "site.update": "Zoeken naar updates",
+    "site.storeTitle": "De winkelpagina wordt geopend",
+    "site.storeIos": "We openen {url} in de App Store, buiten de app.",
+    "site.storeAndroid": "We openen {url} in Google Play, buiten de app.",
   },
   numbers: ["nul", "een", "twee", "drie", "vier", "vijf", "zes", "zeven", "acht", "negen"],
 } satisfies Locale;

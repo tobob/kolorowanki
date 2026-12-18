@@ -116,6 +116,10 @@ export default {
     "site.leaveAndroid": "Vi öppnar {url} i webbläsaren, utanför appen.",
     "site.open": "Öppna",
     "site.cancel": "Avbryt",
+    "site.update": "Sök efter uppdateringar",
+    "site.storeTitle": "Butikssidan öppnas",
+    "site.storeIos": "Vi öppnar {url} i App Store, utanför appen.",
+    "site.storeAndroid": "Vi öppnar {url} i Google Play, utanför appen.",
   },
   numbers: ["noll", "ett", "två", "tre", "fyra", "fem", "sex", "sju", "åtta", "nio"],
 } satisfies Locale;

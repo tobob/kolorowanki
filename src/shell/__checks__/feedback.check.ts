@@ -1,7 +1,7 @@
 /** Self-check for the grown-ups rating card rules and the feedback link. Run: npx tsx src/shell/__checks__/feedback.check.ts */
 import assert from 'node:assert/strict';
 
-import { appPageUrl, FEEDBACK_DEFAULTS, feedbackUrl, MAX_ASKS, onVisit, PASUJKI_APP_STORE_URL, siteUrl, SNOOZE_DAYS, YOUTUBE_URL, type FeedbackState } from '../feedback-logic';
+import { appPageUrl, FEEDBACK_DEFAULTS, feedbackUrl, MAX_ASKS, onVisit, PASUJKI_APP_STORE_URL, siteUrl, STORE_PAGE_URL, SNOOZE_DAYS, YOUTUBE_URL, type FeedbackState } from '../feedback-logic';
 
 const DAY = 24 * 60 * 60 * 1000;
 const t0 = Date.UTC(2026, 10, 19);
@@ -45,6 +45,9 @@ assert.match(feedbackUrl({ lang: 'ja', version: '1', build: '2', platform: 'ios'
 assert.equal(siteUrl('de'), 'https://pastelki.club/de/?utm_source=kolorowanki');
 assert.equal(siteUrl('xx'), 'https://pastelki.club/en/?utm_source=kolorowanki');
 assert.equal(YOUTUBE_URL, 'https://www.youtube.com/@pastelki-maluchy');
+// "Check for updates": exactly this app's store pages, no tracking parameters
+assert.equal(STORE_PAGE_URL.ios, 'https://apps.apple.com/app/id6836427478');
+assert.equal(STORE_PAGE_URL.android, 'https://play.google.com/store/apps/details?id=com.tobob.kolorowanki');
 assert.match(PASUJKI_APP_STORE_URL, /^https:\/\/apps\.apple\.com\/app\/id6835474239$/);
 
 // This app's pages on pastelki.club (grown-ups' "On our website"): UI language, else English.

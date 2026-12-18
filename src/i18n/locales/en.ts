@@ -120,6 +120,10 @@ const strings = {
   "site.leaveAndroid": "We are opening {url} in your browser, outside the app.",
   "site.open": "Open",
   "site.cancel": "Cancel",
+  "site.update": "Check for updates",
+  "site.storeTitle": "Opening the store page",
+  "site.storeIos": "We are opening {url} in the App Store, outside the app.",
+  "site.storeAndroid": "We are opening {url} in Google Play, outside the app.",
 };
 
 export type Key = keyof typeof strings;

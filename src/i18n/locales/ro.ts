@@ -116,6 +116,10 @@ export default {
     "site.leaveAndroid": "Deschidem {url} în browser, în afara aplicației.",
     "site.open": "Deschide",
     "site.cancel": "Anulează",
+    "site.update": "Caută actualizări",
+    "site.storeTitle": "Deschidem pagina din magazin",
+    "site.storeIos": "Deschidem {url} în App Store, în afara aplicației.",
+    "site.storeAndroid": "Deschidem {url} în Google Play, în afara aplicației.",
   },
   numbers: ["zero", "unu", "doi", "trei", "patru", "cinci", "șase", "șapte", "opt", "nouă"],
 } satisfies Locale;

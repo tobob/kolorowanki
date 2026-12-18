@@ -1,7 +1,8 @@
 /**
  * Grown-ups area only (behind the parental gate): before a web page opens, a short notice says it opens in the
  * browser (Safari on iOS), outside the app, with Cancel / Open. Used by "On our website" (support, privacy policy,
- * terms on pastelki.club), "Send us feedback" and the pastelki.club link. Store links open the store directly.
+ * terms on pastelki.club), "Send us feedback" and the pastelki.club link. Store links open the store directly, except
+ * "Check for updates" (Bob 2026-12-18): `askToOpenStore` shows the same notice in store wording first.
  *
  * `askToOpen(url, open?)` shows it; `<BrowserNotice />` (once, last in the grown-ups screen) draws it as an in-screen
  * overlay, not an RN Modal (see components/feedback.tsx: no modal next to the system rating sheet). No analytics.
@@ -15,7 +16,7 @@ import { SoftButton } from '@/components/soft-button';
 import { RADIUS, TONE } from '@/constants/ui';
 import { useT } from '@/i18n';
 
-type Pending = { url: string; open: () => unknown } | null;
+type Pending = { url: string; open: () => unknown; store?: boolean } | null;
 let pending: Pending = null;
 const listeners = new Set<() => void>();
 const set = (p: Pending) => {
@@ -26,6 +27,11 @@ const set = (p: Pending) => {
 /** Show the notice for `url`; Open calls `open` (default: the system browser). */
 export function askToOpen(url: string, open: () => unknown = () => Linking.openURL(url).catch(() => {})) {
   set({ url, open });
+}
+
+/** The same notice for this app's own store page (App Store / Google Play), then the store. */
+export function askToOpenStore(url: string) {
+  set({ url, open: () => Linking.openURL(url).catch(() => {}), store: true });
 }
 
 /** pastelki.club/pl/feedback (no scheme, no query): what the grown-up reads in the notice */
@@ -45,8 +51,8 @@ export function BrowserNotice() {
     <Animated.View entering={FadeIn.duration(200)} style={styles.backdrop}>
       <Pressable style={StyleSheet.absoluteFill} onPress={() => set(null)} accessibilityLabel={t('site.cancel')} />
       <View style={styles.card} accessibilityViewIsModal>
-        <AppText style={styles.h2} accessibilityRole="header">{t('site.leaveTitle')}</AppText>
-        <AppText style={styles.p}>{t(Platform.OS === 'ios' ? 'site.leaveIos' : 'site.leaveAndroid', { url: shown(p.url) })}</AppText>
+        <AppText style={styles.h2} accessibilityRole="header">{t(p.store ? 'site.storeTitle' : 'site.leaveTitle')}</AppText>
+        <AppText style={styles.p}>{t(p.store ? (Platform.OS === 'ios' ? 'site.storeIos' : 'site.storeAndroid') : Platform.OS === 'ios' ? 'site.leaveIos' : 'site.leaveAndroid', { url: shown(p.url) })}</AppText>
         <View style={styles.row}>
           <SoftButton size={52} radius={RADIUS.pill} style={[styles.button, styles.outlined]} onPress={() => set(null)} accessibilityLabel={t('site.cancel')}>
             <AppText style={styles.buttonText}>{t('site.cancel')}</AppText>

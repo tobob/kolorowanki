@@ -116,6 +116,10 @@ export default {
     "site.leaveAndroid": "Відкриваємо {url} у браузері, поза застосунком.",
     "site.open": "Відкрити",
     "site.cancel": "Скасувати",
+    "site.update": "Перевірити оновлення",
+    "site.storeTitle": "Відкриваємо сторінку в магазині",
+    "site.storeIos": "Відкриваємо {url} в App Store, поза застосунком.",
+    "site.storeAndroid": "Відкриваємо {url} у Google Play, поза застосунком.",
   },
   numbers: ["нуль", "один", "два", "три", "чотири", "п'ять", "шість", "сім", "вісім", "дев'ять"],
 } satisfies Locale;
