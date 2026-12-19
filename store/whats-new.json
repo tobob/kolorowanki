@@ -1,6 +1,28 @@
 {
   "_doc": "Store \"What's New\" per store locale (keys = apple.info locales in store.config.json). Edit 'unreleased'; studio build/release moves it to versions[x.y.z] and into store.config.json releaseNotes. Short, friendly, for parents; max 500 characters (Google Play), 4000 (Apple).",
-  "unreleased": {},
+  "unreleased": {
+    "cs": "Novinka v části pro dospělé: „Na našem webu“ s nápovědou, soukromím a kontrolou aktualizací.",
+    "de-DE": "Neu im Bereich für Erwachsene: „Auf unserer Website“ mit Hilfe, Datenschutz und der Möglichkeit, nach Updates zu suchen.",
+    "en-GB": "New in the grown-ups area: “On our website” with help, privacy and a way to check for updates.",
+    "en-US": "New in the grown-ups area: “On our website” with help, privacy and a way to check for updates.",
+    "es-ES": "Novedad en la zona para adultos: «En nuestra web» con ayuda, privacidad y comprobación de actualizaciones.",
+    "es-MX": "Novedad en la zona para adultos: «En nuestra web» con ayuda, privacidad y búsqueda de actualizaciones.",
+    "fr-CA": "Nouveau dans l’espace adultes : « Sur notre site » avec l’aide, la confidentialité et la vérification des mises à jour.",
+    "fr-FR": "Nouveau dans l’espace adultes : « Sur notre site » avec l’aide, la confidentialité et la vérification des mises à jour.",
+    "hu": "Újdonság a felnőtteknek szóló részben: „A weboldalunkon” súgóval, adatvédelemmel és a frissítések ellenőrzésével.",
+    "it": "Novità nell’area per adulti: «Sul nostro sito» con assistenza, privacy e controllo degli aggiornamenti.",
+    "ja": "保護者向けのページに「私たちのウェブサイト」が登場。ヘルプ、プライバシー、アップデートの確認ができます。",
+    "nl-NL": "Nieuw in het gedeelte voor volwassenen: „Op onze website” met hulp, privacy en het controleren op updates.",
+    "pl": "Nowa sekcja dla dorosłych „Na naszej stronie”: pomoc, prywatność i sprawdzanie aktualizacji.",
+    "pt-BR": "Novidade na área para adultos: “No nosso site”, com ajuda, privacidade e verificação de atualizações.",
+    "pt-PT": "Novidade na área para adultos: «No nosso site», com ajuda, privacidade e verificação de atualizações.",
+    "ro": "Nou în zona pentru adulți: „Pe site-ul nostru”, cu ajutor, confidențialitate și verificarea actualizărilor.",
+    "sk": "Novinka v časti pre dospelých: „Na našom webe“ s pomocou, súkromím a kontrolou aktualizácií.",
+    "sv": "Nytt i vuxenavdelningen: ”På vår webbplats” med hjälp, integritet och kontroll av uppdateringar.",
+    "tr": "Yetişkin bölümünde yeni: “Web sitemizde” ile yardım, gizlilik ve güncelleme denetimi.",
+    "uk": "Нове в розділі для дорослих: «На нашому сайті» з довідкою, конфіденційністю та перевіркою оновлень.",
+    "zh-Hans": "家长区新增“我们的网站”，可查看帮助、隐私信息并检查更新。"
+  },
   "versions": {
     "1.0.1": {
       "en-US": "New: Edyta the sheep shows your child how to color. In a short, gentle tutorial your child taps, holds and colors along while Edyta talks in their language and cheers them on. Her voice can be turned off in “For grown-ups”.",
