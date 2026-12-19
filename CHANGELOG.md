@@ -6,6 +6,8 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+## [1.0.13] - 2026-12-19
+
 ### Added
 - Grown-ups area "On our website": support, privacy policy and terms on pastelki.club, with a notice before any web page opens in the browser.
 - "Check for updates" shows the installed version and opens the app's own App Store / Google Play page.
