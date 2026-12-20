@@ -27,6 +27,8 @@ import { AppState, type AppStateStatus } from 'react-native';
 
 import { isMusicOn, subscribePrefs } from '@/shell/prefs';
 
+import { out } from './silent';
+
 export type MusicTrack = 'theme' | 'colouring';
 
 const SOURCES: Record<MusicTrack, number[]> = {
@@ -101,7 +103,7 @@ function fade(n: Now, to: number, ms: number, done?: () => void) {
   n.fade = setInterval(() => {
     i += 1;
     safe(() => {
-      n.player.volume = from + ((to - from) * i) / steps;
+      n.player.volume = out(from + ((to - from) * i) / steps);
     });
     if (i >= steps) {
       clearInterval(n.fade);

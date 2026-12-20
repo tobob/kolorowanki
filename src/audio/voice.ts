@@ -22,6 +22,7 @@ import { isVoiceOn } from '@/shell/prefs';
 import type { EdytaLine } from './edyta-lines';
 import { EDYTA_VOICE } from './edyta-voice';
 import { duckMusic, initAudio } from './music';
+import { out } from './silent';
 
 const VOLUME = 0.85;
 const FRAME_S = 0.08; // one envelope character per 80 ms (tools/voice/finish.py)
@@ -99,7 +100,7 @@ export function speakEdyta(lang: Lang, line: EdytaLine, text: string, onMouth: (
       const player = createAudioPlayer(clip.src, { updateInterval: 80 });
       s.player = player;
       player.loop = false;
-      player.volume = VOLUME;
+      player.volume = out(VOLUME);
       player.addListener('playbackStatusUpdate', (st) => {
         if (s.done) return;
         if (st.didJustFinish) {
