@@ -1,0 +1,29 @@
+# PIPELINE: Kolorowanki (kolorowanki)
+
+**Etap teraz:** 7 Wydanie (1.0.13 zbudowana 2026-12-19; stan sklepu do potwierdzenia)  |  **Wersja:** 1.0.13  |  **Ostatnia zmiana:** 2026-12-21
+**Metro:** port 8091 (`studio dev kolorowanki`)  |  **Urządzenia testowe:** iPhone Boba, Galaxy Tab S6 Lite
+
+(Utworzone wstecznie 2026-12-21 z STUDIO.md i apps.json; aplikacja powstała przed pipeline, więc dowody etapów 0-2 to STUDIO.md.)
+
+## Bramki
+| Etap | Status | Data | Dowód (plik/commit) |
+|---|---|---|---|
+| 0 Pomysł + formularz | ok (przed pipeline) | 2026-11 | STUDIO.md |
+| 1 UI-PLAN | ok (przed pipeline) | 2026-11 | STUDIO.md |
+| 2 Vertical slice | ok (przed pipeline) | 2026-11 | STUDIO.md |
+| 3 Treść i głębia | ok | 2026-12 | 58 stron, 17 języków, samouczek z Edytą (STUDIO.md) |
+| 4 Wow pass | nie zrobiony |  | brak docs/POLISH.md |
+| 5 Bramki jakości | częściowo | 2026-12-19 | profil wydajności Tab S6 Lite w STUDIO.md; brak QA-<wersja>.md |
+| 6 Zestaw sklepowy | ok | 2026-12 | docs/ASO.md, PLAY_ASO.md, STORE_COMPLIANCE.md, store/ |
+| 7 Wydanie | do potwierdzenia | 2026-12-19 | build all + metadata:push 1.0.13; apps.json mówi 'nie wydana', STUDIO.md wskazuje id sklepu |
+| 8 Launch | - |  |  |
+| 9 Po starcie | - |  |  |
+
+## Otwarte decyzje Boba
+- brak
+
+## Następny krok
+Potwierdzić stan sklepów (ASC/Play) i zsynchronizować apps.json; sesja kolorowanek właśnie wydaje (nowa kategoria Widzę, widzę).
+
+## Blokery / pułapki
+- Sesja wydania kolorowanek działa równolegle; ten plik tworzono bez dotykania kodu.
