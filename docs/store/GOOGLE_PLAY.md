@@ -28,7 +28,7 @@ Calm coloring pages for toddlers and kids aged 2 to 5: big, friendly pictures wh
 Hold a finger on the picture and a ring of seven soft colors appears. Tap one and that part of the picture fills with color. A quick tap uses the same color again. Pinch to zoom in on small parts, and undo if you change your mind. Every page saves by itself, so a picture can wait for tomorrow.
 
 WHAT'S INSIDE
-• 48 pages to color: farm and zoo animals, sea friends, vehicles, space, music, fruit and snowy winter fun.
+• 58 pages to color: farm and zoo animals, sea friends, vehicles, space, music, fruit and snowy winter fun.
 • Edyta the sheep shows how in a short, gentle tutorial and speaks in your child's language.
 • Four kinds of pages, from easy to busy: one big picture, a few friends, a little scene and a full page.
 • Animals, food, toys and everyday things, drawn in a gentle, friendly style.
@@ -67,7 +67,7 @@ Spokojne kolorowanki dla dzieci od 2 do 5 lat: duże, przyjazne obrazki, które 
 Przytrzymaj palec na obrazku, a dookoła pojawi się siedem miękkich kolorów. Stuknij w jeden, a ta część obrazka się wypełni. Szybkie stuknięcie używa znowu tego samego koloru. Dwoma palcami możesz powiększyć małe fragmenty, a jeśli się rozmyślisz, cofnąć ruch. Każda strona zapisuje się sama, więc obrazek może poczekać do jutra.
 
 CO JEST W ŚRODKU
-• 48 stron do kolorowania: zwierzęta z wiejskiego podwórka i z zoo, morscy przyjaciele, pojazdy, kosmos, muzyka, owoce i zimowe zabawy.
+• 58 stron do kolorowania: zwierzęta z wiejskiego podwórka i z zoo, morscy przyjaciele, pojazdy, kosmos, muzyka, owoce i zimowe zabawy.
 • Owca Edyta w krótkim, spokojnym samouczku pokazuje, jak kolorować, i mówi w języku dziecka.
 • Cztery rodzaje stron, od łatwych do pełnych: jeden duży obrazek, kilku przyjaciół, mała scenka i pełna strona.
 • Zwierzęta, jedzenie, zabawki i rzeczy z codzienności, narysowane łagodnie i przyjaźnie.
@@ -106,7 +106,7 @@ Ruhige Ausmalbilder für Kinder von 2 bis 5 Jahren: große, freundliche Bilder, 
 Halte einen Finger auf das Bild, und rundherum erscheinen sieben sanfte Farben. Tippe eine an, und dieser Teil des Bildes wird ausgemalt. Ein kurzes Tippen nimmt wieder dieselbe Farbe. Mit zwei Fingern vergrößerst du kleine Stellen, und du kannst jeden Schritt rückgängig machen. Jede Seite speichert sich von selbst, so kann ein Bild bis morgen warten.
 
 WAS IST DRIN
-• 48 Ausmalbilder: Bauernhof- und Zootiere, Meeresfreunde, Fahrzeuge, Weltraum, Musik, Obst und Winterspaß.
+• 58 Ausmalbilder: Bauernhof- und Zootiere, Meeresfreunde, Fahrzeuge, Weltraum, Musik, Obst und Winterspaß.
 • Edyta, das Schaf, zeigt in einer kurzen, ruhigen Anleitung, wie es geht, und spricht in der Sprache Ihres Kindes.
 • Vier Arten von Seiten, von leicht bis voll: ein großes Bild, ein paar Freunde, eine kleine Szene und eine volle Seite.
 • Tiere, Essen, Spielsachen und Dinge aus dem Alltag, sanft und freundlich gezeichnet.
@@ -145,7 +145,7 @@ Des coloriages tout doux pour les enfants de 2 à 5 ans : de grands dessins amic
 Garde un doigt sur le dessin et sept couleurs douces apparaissent tout autour. Touche-en une et cette partie du dessin se remplit. Une petite touche reprend la même couleur. Écarte deux doigts pour zoomer sur les petits détails, et annule si tu changes d'avis. Chaque page s'enregistre toute seule : un dessin peut attendre demain.
 
 CE QU'IL Y A DEDANS
-• 48 coloriages : animaux de la ferme et du zoo, amis de la mer, véhicules, espace, musique, fruits et jeux d'hiver.
+• 58 coloriages : animaux de la ferme et du zoo, amis de la mer, véhicules, espace, musique, fruits et jeux d'hiver.
 • Edyta la brebis montre comment faire dans un court tutoriel tout en douceur et parle la langue de votre enfant.
 • Quatre sortes de pages, des plus simples aux plus remplies : un grand dessin, quelques amis, une petite scène et une page bien remplie.
 • Des animaux, des aliments, des jouets et des objets du quotidien, dessinés avec douceur.
@@ -184,7 +184,7 @@ Dibujos para colorear tranquilos para niños de 2 a 5 años: dibujos grandes y a
 Mantén un dedo sobre el dibujo y aparecerán siete colores suaves alrededor. Toca uno y esa parte del dibujo se rellena. Un toque rápido vuelve a usar el mismo color. Con dos dedos puedes ampliar las partes pequeñas, y deshacer si cambias de idea. Cada página se guarda sola, así que un dibujo puede esperar a mañana.
 
 QUÉ HAY DENTRO
-• 48 dibujos para colorear: animales de la granja y del zoo, amigos del mar, vehículos, el espacio, música, frutas y juegos de invierno.
+• 58 dibujos para colorear: animales de la granja y del zoo, amigos del mar, vehículos, el espacio, música, frutas y juegos de invierno.
 • La oveja Edyta enseña cómo se hace en un tutorial breve y tranquilo, y habla en el idioma de tu hijo.
 • Cuatro tipos de páginas, de fáciles a llenas: un dibujo grande, unos amigos, una pequeña escena y una página llena.
 • Animales, comida, juguetes y cosas de cada día, con un dibujo suave y amable.
@@ -223,7 +223,7 @@ Disegni da colorare tranquilli per bambini dai 2 ai 5 anni: disegni grandi e ami
 Tieni un dito sul disegno e intorno compaiono sette colori delicati. Toccane uno e quella parte del disegno si riempie. Un tocco veloce usa di nuovo lo stesso colore. Con due dita puoi ingrandire i dettagli e annullare se cambi idea. Ogni pagina si salva da sola, così un disegno può aspettare domani.
 
 COSA C'È DENTRO
-• 48 disegni da colorare: animali della fattoria e dello zoo, amici del mare, veicoli, spazio, musica, frutta e giochi d'inverno.
+• 58 disegni da colorare: animali della fattoria e dello zoo, amici del mare, veicoli, spazio, musica, frutta e giochi d'inverno.
 • La pecora Edyta mostra come si fa in un breve tutorial tranquillo e parla nella lingua del tuo bambino.
 • Quattro tipi di pagine, dalle più facili alle più piene: un disegno grande, qualche amico, una piccola scena e una pagina piena.
 • Animali, cibo, giocattoli e oggetti di tutti i giorni, disegnati con dolcezza.
@@ -262,7 +262,7 @@ Desenhos para colorir tranquilos para crianças de 2 a 5 anos: desenhos grandes 
 Segure um dedo no desenho e sete cores suaves aparecem ao redor. Toque em uma e aquela parte do desenho é preenchida. Um toque rápido usa a mesma cor de novo. Use dois dedos para ampliar os detalhes e desfaça se mudar de ideia. Cada página é salva sozinha, então um desenho pode esperar até amanhã.
 
 O QUE TEM DENTRO
-• 48 desenhos para colorir: animais da fazenda e do zoológico, amigos do mar, veículos, espaço, música, frutas e brincadeiras de inverno.
+• 58 desenhos para colorir: animais da fazenda e do zoológico, amigos do mar, veículos, espaço, música, frutas e brincadeiras de inverno.
 • A ovelha Edyta mostra como fazer em um tutorial curto e tranquilo e fala no idioma da criança.
 • Quatro tipos de página, das mais fáceis às mais cheias: um desenho grande, alguns amigos, uma pequena cena e uma página cheia.
 • Animais, comidas, brinquedos e coisas do dia a dia, com um traço suave e amigável.
@@ -301,7 +301,7 @@ Desenhos para colorir tranquilos para crianças dos 2 aos 5 anos: desenhos grand
 Segura um dedo no desenho e aparecem sete cores suaves à volta. Toca numa e essa parte do desenho fica preenchida. Um toque rápido usa a mesma cor outra vez. Usa dois dedos para ampliar os pormenores e desfaz se mudares de ideias. Cada página guarda-se sozinha, por isso um desenho pode esperar até amanhã.
 
 O QUE TEM DENTRO
-• 48 desenhos para colorir: animais da quinta e do jardim zoológico, amigos do mar, veículos, espaço, música, fruta e brincadeiras de inverno.
+• 58 desenhos para colorir: animais da quinta e do jardim zoológico, amigos do mar, veículos, espaço, música, fruta e brincadeiras de inverno.
 • A ovelha Edyta mostra como se faz num tutorial curto e tranquilo e fala na língua da criança.
 • Quatro tipos de página, das mais fáceis às mais cheias: um desenho grande, alguns amigos, uma pequena cena e uma página cheia.
 • Animais, comidas, brinquedos e coisas do dia a dia, com um traço suave e amigável.
@@ -340,7 +340,7 @@ Rustige kleurplaten voor kinderen van 2 tot 5 jaar: grote, vriendelijke tekening
 Houd een vinger op de tekening en er verschijnen zeven zachte kleuren omheen. Tik er een aan en dat deel van de tekening kleurt in. Een snelle tik gebruikt dezelfde kleur opnieuw. Met twee vingers zoom je in op kleine stukjes, en je kunt alles ongedaan maken. Elke bladzijde wordt vanzelf bewaard, dus een tekening kan tot morgen wachten.
 
 WAT ZIT ERIN
-• 48 kleurplaten: boerderij- en dierentuindieren, zeevriendjes, voertuigen, de ruimte, muziek, fruit en winterpret.
+• 58 kleurplaten: boerderij- en dierentuindieren, zeevriendjes, voertuigen, de ruimte, muziek, fruit en winterpret.
 • Edyta het schaap laat in een korte, rustige uitleg zien hoe het werkt en praat in de taal van je kind.
 • Vier soorten bladzijden, van makkelijk tot vol: één grote tekening, een paar vriendjes, een klein tafereel en een volle bladzijde.
 • Dieren, eten, speelgoed en dingen van elke dag, zacht en vriendelijk getekend.
@@ -379,7 +379,7 @@ Kolorowanki – розмальовки
 Потримай пальчик на малюнку, і навколо з'явиться сім м'яких кольорів. Торкнися одного, і ця частина малюнка заповниться. Швидкий дотик знову бере той самий колір. Двома пальцями можна збільшити дрібні деталі, а якщо передумаєш, скасувати. Кожна сторінка зберігається сама, тож малюнок може почекати до завтра.
 
 ЩО ВСЕРЕДИНІ
-• 48 розмальовок: тварини з ферми й зоопарку, морські друзі, транспорт, космос, музика, фрукти та зимові забави.
+• 58 розмальовок: тварини з ферми й зоопарку, морські друзі, транспорт, космос, музика, фрукти та зимові забави.
 • Вівця Едита в короткому спокійному навчанні показує, як розфарбовувати, і говорить мовою дитини.
 • Чотири види сторінок, від простих до насичених: один великий малюнок, кілька друзів, маленька сценка і повна сторінка.
 • Тварини, їжа, іграшки та звичні речі, намальовані лагідно й привітно.
@@ -418,7 +418,7 @@ Klidné omalovánky pro děti od 2 do 5 let: velké, přátelské obrázky, kter
 Podrž prst na obrázku a kolem se objeví sedm jemných barev. Klepni na jednu a ta část obrázku se vybarví. Rychlé klepnutí použije stejnou barvu znovu. Dvěma prsty přiblížíš malé kousky, a když si to rozmyslíš, vrátíš krok. Každá stránka se ukládá sama, takže obrázek může počkat do zítřka.
 
 CO JE UVNITŘ
-• 48 omalovánek: zvířátka ze statku a ze zoo, mořští kamarádi, dopravní prostředky, vesmír, hudba, ovoce a zimní radovánky.
+• 58 omalovánek: zvířátka ze statku a ze zoo, mořští kamarádi, dopravní prostředky, vesmír, hudba, ovoce a zimní radovánky.
 • Ovečka Edyta v krátkém klidném návodu ukáže, jak vybarvovat, a mluví jazykem vašeho dítěte.
 • Čtyři druhy stránek, od snadných po plné: jeden velký obrázek, pár kamarádů, malá scénka a plná stránka.
 • Zvířátka, jídlo, hračky a věci kolem nás, nakreslené jemně a přátelsky.
@@ -457,7 +457,7 @@ Pokojné omaľovánky pre deti od 2 do 5 rokov: veľké, priateľské obrázky, 
 Podrž prst na obrázku a okolo sa objaví sedem jemných farieb. Ťukni na jednu a tá časť obrázka sa vyfarbí. Rýchle ťuknutie použije rovnakú farbu znova. Dvoma prstami priblížiš malé kúsky, a keď si to rozmyslíš, vrátiš krok. Každá stránka sa ukladá sama, takže obrázok môže počkať do zajtra.
 
 ČO JE VNÚTRI
-• 48 omaľovánok: zvieratká z farmy a zo zoo, morskí kamaráti, dopravné prostriedky, vesmír, hudba, ovocie a zimné radovánky.
+• 58 omaľovánok: zvieratká z farmy a zo zoo, morskí kamaráti, dopravné prostriedky, vesmír, hudba, ovocie a zimné radovánky.
 • Ovečka Edyta v krátkom pokojnom návode ukáže, ako vyfarbovať, a hovorí jazykom vášho dieťaťa.
 • Štyri druhy stránok, od ľahkých po plné: jeden veľký obrázok, pár kamarátov, malá scénka a plná stránka.
 • Zvieratká, jedlo, hračky a veci okolo nás, nakreslené jemne a priateľsky.
@@ -496,7 +496,7 @@ Lugna målarbilder för barn mellan 2 och 5 år: stora, vänliga bilder som fyll
 Håll ett finger på bilden så dyker sju mjuka färger upp runt den. Tryck på en så fylls den delen av bilden. Ett snabbt tryck tar samma färg igen. Nyp med två fingrar för att zooma in på små delar, och ångra om du ändrar dig. Varje sida sparas av sig själv, så en bild kan vänta till i morgon.
 
 DET HÄR FINNS
-• 48 målarbilder: djur från bondgården och zoo, havsvänner, fordon, rymden, musik, frukt och vinterlek.
+• 58 målarbilder: djur från bondgården och zoo, havsvänner, fordon, rymden, musik, frukt och vinterlek.
 • Fåret Edyta visar hur man gör i en kort, lugn genomgång och pratar ditt barns språk.
 • Fyra sorters sidor, från lätta till fulla: en stor bild, några kompisar, en liten scen och en full sida.
 • Djur, mat, leksaker och vardagssaker, ritade mjukt och vänligt.
@@ -535,7 +535,7 @@ Desene de colorat liniștite pentru copii între 2 și 5 ani: desene mari și pr
 Ține un deget pe desen și în jur apar șapte culori blânde. Atinge una și acea parte a desenului se umple. O atingere scurtă folosește din nou aceeași culoare. Cu două degete poți mări detaliile mici și poți anula dacă te răzgândești. Fiecare pagină se salvează singură, așa că un desen poate aștepta până mâine.
 
 CE GĂSIȚI ÎNĂUNTRU
-• 48 de desene de colorat: animale de la fermă și de la zoo, prieteni din mare, vehicule, spațiu, muzică, fructe și joacă de iarnă.
+• 58 de desene de colorat: animale de la fermă și de la zoo, prieteni din mare, vehicule, spațiu, muzică, fructe și joacă de iarnă.
 • Oița Edyta arată cum se face într-un tutorial scurt și liniștit și vorbește în limba copilului.
 • Patru feluri de pagini, de la ușoare la pline: un desen mare, câțiva prieteni, o scenă mică și o pagină plină.
 • Animale, mâncare, jucării și lucruri de zi cu zi, desenate blând și prietenos.
@@ -574,7 +574,7 @@ Nyugodt kifestő 2-5 éves gyerekeknek: nagy, barátságos képek, amelyek egy k
 Tartsd az ujjad a képen, és körülötte megjelenik hét lágy szín. Koppints egyre, és a kép az a része kiszíneződik. Egy gyors koppintás újra ugyanazt a színt használja. Két ujjal ránagyíthatsz az apró részekre, és visszavonhatod, ha meggondolod magad. Minden oldal magától mentődik, így egy kép várhat holnapig.
 
 MI VAN BENNE
-• 48 kifestő oldal: tanyasi és állatkerti állatok, tengeri barátok, járművek, világűr, zene, gyümölcsök és téli játékok.
+• 58 kifestő oldal: tanyasi és állatkerti állatok, tengeri barátok, járművek, világűr, zene, gyümölcsök és téli játékok.
 • Edyta, a bárány egy rövid, nyugodt bemutatóban megmutatja, hogyan kell színezni, és a gyermek nyelvén beszél.
 • Négyféle oldal, a könnyűtől a zsúfoltig: egy nagy kép, néhány barát, egy kis jelenet és egy teli oldal.
 • Állatok, ételek, játékok és hétköznapi tárgyak, szelíd, barátságos rajzokon.
@@ -613,7 +613,7 @@ Kolorowanki – Boyama
 Parmağını resmin üzerinde tut, etrafında yedi yumuşak renk belirsin. Birine dokun, resmin o bölümü boyansın. Hızlı bir dokunuş aynı rengi yeniden kullanır. İki parmakla küçük yerleri yakınlaştırabilir, fikrini değiştirirsen geri alabilirsin. Her sayfa kendiliğinden kaydedilir; bir resim yarını bekleyebilir.
 
 İÇİNDE NELER VAR
-• 48 boyama sayfası: çiftlik ve hayvanat bahçesi hayvanları, deniz arkadaşları, taşıtlar, uzay, müzik, meyveler ve kış eğlencesi.
+• 58 boyama sayfası: çiftlik ve hayvanat bahçesi hayvanları, deniz arkadaşları, taşıtlar, uzay, müzik, meyveler ve kış eğlencesi.
 • Koyun Edyta kısa ve sakin bir eğitimde nasıl boyanacağını gösterir ve çocuğunuzun dilinde konuşur.
 • Kolaydan doluya dört tür sayfa: tek büyük resim, birkaç arkadaş, küçük bir sahne ve dolu bir sayfa.
 • Hayvanlar, yiyecekler, oyuncaklar ve günlük eşyalar, yumuşak ve sevimli çizimlerle.
@@ -652,7 +652,7 @@ Kolorowanki – やさしいぬりえ
 絵の上で指を押したままにすると、まわりに7つのやさしい色があらわれます。色をタップすると、その部分がぬられます。すばやくタップすると同じ色をもう一度使えます。2本の指で細かいところを拡大でき、気が変わったら元に戻せます。どのページも自動で保存されるので、続きはまた明日でも大丈夫です。
 
 なかみ
-• ぬりえは48ページ。牧場と動物園の動物、海のなかま、のりもの、宇宙、音楽、くだもの、冬のあそび。
+• ぬりえは58ページ。牧場と動物園の動物、海のなかま、のりもの、宇宙、音楽、くだもの、冬のあそび。
 • ひつじのエディタが、短くておだやかなチュートリアルでぬりかたを教えてくれます。お子さまの言語で話します。
 • かんたんなものからにぎやかなものまで、4種類のページ：おおきな絵ひとつ、なかよしの仲間、ちいさな景色、にぎやかなページ。
 • 動物、食べもの、おもちゃ、身のまわりのものを、やさしいタッチで描いています。
@@ -691,7 +691,7 @@ Kolorowanki – 安静涂色
 用手指按住图画，周围会出现七种柔和的颜色。点一种颜色，那一块就会被涂满。轻点一下会再次使用同一种颜色。两根手指可以放大细小的地方，改变主意时可以撤销。每一页都会自动保存，一幅画可以留到明天再画。
 
 里面有什么
-• 48 页涂色画：农场和动物园的动物、海洋朋友、交通工具、太空、音乐、水果和冬天的游戏。
+• 58 页涂色画：农场和动物园的动物、海洋朋友、交通工具、太空、音乐、水果和冬天的游戏。
 • 小羊伊迪塔用一段简短、安静的教程示范怎么涂色，并用孩子的语言说话。
 • 从简单到丰富的四种页面：一幅大图、几个好朋友、一个小场景和满满一页。
 • 动物、食物、玩具和日常物品，画风温柔可爱。
@@ -730,7 +730,7 @@ Calm colouring pages for toddlers and kids aged 2 to 5: big, friendly pictures w
 Hold a finger on the picture and a ring of seven soft colours appears. Tap one and that part of the picture fills with colour. A quick tap uses the same colour again. Pinch to zoom in on small parts, and undo if you change your mind. Every page saves by itself, so a picture can wait for tomorrow.
 
 WHAT'S INSIDE
-• 48 pages to colour: farm and zoo animals, sea friends, vehicles, space, music, fruit and snowy winter fun.
+• 58 pages to colour: farm and zoo animals, sea friends, vehicles, space, music, fruit and snowy winter fun.
 • Edyta the sheep shows how in a short, gentle tutorial and speaks in your child's language.
 • Four kinds of pages, from easy to busy: one big picture, a few friends, a little scene and a full page.
 • Animals, food, toys and everyday things, drawn in a gentle, friendly style.
@@ -769,7 +769,7 @@ Des coloriages tout doux pour les enfants de 2 à 5 ans : de grands dessins amic
 Garde un doigt sur le dessin et sept couleurs douces apparaissent tout autour. Touche-en une et cette partie du dessin se remplit. Une petite touche reprend la même couleur. Écarte deux doigts pour zoomer sur les petits détails, et annule si tu changes d'avis. Chaque page s'enregistre toute seule : un dessin peut attendre demain.
 
 CE QU'IL Y A DEDANS
-• 48 coloriages : animaux de la ferme et du zoo, amis de la mer, véhicules, espace, musique, fruits et jeux d'hiver.
+• 58 coloriages : animaux de la ferme et du zoo, amis de la mer, véhicules, espace, musique, fruits et jeux d'hiver.
 • Edyta la brebis montre comment faire dans un court tutoriel tout en douceur et parle la langue de votre enfant.
 • Quatre sortes de pages, des plus simples aux plus remplies : un grand dessin, quelques amis, une petite scène et une page bien remplie.
 • Des animaux, des aliments, des jouets et des objets du quotidien, dessinés avec douceur.
@@ -808,7 +808,7 @@ Dibujos para colorear tranquilos para niños de 2 a 5 años: dibujos grandes y a
 Mantén un dedo sobre el dibujo y aparecerán siete colores suaves alrededor. Toca uno y esa parte del dibujo se rellena. Un toque rápido vuelve a usar el mismo color. Con dos dedos puedes ampliar las partes pequeñas, y deshacer si cambias de idea. Cada página se guarda sola, así que un dibujo puede esperar a mañana.
 
 QUÉ HAY DENTRO
-• 48 dibujos para colorear: animales de la granja y del zoo, amigos del mar, vehículos, el espacio, música, frutas y juegos de invierno.
+• 58 dibujos para colorear: animales de la granja y del zoo, amigos del mar, vehículos, el espacio, música, frutas y juegos de invierno.
 • La oveja Edyta enseña cómo se hace en un tutorial breve y tranquilo, y habla en el idioma de tu hijo.
 • Cuatro tipos de páginas, de fáciles a llenas: un dibujo grande, unos amigos, una pequeña escena y una página llena.
 • Animales, comida, juguetes y cosas de cada día, con un dibujo suave y amable.
