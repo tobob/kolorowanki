@@ -77,3 +77,4 @@ Plik studia: czytaj go zanim zaczniesz pracę nad aplikacją, a po każdej istot
 - 2026-12-19 12:25 — build all (production) wysłany na EAS
 - 2026-12-19 12:41 — metadata:push 1.0.13 (bez apple.review)
 - 2026-12-21 - Nowa kategoria „Widzę, widzę” / „I Spy” (level 5, 10 stron l5-*: farm, playroom, pets, garden, forest, beach, zoo, winter, space, underwater) ze scen aplikacji Widzę, widzę, zbudowana tym samym tools/pages (scenes.ts, level5.ts); 17 nazw kategorii, ikona oka zamiast kropek; listingi: 48 → 58 stron.
+- 2026-12-21 14:49 — wersja 1.0.13 → 1.0.14 (każdy upload do sklepu = nowa wersja): A new category to colour: “I Spy”, with 10 gentle scenes such as the farm, the zoo, the sea and space.

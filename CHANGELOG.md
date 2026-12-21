@@ -6,6 +6,8 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+## [1.0.14] - 2026-12-21
+
 ### Added
 - New "I Spy" category ("Widzę, widzę"): 10 scene pages built from the I Spy game scenes (farm, playroom, pets, garden, forest, beach, zoo, winter, space, under the sea).
 
