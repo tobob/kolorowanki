@@ -8,8 +8,8 @@ export const LANGS = ['pl', 'en', 'de', 'fr', 'es', 'it', 'pt', 'nl', 'uk', 'cs'
 export type Lang = (typeof LANGS)[number];
 export type Localized = Record<Lang, string>;
 
-/** 1 = one big picture · 2 = two or three pictures · 3 = a small scene with background · 4 = a busy collage. */
-export type Level = 1 | 2 | 3 | 4;
+/** 1 = one big picture · 2 = two or three pictures · 3 = a small scene with background · 4 = a busy collage · 5 = scenes from the I Spy game ("Widzę, widzę"). */
+export type Level = 1 | 2 | 3 | 4 | 5;
 
 /** Every page uses the same portrait canvas (viewBox `0 0 PAGE_W PAGE_H`). */
 export const PAGE_W = 300;

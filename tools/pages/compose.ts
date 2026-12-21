@@ -26,7 +26,7 @@ export type PageSpec = {
 };
 
 /** Page-unit width of a normal (4-unit) Pastelki outline, per level — constant within a page. */
-export const LINE_W: Record<Level, number> = { 1: 5, 2: 4.5, 3: 4, 4: 3.6 };
+export const LINE_W: Record<Level, number> = { 1: 5, 2: 4.5, 3: 4, 4: 3.6, 5: 3.8 };
 /** A region showing fewer hit-map cells than this can never be hit: it becomes a fixed white detail. */
 export const MIN_CELLS = 5;
 /** Smallest enclosed free space (page units²) that becomes its own region (hit when zoomed ~3×). */

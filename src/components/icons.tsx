@@ -43,3 +43,13 @@ export function SpeakerIcon({ size = 22, color = TONE.text }: P) {
     </Svg>
   );
 }
+
+/** The "I Spy" category: an eye. */
+export function EyeIcon({ size = 26, color = TONE.text }: P) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
+      <Path d="M2.5 12C5 7.5 8.3 5.5 12 5.5S19 7.5 21.5 12C19 16.5 15.7 18.5 12 18.5S5 16.5 2.5 12Z" />
+      <Circle cx={12} cy={12} r={3.2} fill={color} />
+    </Svg>
+  );
+}

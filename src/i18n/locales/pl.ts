@@ -14,6 +14,7 @@ export default {
     "level.2": "Kilku przyjaciół",
     "level.3": "Mała scenka",
     "level.4": "Pełna strona",
+    "level.5": "Widzę, widzę",
     "level.empty": "Nowe obrazki są już w drodze.",
     "level.openA11y": "Pokoloruj obrazek: {title}",
     "gate.title": "Dla dorosłych",

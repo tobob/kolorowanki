@@ -14,6 +14,7 @@ export default {
     "level.2": "几个好朋友",
     "level.3": "一个小场景",
     "level.4": "满满一页",
+    "level.5": "我看到了",
     "level.empty": "新的图画马上就到。",
     "level.openA11y": "给图画涂色：{title}",
     "gate.title": "家长专区",

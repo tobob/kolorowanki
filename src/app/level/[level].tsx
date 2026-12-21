@@ -19,7 +19,7 @@ const CARD_PAD = 12;
 
 const toLevel = (raw: string | string[] | undefined): Level => {
   const n = Number(Array.isArray(raw) ? raw[0] : raw);
-  return n === 2 || n === 3 || n === 4 ? n : 1;
+  return n === 2 || n === 3 || n === 4 || n === 5 ? n : 1;
 };
 
 export default function LevelScreen() {

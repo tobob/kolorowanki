@@ -16,7 +16,7 @@ import { contactSheet } from './sheet';
 
 const ROOT = join(__dirname, '../..');
 const OUT = join(ROOT, 'src/coloring/pages');
-const LEVELS: Level[] = [1, 2, 3, 4];
+const LEVELS: Level[] = [1, 2, 3, 4, 5];
 
 const difficulty = (p: Page) => p.regions * 1000 + p.shapes.length;
 

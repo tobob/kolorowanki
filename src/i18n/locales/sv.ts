@@ -14,6 +14,7 @@ export default {
     "level.2": "Några kompisar",
     "level.3": "En liten scen",
     "level.4": "En full sida",
+    "level.5": "Jag ser",
     "level.empty": "Nya bilder är på väg.",
     "level.openA11y": "Måla bilden: {title}",
     "gate.title": "För vuxna",

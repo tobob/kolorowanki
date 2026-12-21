@@ -15,6 +15,7 @@ const strings = {
   "level.2": "A few friends",
   "level.3": "A little scene",
   "level.4": "A busy page",
+  "level.5": "I Spy",
   "level.empty": "New pictures are on their way.",
   "level.openA11y": "Color the picture: {title}",
   // Parental gate

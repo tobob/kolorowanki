@@ -14,6 +14,7 @@ export default {
     "level.2": "Birkaç arkadaş",
     "level.3": "Küçük bir sahne",
     "level.4": "Dolu bir sayfa",
+    "level.5": "Görüyorum",
     "level.empty": "Yeni resimler yolda.",
     "level.openA11y": "Resmi boya: {title}",
     "gate.title": "Büyükler için",

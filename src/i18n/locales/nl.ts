@@ -14,6 +14,7 @@ export default {
     "level.2": "Een paar vriendjes",
     "level.3": "Een klein tafereel",
     "level.4": "Een volle bladzijde",
+    "level.5": "Ik zie iets",
     "level.empty": "Er komen snel nieuwe tekeningen aan.",
     "level.openA11y": "Kleur de tekening: {title}",
     "gate.title": "Voor grote mensen",

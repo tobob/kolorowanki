@@ -14,7 +14,7 @@ const ids = new Set<string>();
 for (const p of PAGES) {
   if (ids.has(p.id)) bad(p, 'duplicate id');
   ids.add(p.id);
-  if (!/^l[1-4]-[a-z0-9-]+$/.test(p.id) || !p.id.startsWith(`l${p.level}-`)) bad(p, 'id must be l{level}-{slug}');
+  if (!/^l[1-5]-[a-z0-9-]+$/.test(p.id) || !p.id.startsWith(`l${p.level}-`)) bad(p, 'id must be l{level}-{slug}');
   for (const l of LANGS) if (!p.title[l]?.trim()) bad(p, `title ${l} empty`);
   if (p.palette.length !== 7) bad(p, `palette has ${p.palette.length} colours`);
   if (new Set(p.palette.map((c) => c.toUpperCase())).size !== p.palette.length) bad(p, 'palette colours not distinct');
@@ -64,7 +64,7 @@ for (const p of PAGES) {
   for (let r = 0; r < p.regions; r++) if (count[r + 1] < MIN_REACHABLE) bad(p, `region ${r} only ${count[r + 1]} cells in the hit map`);
 }
 
-for (const level of [1, 2, 3, 4]) {
+for (const level of [1, 2, 3, 4, 5]) {
   const n = PAGES.filter((p) => p.level === level).length;
   if (n < 1) problems.push(`level ${level} has no pages`);
 }
@@ -73,4 +73,4 @@ if (problems.length) {
   console.error(`check-pages: ${problems.length} problem(s)\n  ${problems.join('\n  ')}`);
   process.exit(1);
 }
-console.log(`check-pages: ${PAGES.length} pages OK (${[1, 2, 3, 4].map((l) => PAGES.filter((p) => p.level === l).length).join('/')} per level)`);
+console.log(`check-pages: ${PAGES.length} pages OK (${[1, 2, 3, 4, 5].map((l) => PAGES.filter((p) => p.level === l).length).join('/')} per level)`);

@@ -14,6 +14,7 @@ export default {
     "level.2": "Néhány barát",
     "level.3": "Egy kis jelenet",
     "level.4": "Egy teli oldal",
+    "level.5": "Látok, látok",
     "level.empty": "Új képek már úton vannak.",
     "level.openA11y": "Kép kiszínezése: {title}",
     "gate.title": "Felnőtteknek",

@@ -21,7 +21,7 @@ import { useLang, useT } from '@/i18n';
 import { useAppInsets } from '@/shell/insets';
 import { isTutorialSeen, usePrefs } from '@/shell/prefs';
 
-const LEVELS: Level[] = [1, 2, 3, 4];
+const LEVELS: Level[] = [1, 2, 3, 4, 5];
 const TOP = 56;
 const CARD_PAD = 14;
 const FOOTER = 58;
@@ -52,9 +52,9 @@ export default function Home() {
   // the Screen pads left/right by the insets (the iPhone Duo's rail): lay out in what is left
   const avail = width - insets.left - insets.right;
   const wide = avail >= 600;
-  // landscape (rotated iPad, unfolded iPhone Duo, a wide window): the four levels in one row under a lower hero
+  // landscape (rotated iPad, unfolded iPhone Duo, a wide window): the five cards in one row under a lower hero
   const land = avail > height * 1.15;
-  const cols = land ? 4 : 2;
+  const cols = land ? 5 : 2;
   const pad = wide ? 40 : 20;
   const gap = wide ? 24 : 14;
   const content = Math.min(avail - 2 * pad, land ? 1240 : 880);
@@ -62,8 +62,8 @@ export default function Home() {
   const last = lastPageId && colored.has(lastPageId) ? getPage(lastPageId) : undefined;
   const cont = last ? (wide ? 104 : 84) + gap : 0;
 
-  // Four cards in two columns (one row in landscape) that fit on one screen when they can (small phones scroll a little).
-  const rows = 4 / cols;
+  // Five cards (two columns, the last one full width; one row in landscape) that fit on one screen when they can (small phones scroll a little).
+  const rows = Math.ceil(LEVELS.length / cols);
   const availH = height - insets.top - insets.bottom - TOP - hero - cont - gap - 20;
   const byWidth = (content - gap * (cols - 1)) / cols - 2 * CARD_PAD;
   const byHeight = (((availH - gap * (rows - 1)) / rows - 2 * CARD_PAD - (wide ? FOOTER_WIDE : FOOTER)) * 3) / 4;
@@ -96,7 +96,13 @@ export default function Home() {
 
         <View style={[styles.grid, { gap, width: content }]}>
           {LEVELS.map((level) => (
-            <LevelCard key={level} level={level} thumb={thumb} width={(content - gap * (cols - 1)) / cols} wide={wide} />
+            <LevelCard
+              key={level}
+              level={level}
+              thumb={thumb}
+              width={level === 5 && !land ? content : (content - gap * (cols - 1)) / cols}
+              wide={wide}
+            />
           ))}
         </View>
       </ScrollView>
@@ -176,7 +182,7 @@ function LevelCard({ level, thumb, width, wide }: { level: Level; thumb: number;
   return (
     <PressCard
       onPress={() => router.push({ pathname: '/level/[level]', params: { level: String(level) } })}
-      accessibilityLabel={t('home.levelA11y', { name, n: level })}
+      accessibilityLabel={level === 5 ? name : t('home.levelA11y', { name, n: level })}
       style={[styles.card, { width, backgroundColor: TONE.level[level - 1] }]}
     >
       {cover ? <PageThumb page={cover} size={thumb} /> : <EmptyThumb size={thumb} tint="#FFFFFF" />}

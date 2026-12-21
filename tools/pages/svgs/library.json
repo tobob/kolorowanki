@@ -81,6 +81,32 @@
    "color_hex": ""
   },
   {
+   "slug": "astronauta",
+   "names": {
+    "pl": "astronauta",
+    "en": "astronaut",
+    "de": "Astronaut",
+    "fr": "astronaute",
+    "es": "astronauta",
+    "it": "astronauta",
+    "pt": "astronauta",
+    "nl": "astronaut",
+    "uk": "астронавт",
+    "cs": "astronaut",
+    "sk": "astronaut",
+    "sv": "astronaut",
+    "ro": "astronaut",
+    "hu": "űrhajós",
+    "tr": "astronot",
+    "ja": "うちゅうひこうし",
+    "zh": "宇航员"
+   },
+   "category": "kosmos",
+   "svg_url": "/files/astronauta/astronauta-v1.svg",
+   "version": 1,
+   "color_hex": "#FAF7F0"
+  },
+  {
    "slug": "astronauta-mis",
    "names": {
     "pl": "astronauta-miś",
@@ -183,6 +209,32 @@
    "svg_url": "/files/balloon/balloon-v3.svg",
    "version": 3,
    "color_hex": ""
+  },
+  {
+   "slug": "balwanek-z-miotla",
+   "names": {
+    "pl": "bałwanek z miotłą",
+    "en": "snowman with a broom",
+    "de": "Schneemann mit Besen",
+    "fr": "bonhomme de neige avec un balai",
+    "es": "muñeco de nieve con escoba",
+    "it": "pupazzo di neve con la scopa",
+    "pt": "boneco de neve com vassoura",
+    "nl": "sneeuwpop met bezem",
+    "uk": "сніговик з мітлою",
+    "cs": "sněhulák s koštětem",
+    "sk": "snehuliak s metlou",
+    "sv": "snögubbe med kvast",
+    "ro": "om de zăpadă cu mătura",
+    "hu": "hóember seprűvel",
+    "tr": "süpürgeli kardan adam",
+    "ja": "ほうきをもったゆきだるま",
+    "zh": "拿扫帚的雪人"
+   },
+   "category": "swieta",
+   "svg_url": "/files/balwanek-z-miotla/balwanek-z-miotla-v1.svg",
+   "version": 1,
+   "color_hex": "#FAF7F0"
   },
   {
    "slug": "banana",
@@ -575,6 +627,32 @@
    "color_hex": ""
   },
   {
+   "slug": "cat",
+   "names": {
+    "pl": "kot",
+    "en": "cat",
+    "de": "Katze",
+    "fr": "chat",
+    "es": "gato",
+    "it": "gatto",
+    "pt": "gato",
+    "nl": "kat",
+    "uk": "кіт",
+    "cs": "kočka",
+    "sk": "mačka",
+    "sv": "katt",
+    "ro": "pisică",
+    "hu": "macska",
+    "tr": "kedi",
+    "ja": "ねこ",
+    "zh": "小猫"
+   },
+   "category": "zwierzeta",
+   "svg_url": "/files/cat/cat-v6.svg",
+   "version": 6,
+   "color_hex": "#F28C38"
+  },
+  {
    "slug": "cheese",
    "names": {
     "pl": "ser",
@@ -651,6 +729,32 @@
    "svg_url": "/files/choinka/choinka-v1.svg",
    "version": 1,
    "color_hex": "#5BB36A"
+  },
+  {
+   "slug": "chomik",
+   "names": {
+    "pl": "chomik",
+    "en": "hamster",
+    "de": "Hamster",
+    "fr": "hamster",
+    "es": "hámster",
+    "it": "criceto",
+    "pt": "hamster",
+    "nl": "hamster",
+    "uk": "хом'як",
+    "cs": "křeček",
+    "sk": "škrečok",
+    "sv": "hamster",
+    "ro": "hamster",
+    "hu": "hörcsög",
+    "tr": "hamster",
+    "ja": "ハムスター",
+    "zh": "仓鼠"
+   },
+   "category": "maluchy",
+   "svg_url": "/files/chomik/chomik-v2.svg",
+   "version": 2,
+   "color_hex": "#F28C38"
   },
   {
    "slug": "clock",
@@ -835,6 +939,32 @@
    "color_hex": "#4A90D9"
   },
   {
+   "slug": "dog",
+   "names": {
+    "pl": "pies",
+    "en": "dog",
+    "de": "Hund",
+    "fr": "chien",
+    "es": "perro",
+    "it": "cane",
+    "pt": "cachorro",
+    "nl": "hond",
+    "uk": "собака",
+    "cs": "pes",
+    "sk": "pes",
+    "sv": "hund",
+    "ro": "câine",
+    "hu": "kutya",
+    "tr": "köpek",
+    "ja": "いぬ",
+    "zh": "小狗"
+   },
+   "category": "zwierzeta",
+   "svg_url": "/files/dog/dog-v8.svg",
+   "version": 8,
+   "color_hex": "#9A6B4A"
+  },
+  {
    "slug": "doghouse",
    "names": {
     "pl": "buda",
@@ -939,6 +1069,32 @@
    "color_hex": ""
   },
   {
+   "slug": "dzieciol",
+   "names": {
+    "pl": "dzięcioł",
+    "en": "woodpecker",
+    "de": "Specht",
+    "fr": "Pic-vert",
+    "es": "Pájaro carpintero",
+    "it": "Picchio",
+    "pt": "Pica-pau",
+    "nl": "Specht",
+    "uk": "Дятел",
+    "cs": "Datel",
+    "sk": "Ďateľ",
+    "sv": "Hackspett",
+    "ro": "Ciocănitoare",
+    "hu": "Harkály",
+    "tr": "Ağaçkakan",
+    "ja": "キツツキ",
+    "zh": "啄木鸟"
+   },
+   "category": "zwierzeta",
+   "svg_url": "/files/dzieciol/dzieciol-v2.svg",
+   "version": 2,
+   "color_hex": "#4A90D9"
+  },
+  {
    "slug": "elephant",
    "names": {
     "pl": "słoń",
@@ -1015,6 +1171,58 @@
    "svg_url": "/files/flower/flower-v1.svg",
    "version": 1,
    "color_hex": "#F29BB8"
+  },
+  {
+   "slug": "foka",
+   "names": {
+    "pl": "foka",
+    "en": "seal",
+    "de": "Robbe",
+    "fr": "phoque",
+    "es": "foca",
+    "it": "foca",
+    "pt": "foca",
+    "nl": "zeehond",
+    "uk": "тюлень",
+    "cs": "tuleň",
+    "sk": "tuleň",
+    "sv": "säl",
+    "ro": "focă",
+    "hu": "fóka",
+    "tr": "fok",
+    "ja": "アザラシ",
+    "zh": "海豹"
+   },
+   "category": "zwierzeta",
+   "svg_url": "/files/foka/foka-v2.svg",
+   "version": 2,
+   "color_hex": "#A3A7AE"
+  },
+  {
+   "slug": "fox",
+   "names": {
+    "pl": "lis",
+    "en": "fox",
+    "de": "Fuchs",
+    "fr": "renard",
+    "es": "zorro",
+    "it": "volpe",
+    "pt": "raposa",
+    "nl": "vos",
+    "uk": "лисиця",
+    "cs": "liška",
+    "sk": "líška",
+    "sv": "räv",
+    "ro": "vulpe",
+    "hu": "róka",
+    "tr": "tilki",
+    "ja": "キツネ",
+    "zh": "狐狸"
+   },
+   "category": "zwierzeta",
+   "svg_url": "/files/fox/fox-v7.svg",
+   "version": 7,
+   "color_hex": "#F28C38"
   },
   {
    "slug": "frog",
@@ -1485,6 +1693,32 @@
    "color_hex": "#E5534B"
   },
   {
+   "slug": "hutch",
+   "names": {
+    "pl": "klatka królika",
+    "en": "rabbit hutch",
+    "de": "Kaninchenstall",
+    "fr": "cage à lapin",
+    "es": "conejera",
+    "it": "conigliera",
+    "pt": "coelheira",
+    "nl": "konijnenhok",
+    "uk": "клітка для кролика",
+    "cs": "králíkárna",
+    "sk": "králikáreň",
+    "sv": "kaninbur",
+    "ro": "cușcă de iepure",
+    "hu": "nyúlketrec",
+    "tr": "tavşan kafesi",
+    "ja": "うさぎごや",
+    "zh": "兔笼"
+   },
+   "category": "domki",
+   "svg_url": "/files/hutch/hutch-v1.svg",
+   "version": 1,
+   "color_hex": ""
+  },
+  {
    "slug": "iceberg",
    "names": {
     "pl": "góra lodowa",
@@ -1509,6 +1743,214 @@
    "svg_url": "/files/iceberg/iceberg-v1.svg",
    "version": 1,
    "color_hex": ""
+  },
+  {
+   "slug": "iglo",
+   "names": {
+    "pl": "iglo",
+    "en": "igloo",
+    "de": "Iglu",
+    "fr": "igloo",
+    "es": "iglú",
+    "it": "igloo",
+    "pt": "iglu",
+    "nl": "iglo",
+    "uk": "іглу",
+    "cs": "iglú",
+    "sk": "iglu",
+    "sv": "igloo",
+    "ro": "iglu",
+    "hu": "iglu",
+    "tr": "iglo",
+    "ja": "イグルー",
+    "zh": "冰屋"
+   },
+   "category": "domki",
+   "svg_url": "/files/iglo/iglo-v1.svg",
+   "version": 1,
+   "color_hex": "#FAF7F0"
+  },
+  {
+   "slug": "jelen",
+   "names": {
+    "pl": "jeleń",
+    "en": "deer",
+    "de": "Hirsch",
+    "fr": "cerf",
+    "es": "ciervo",
+    "it": "cervo",
+    "pt": "veado",
+    "nl": "hert",
+    "uk": "олень",
+    "cs": "jelen",
+    "sk": "jeleň",
+    "sv": "hjort",
+    "ro": "cerb",
+    "hu": "szarvas",
+    "tr": "geyik",
+    "ja": "シカ",
+    "zh": "鹿"
+   },
+   "category": "zwierzeta",
+   "svg_url": "/files/jelen/jelen-v1.svg",
+   "version": 1,
+   "color_hex": "#9A6B4A"
+  },
+  {
+   "slug": "jowisz",
+   "names": {
+    "pl": "jowisz",
+    "en": "Jupiter",
+    "de": "Jupiter",
+    "fr": "Jupiter",
+    "es": "Júpiter",
+    "it": "Giove",
+    "pt": "Júpiter",
+    "nl": "Jupiter",
+    "uk": "Юпітер",
+    "cs": "Jupiter",
+    "sk": "Jupiter",
+    "sv": "Jupiter",
+    "ro": "Jupiter",
+    "hu": "Jupiter",
+    "tr": "Jüpiter",
+    "ja": "木星",
+    "zh": "木星"
+   },
+   "category": "kosmos",
+   "svg_url": "/files/jowisz/jowisz-v1.svg",
+   "version": 1,
+   "color_hex": "#F28C38"
+  },
+  {
+   "slug": "kajak",
+   "names": {
+    "pl": "kajak",
+    "en": "kayak",
+    "de": "Kajak",
+    "fr": "kayak",
+    "es": "kayak",
+    "it": "kayak",
+    "pt": "caiaque",
+    "nl": "kajak",
+    "uk": "каяк",
+    "cs": "kajak",
+    "sk": "kajak",
+    "sv": "kajak",
+    "ro": "caiac",
+    "hu": "kajak",
+    "tr": "kano",
+    "ja": "カヤック",
+    "zh": "皮划艇"
+   },
+   "category": "pojazdy",
+   "svg_url": "/files/kajak/kajak-v1.svg",
+   "version": 1,
+   "color_hex": "#F28C38"
+  },
+  {
+   "slug": "kapelusz-przeciwsloneczny",
+   "names": {
+    "pl": "kapelusz przeciwsłoneczny",
+    "en": "Sun hat",
+    "de": "Sonnenhut",
+    "fr": "Chapeau de soleil",
+    "es": "Sombrero para el sol",
+    "it": "Cappello da sole",
+    "pt": "Chapéu de sol",
+    "nl": "Zonnehoed",
+    "uk": "Сонцезахисний капелюх",
+    "cs": "Sluneční klobouk",
+    "sk": "Slnečný klobúk",
+    "sv": "Solhatt",
+    "ro": "Pălărie de soare",
+    "hu": "Napkalap",
+    "tr": "Güneş şapkası",
+    "ja": "日よけぼうし",
+    "zh": "遮阳帽"
+   },
+   "category": "ubrania",
+   "svg_url": "/files/kapelusz-przeciwsloneczny/kapelusz-przeciwsloneczny-v1.svg",
+   "version": 1,
+   "color_hex": "#F6C945"
+  },
+  {
+   "slug": "karmnik",
+   "names": {
+    "pl": "karmnik",
+    "en": "bird feeder",
+    "de": "bird feeder",
+    "fr": "bird feeder",
+    "es": "bird feeder",
+    "it": "bird feeder",
+    "pt": "bird feeder",
+    "nl": "bird feeder",
+    "uk": "bird feeder",
+    "cs": "bird feeder",
+    "sk": "bird feeder",
+    "sv": "bird feeder",
+    "ro": "bird feeder",
+    "hu": "bird feeder",
+    "tr": "bird feeder",
+    "ja": "bird feeder",
+    "zh": "bird feeder"
+   },
+   "category": "natura",
+   "svg_url": "/files/karmnik/karmnik-v1.svg",
+   "version": 1,
+   "color_hex": "#E5534B"
+  },
+  {
+   "slug": "kasztan",
+   "names": {
+    "pl": "kasztan",
+    "en": "chestnut",
+    "de": "Kastanie",
+    "fr": "marron",
+    "es": "castaña",
+    "it": "castagna",
+    "pt": "castanha",
+    "nl": "kastanje",
+    "uk": "каштан",
+    "cs": "kaštan",
+    "sk": "gaštan",
+    "sv": "kastanj",
+    "ro": "castană",
+    "hu": "vadgesztenye",
+    "tr": "kestane",
+    "ja": "栗",
+    "zh": "栗子"
+   },
+   "category": "natura",
+   "svg_url": "/files/kasztan/kasztan-v1.svg",
+   "version": 1,
+   "color_hex": "#9A6B4A"
+  },
+  {
+   "slug": "kennel-bowl",
+   "names": {
+    "pl": "miska",
+    "en": "pet bowl",
+    "de": "Napf",
+    "fr": "Gamelle",
+    "es": "Cuenco",
+    "it": "Ciotola",
+    "pt": "Tigela",
+    "nl": "Voerbak",
+    "uk": "Миска",
+    "cs": "Miska",
+    "sk": "Miska",
+    "sv": "Matskål",
+    "ro": "Castron",
+    "hu": "Tál",
+    "tr": "Mama kabı",
+    "ja": "えさ入れ",
+    "zh": "宠物碗"
+   },
+   "category": "domki",
+   "svg_url": "/files/kennel-bowl/kennel-bowl-v5.svg",
+   "version": 5,
+   "color_hex": "#4A90D9"
   },
   {
    "slug": "kite",
@@ -1667,6 +2109,58 @@
    "color_hex": "#F6C945"
   },
   {
+   "slug": "koralowiec",
+   "names": {
+    "pl": "koralowiec",
+    "en": "coral",
+    "de": "Koralle",
+    "fr": "corail",
+    "es": "coral",
+    "it": "corallo",
+    "pt": "coral",
+    "nl": "koraal",
+    "uk": "корал",
+    "cs": "korál",
+    "sk": "koral",
+    "sv": "korall",
+    "ro": "coral",
+    "hu": "korall",
+    "tr": "mercan",
+    "ja": "さんご",
+    "zh": "珊瑚"
+   },
+   "category": "morze",
+   "svg_url": "/files/koralowiec/koralowiec-v1.svg",
+   "version": 1,
+   "color_hex": "#F29BB8"
+  },
+  {
+   "slug": "kosmiczna-rakieta-z-oknem",
+   "names": {
+    "pl": "kosmiczna rakieta z oknem",
+    "en": "rocket with a window",
+    "de": "Rakete mit Fenster",
+    "fr": "fusée avec hublot",
+    "es": "cohete con ventana",
+    "it": "razzo con oblò",
+    "pt": "foguete com janela",
+    "nl": "raket met raampje",
+    "uk": "ракета з віконцем",
+    "cs": "raketa s okénkem",
+    "sk": "raketa s okienkom",
+    "sv": "raket med fönster",
+    "ro": "rachetă cu geam",
+    "hu": "rakéta ablakkal",
+    "tr": "pencereli roket",
+    "ja": "まどのあるロケット",
+    "zh": "带窗户的火箭"
+   },
+   "category": "kosmos",
+   "svg_url": "/files/kosmiczna-rakieta-z-oknem/kosmiczna-rakieta-z-oknem-v1.svg",
+   "version": 1,
+   "color_hex": "#4A90D9"
+  },
+  {
    "slug": "krab",
    "names": {
     "pl": "krab",
@@ -1691,6 +2185,32 @@
    "svg_url": "/files/krab/krab-v2.svg",
    "version": 2,
    "color_hex": "#E5534B"
+  },
+  {
+   "slug": "krowa",
+   "names": {
+    "pl": "krowa",
+    "en": "cow",
+    "de": "Kuh",
+    "fr": "Vache",
+    "es": "Vaca",
+    "it": "Mucca",
+    "pt": "Vaca",
+    "nl": "Koe",
+    "uk": "Корова",
+    "cs": "Kravička",
+    "sk": "Kravička",
+    "sv": "Ko",
+    "ro": "Vacă",
+    "hu": "Tehén",
+    "tr": "İnek",
+    "ja": "うし",
+    "zh": "奶牛"
+   },
+   "category": "zwierzeta",
+   "svg_url": "/files/krowa/krowa-v2.svg",
+   "version": 2,
+   "color_hex": "#FAF7F0"
   },
   {
    "slug": "ksiezycowy-lazik",
@@ -1719,6 +2239,32 @@
    "color_hex": "#A3A7AE"
   },
   {
+   "slug": "ladownik-ksiezycowy",
+   "names": {
+    "pl": "lądownik księżycowy",
+    "en": "moon lander",
+    "de": "Mondlandefähre",
+    "fr": "module lunaire",
+    "es": "módulo lunar",
+    "it": "modulo lunare",
+    "pt": "módulo lunar",
+    "nl": "maanlander",
+    "uk": "місячний модуль",
+    "cs": "lunární modul",
+    "sk": "lunárny modul",
+    "sv": "månlandare",
+    "ro": "modul lunar",
+    "hu": "holdkomp",
+    "tr": "ay modülü",
+    "ja": "つきちゃくりくせん",
+    "zh": "月球着陆器"
+   },
+   "category": "kosmos",
+   "svg_url": "/files/ladownik-ksiezycowy/ladownik-ksiezycowy-v1.svg",
+   "version": 1,
+   "color_hex": "#F6C945"
+  },
+  {
    "slug": "ladybug",
    "names": {
     "pl": "biedronka",
@@ -1743,6 +2289,32 @@
    "svg_url": "/files/ladybug/ladybug-v5.svg",
    "version": 5,
    "color_hex": "#E5534B"
+  },
+  {
+   "slug": "lamb",
+   "names": {
+    "pl": "owieczka",
+    "en": "lamb",
+    "de": "Lämmchen",
+    "fr": "agneau",
+    "es": "corderito",
+    "it": "agnellino",
+    "pt": "cordeirinho",
+    "nl": "lammetje",
+    "uk": "ягня",
+    "cs": "jehně",
+    "sk": "jahňa",
+    "sv": "lamm",
+    "ro": "mielușel",
+    "hu": "bárány",
+    "tr": "kuzu",
+    "ja": "こひつじ",
+    "zh": "小羊"
+   },
+   "category": "maluchy",
+   "svg_url": "/files/lamb/lamb-v3.svg",
+   "version": 3,
+   "color_hex": ""
   },
   {
    "slug": "lamp",
@@ -1823,6 +2395,32 @@
    "color_hex": ""
   },
   {
+   "slug": "lis-polarny-zima",
+   "names": {
+    "pl": "lis polarny zimą",
+    "en": "Arctic fox in winter",
+    "de": "Arctic fox in winter",
+    "fr": "Arctic fox in winter",
+    "es": "Arctic fox in winter",
+    "it": "Arctic fox in winter",
+    "pt": "Arctic fox in winter",
+    "nl": "Arctic fox in winter",
+    "uk": "Arctic fox in winter",
+    "cs": "Arctic fox in winter",
+    "sk": "Arctic fox in winter",
+    "sv": "Arctic fox in winter",
+    "ro": "Arctic fox in winter",
+    "hu": "Arctic fox in winter",
+    "tr": "Arctic fox in winter",
+    "ja": "Arctic fox in winter",
+    "zh": "Arctic fox in winter"
+   },
+   "category": "zwierzeta",
+   "svg_url": "/files/lis-polarny-zima/lis-polarny-zima-v3.svg",
+   "version": 3,
+   "color_hex": "#FAF7F0"
+  },
+  {
    "slug": "lody-w-rozku",
    "names": {
     "pl": "lody w rożku",
@@ -1875,6 +2473,32 @@
    "color_hex": "#4A90D9"
   },
   {
+   "slug": "lyzwa",
+   "names": {
+    "pl": "łyżwa",
+    "en": "ice skate",
+    "de": "Schlittschuh",
+    "fr": "patin à glace",
+    "es": "patín de hielo",
+    "it": "pattino da ghiaccio",
+    "pt": "patim de gelo",
+    "nl": "schaats",
+    "uk": "ковзан",
+    "cs": "brusle",
+    "sk": "korčuľa",
+    "sv": "skridsko",
+    "ro": "patină",
+    "hu": "korcsolya",
+    "tr": "buz pateni",
+    "ja": "スケート靴",
+    "zh": "冰鞋"
+   },
+   "category": "sport",
+   "svg_url": "/files/lyzwa/lyzwa-v1.svg",
+   "version": 1,
+   "color_hex": "#FAF7F0"
+  },
+  {
    "slug": "maly-kosmita",
    "names": {
     "pl": "mały kosmita",
@@ -1899,6 +2523,32 @@
    "svg_url": "/files/maly-kosmita/maly-kosmita-v3.svg",
    "version": 3,
    "color_hex": "#5BB36A"
+  },
+  {
+   "slug": "maly-wieloryb",
+   "names": {
+    "pl": "mały wieloryb",
+    "en": "baby whale",
+    "de": "kleiner Wal",
+    "fr": "bébé baleine",
+    "es": "ballenita",
+    "it": "balenottero",
+    "pt": "baleiazinha",
+    "nl": "kleine walvis",
+    "uk": "маленький кит",
+    "cs": "malá velryba",
+    "sk": "malá veľryba",
+    "sv": "liten val",
+    "ro": "balenă mică",
+    "hu": "kis bálna",
+    "tr": "yavru balina",
+    "ja": "こくじらのあかちゃん",
+    "zh": "小鲸鱼"
+   },
+   "category": "maluchy",
+   "svg_url": "/files/maly-wieloryb/maly-wieloryb-v1.svg",
+   "version": 1,
+   "color_hex": "#4A90D9"
   },
   {
    "slug": "marakasy",
@@ -1951,6 +2601,32 @@
    "svg_url": "/files/meduza/meduza-v4.svg",
    "version": 4,
    "color_hex": "#9B6BC9"
+  },
+  {
+   "slug": "mewa",
+   "names": {
+    "pl": "mewa",
+    "en": "seagull",
+    "de": "Möwe",
+    "fr": "Mouette",
+    "es": "Gaviota",
+    "it": "Gabbiano",
+    "pt": "Gaivota",
+    "nl": "Meeuw",
+    "uk": "Чайка",
+    "cs": "Racek",
+    "sk": "Čajka",
+    "sv": "Mås",
+    "ro": "Pescăruș",
+    "hu": "Sirály",
+    "tr": "Martı",
+    "ja": "カモメ",
+    "zh": "海鸥"
+   },
+   "category": "morze",
+   "svg_url": "/files/mewa/mewa-v2.svg",
+   "version": 2,
+   "color_hex": "#FAF7F0"
   },
   {
    "slug": "milk",
@@ -2057,6 +2733,32 @@
    "color_hex": ""
   },
   {
+   "slug": "muchomor",
+   "names": {
+    "pl": "muchomor",
+    "en": "fly agaric",
+    "de": "Fliegenpilz",
+    "fr": "amanite tue-mouches",
+    "es": "matamoscas",
+    "it": "amanita muscaria",
+    "pt": "cogumelo vermelho",
+    "nl": "vliegenzwam",
+    "uk": "мухомор",
+    "cs": "muchomůrka",
+    "sk": "muchotrávka",
+    "sv": "röd flugsvamp",
+    "ro": "burete pestriț",
+    "hu": "légyölő galóca",
+    "tr": "kırmızı mantar",
+    "ja": "ベニテングタケ",
+    "zh": "毒蝇伞"
+   },
+   "category": "natura",
+   "svg_url": "/files/muchomor/muchomor-v1.svg",
+   "version": 1,
+   "color_hex": "#E5534B"
+  },
+  {
    "slug": "mushroom",
    "names": {
     "pl": "grzybek",
@@ -2081,6 +2783,32 @@
    "svg_url": "/files/mushroom/mushroom-v3.svg",
    "version": 3,
    "color_hex": ""
+  },
+  {
+   "slug": "narty",
+   "names": {
+    "pl": "narty",
+    "en": "skis",
+    "de": "Ski",
+    "fr": "skis",
+    "es": "esquís",
+    "it": "sci",
+    "pt": "esquis",
+    "nl": "ski's",
+    "uk": "лижі",
+    "cs": "lyže",
+    "sk": "lyže",
+    "sv": "skidor",
+    "ro": "schiuri",
+    "hu": "síléc",
+    "tr": "kayak takımı",
+    "ja": "スキー板",
+    "zh": "滑雪板"
+   },
+   "category": "sport",
+   "svg_url": "/files/narty/narty-v1.svg",
+   "version": 1,
+   "color_hex": "#E5534B"
   },
   {
    "slug": "narwal",
@@ -2161,6 +2889,32 @@
    "color_hex": ""
   },
   {
+   "slug": "owl",
+   "names": {
+    "pl": "sowa",
+    "en": "owl",
+    "de": "Eule",
+    "fr": "hibou",
+    "es": "búho",
+    "it": "gufo",
+    "pt": "coruja",
+    "nl": "uil",
+    "uk": "сова",
+    "cs": "sova",
+    "sk": "sova",
+    "sv": "uggla",
+    "ro": "bufniță",
+    "hu": "bagoly",
+    "tr": "baykuş",
+    "ja": "ふくろう",
+    "zh": "猫头鹰"
+   },
+   "category": "zwierzeta",
+   "svg_url": "/files/owl/owl-v6.svg",
+   "version": 6,
+   "color_hex": ""
+  },
+  {
    "slug": "panda",
    "names": {
     "pl": "panda",
@@ -2185,6 +2939,32 @@
    "svg_url": "/files/panda/panda-v3.svg",
    "version": 3,
    "color_hex": "#FAF7F0"
+  },
+  {
+   "slug": "parrot",
+   "names": {
+    "pl": "papuga",
+    "en": "parrot",
+    "de": "Papagei",
+    "fr": "perroquet",
+    "es": "loro",
+    "it": "pappagallo",
+    "pt": "papagaio",
+    "nl": "papegaai",
+    "uk": "папуга",
+    "cs": "papoušek",
+    "sk": "papagáj",
+    "sv": "papegoja",
+    "ro": "papagal",
+    "hu": "papagáj",
+    "tr": "papağan",
+    "ja": "オウム",
+    "zh": "鹦鹉"
+   },
+   "category": "zwierzeta",
+   "svg_url": "/files/parrot/parrot-v5.svg",
+   "version": 5,
+   "color_hex": ""
   },
   {
    "slug": "pear",
@@ -2447,6 +3227,32 @@
    "color_hex": "#F29BB8"
   },
   {
+   "slug": "prosiaczek",
+   "names": {
+    "pl": "prosiaczek",
+    "en": "piglet",
+    "de": "Ferkel",
+    "fr": "porcelet",
+    "es": "cerdito",
+    "it": "porcellino",
+    "pt": "porquinho",
+    "nl": "biggetje",
+    "uk": "поросятко",
+    "cs": "prasátko",
+    "sk": "prasiatko",
+    "sv": "griskulting",
+    "ro": "purceluș",
+    "hu": "malac",
+    "tr": "domuz yavrusu",
+    "ja": "こぶた",
+    "zh": "小猪"
+   },
+   "category": "maluchy",
+   "svg_url": "/files/prosiaczek/prosiaczek-v3.svg",
+   "version": 3,
+   "color_hex": "#F29BB8"
+  },
+  {
    "slug": "puppy",
    "names": {
     "pl": "szczeniaczek",
@@ -2603,6 +3409,32 @@
    "color_hex": "#F28C38"
   },
   {
+   "slug": "rybka-blazenek",
+   "names": {
+    "pl": "rybka błazenek",
+    "en": "Clownfish",
+    "de": "Clownfisch",
+    "fr": "Poisson-clown",
+    "es": "Pez payaso",
+    "it": "Pesce pagliaccio",
+    "pt": "Peixe-palhaço",
+    "nl": "Clownvis",
+    "uk": "Риба-клоун",
+    "cs": "Rybka klaun",
+    "sk": "Rybka klaun",
+    "sv": "Clownfisk",
+    "ro": "Peștele-clovn",
+    "hu": "Bohóchal",
+    "tr": "Palyaço balığı",
+    "ja": "クマノミ",
+    "zh": "小丑鱼"
+   },
+   "category": "morze",
+   "svg_url": "/files/rybka-blazenek/rybka-blazenek-v1.svg",
+   "version": 1,
+   "color_hex": "#F28C38"
+  },
+  {
    "slug": "sandwich",
    "names": {
     "pl": "kanapka",
@@ -2627,6 +3459,58 @@
    "svg_url": "/files/sandwich/sandwich-v7.svg",
    "version": 7,
    "color_hex": "#F6C945"
+  },
+  {
+   "slug": "sanki",
+   "names": {
+    "pl": "sanki",
+    "en": "Sled",
+    "de": "Schlitten",
+    "fr": "Luge",
+    "es": "Trineo",
+    "it": "Slittino",
+    "pt": "Trenó",
+    "nl": "Slee",
+    "uk": "Санки",
+    "cs": "Sáňky",
+    "sk": "Sánky",
+    "sv": "Pulka",
+    "ro": "Sanie",
+    "hu": "Szánkó",
+    "tr": "Kızak",
+    "ja": "そり",
+    "zh": "雪橇"
+   },
+   "category": "sport",
+   "svg_url": "/files/sanki/sanki-v1.svg",
+   "version": 1,
+   "color_hex": "#9A6B4A"
+  },
+  {
+   "slug": "sarna",
+   "names": {
+    "pl": "sarna",
+    "en": "roe deer",
+    "de": "roe deer",
+    "fr": "roe deer",
+    "es": "roe deer",
+    "it": "roe deer",
+    "pt": "roe deer",
+    "nl": "roe deer",
+    "uk": "roe deer",
+    "cs": "roe deer",
+    "sk": "roe deer",
+    "sv": "roe deer",
+    "ro": "roe deer",
+    "hu": "roe deer",
+    "tr": "roe deer",
+    "ja": "roe deer",
+    "zh": "roe deer"
+   },
+   "category": "zwierzeta",
+   "svg_url": "/files/sarna/sarna-v2.svg",
+   "version": 2,
+   "color_hex": "#9A6B4A"
   },
   {
    "slug": "satelita",
@@ -2678,6 +3562,32 @@
    "category": "ubrania",
    "svg_url": "/files/scarf/scarf-v1.svg",
    "version": 1,
+   "color_hex": ""
+  },
+  {
+   "slug": "sea",
+   "names": {
+    "pl": "morze",
+    "en": "sea",
+    "de": "Meer",
+    "fr": "mer",
+    "es": "mar",
+    "it": "mare",
+    "pt": "mar",
+    "nl": "zee",
+    "uk": "море",
+    "cs": "moře",
+    "sk": "more",
+    "sv": "hav",
+    "ro": "mare",
+    "hu": "tenger",
+    "tr": "deniz",
+    "ja": "うみ",
+    "zh": "大海"
+   },
+   "category": "natura",
+   "svg_url": "/files/sea/sea-v3.svg",
+   "version": 3,
    "color_hex": ""
   },
   {
@@ -2863,6 +3773,32 @@
    "color_hex": ""
   },
   {
+   "slug": "squirrel",
+   "names": {
+    "pl": "wiewiórka",
+    "en": "squirrel",
+    "de": "Eichhörnchen",
+    "fr": "écureuil",
+    "es": "ardilla",
+    "it": "scoiattolo",
+    "pt": "esquilo",
+    "nl": "eekhoorn",
+    "uk": "білка",
+    "cs": "veverka",
+    "sk": "veverička",
+    "sv": "ekorre",
+    "ro": "veveriță",
+    "hu": "mókus",
+    "tr": "sincap",
+    "ja": "りす",
+    "zh": "松鼠"
+   },
+   "category": "zwierzeta",
+   "svg_url": "/files/squirrel/squirrel-v5.svg",
+   "version": 5,
+   "color_hex": ""
+  },
+  {
    "slug": "star",
    "names": {
     "pl": "gwiazdka",
@@ -2965,6 +3901,32 @@
    "svg_url": "/files/teddy/teddy-v3.svg",
    "version": 3,
    "color_hex": ""
+  },
+  {
+   "slug": "teleskop",
+   "names": {
+    "pl": "teleskop",
+    "en": "telescope",
+    "de": "Teleskop",
+    "fr": "télescope",
+    "es": "telescopio",
+    "it": "telescopio",
+    "pt": "telescópio",
+    "nl": "telescoop",
+    "uk": "телескоп",
+    "cs": "teleskop",
+    "sk": "teleskop",
+    "sv": "teleskop",
+    "ro": "telescop",
+    "hu": "távcső",
+    "tr": "teleskop",
+    "ja": "望遠鏡",
+    "zh": "望远镜"
+   },
+   "category": "kosmos",
+   "svg_url": "/files/teleskop/teleskop-v1.svg",
+   "version": 1,
+   "color_hex": "#4A90D9"
   },
   {
    "slug": "tiger",
@@ -3331,6 +4293,58 @@
    "color_hex": ""
   },
   {
+   "slug": "wodorosty",
+   "names": {
+    "pl": "wodorosty",
+    "en": "seaweed",
+    "de": "Seegras",
+    "fr": "algues",
+    "es": "algas",
+    "it": "alghe",
+    "pt": "algas",
+    "nl": "zeewier",
+    "uk": "водорості",
+    "cs": "mořské řasy",
+    "sk": "morské riasy",
+    "sv": "sjögräs",
+    "ro": "alge",
+    "hu": "hínár",
+    "tr": "deniz yosunu",
+    "ja": "かいそう",
+    "zh": "海草"
+   },
+   "category": "morze",
+   "svg_url": "/files/wodorosty/wodorosty-v1.svg",
+   "version": 1,
+   "color_hex": "#5BB36A"
+  },
+  {
+   "slug": "zamek-z-piasku",
+   "names": {
+    "pl": "zamek z piasku",
+    "en": "sandcastle",
+    "de": "Sandburg",
+    "fr": "Château de sable",
+    "es": "Castillo de arena",
+    "it": "Castello di sabbia",
+    "pt": "Castelo de areia",
+    "nl": "Zandkasteel",
+    "uk": "Замок з піску",
+    "cs": "Hrad z písku",
+    "sk": "Hrad z piesku",
+    "sv": "Sandslott",
+    "ro": "Castel de nisip",
+    "hu": "Homokvár",
+    "tr": "Kum kalesi",
+    "ja": "すなのおしろ",
+    "zh": "沙堡"
+   },
+   "category": "domki",
+   "svg_url": "/files/zamek-z-piasku/zamek-z-piasku-v1.svg",
+   "version": 1,
+   "color_hex": "#F6C945"
+  },
+  {
    "slug": "zebra",
    "names": {
     "pl": "zebra",
@@ -3355,6 +4369,32 @@
    "svg_url": "/files/zebra/zebra-v3.svg",
    "version": 3,
    "color_hex": "#FAF7F0"
+  },
+  {
+   "slug": "ziemia",
+   "names": {
+    "pl": "ziemia",
+    "en": "planet Earth",
+    "de": "Erde",
+    "fr": "La Terre",
+    "es": "La Tierra",
+    "it": "La Terra",
+    "pt": "A Terra",
+    "nl": "De aarde",
+    "uk": "Земля",
+    "cs": "Země",
+    "sk": "Zem",
+    "sv": "Jorden",
+    "ro": "Pământul",
+    "hu": "A Föld",
+    "tr": "Dünya",
+    "ja": "ちきゅう",
+    "zh": "地球"
+   },
+   "category": "kosmos",
+   "svg_url": "/files/ziemia/ziemia-v3.svg",
+   "version": 3,
+   "color_hex": "#4A90D9"
   },
   {
    "slug": "zjezdzalnia",

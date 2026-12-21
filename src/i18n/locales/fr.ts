@@ -14,6 +14,7 @@ export default {
     "level.2": "Quelques amis",
     "level.3": "Une petite scène",
     "level.4": "Une page bien remplie",
+    "level.5": "Je vois",
     "level.empty": "De nouveaux dessins arrivent bientôt.",
     "level.openA11y": "Colorier le dessin : {title}",
     "gate.title": "Pour les grands",

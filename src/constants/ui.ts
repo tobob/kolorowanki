@@ -14,9 +14,9 @@ export const TONE = {
   text: '#4B4453',
   muted: '#6E6677', // Pastelki ink-soft (docs/BRAND.md): 5.2:1 on cream, AA
   line: '#EDE6EF',
-  /** One soft pastel per level card (1..4), and a deeper tone of the same hue for its dots. */
-  level: ['#FCE3D9', '#DDEFDB', '#DCEAF7', '#ECE1F6'],
-  levelDeep: ['#F0A98F', '#8FCB93', '#8DB8E2', '#B79AD9'],
+  /** One soft pastel per level card (1..4 by difficulty, 5 = the I Spy category), and a deeper tone of the same hue for its dots. */
+  level: ['#FCE3D9', '#DDEFDB', '#DCEAF7', '#ECE1F6', '#FCEBC0'],
+  levelDeep: ['#F0A98F', '#8FCB93', '#8DB8E2', '#B79AD9', '#E8B04A'],
   dotEmpty: '#E8E1EB',
   accent: '#8FCB93',
   warm: '#B5654A',

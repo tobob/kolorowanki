@@ -14,6 +14,7 @@ export default {
     "level.2": "Ein paar Freunde",
     "level.3": "Eine kleine Szene",
     "level.4": "Eine volle Seite",
+    "level.5": "Ich sehe was",
     "level.empty": "Neue Bilder sind schon unterwegs.",
     "level.openA11y": "Bild ausmalen: {title}",
     "gate.title": "Für Erwachsene",

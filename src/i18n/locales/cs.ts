@@ -14,6 +14,7 @@ export default {
     "level.2": "Pár kamarádů",
     "level.3": "Malá scénka",
     "level.4": "Plná stránka",
+    "level.5": "Vidím, vidím",
     "level.empty": "Nové obrázky jsou už na cestě.",
     "level.openA11y": "Vybarvit obrázek: {title}",
     "gate.title": "Pro dospělé",

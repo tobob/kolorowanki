@@ -1,6 +1,6 @@
 # Kolorowanki — content pipeline
 
-The 48 colouring pages (4 levels × 12) are **generated** from Pastelki pictures by `tools/pages/`.
+The 58 colouring pages (4 levels × 12 + the category "Widzę, widzę" / "I Spy", level 5, 10 pages) are **generated** from Pastelki pictures by `tools/pages/`.
 Never edit `src/coloring/pages/*.ts` by hand — edit `tools/pages/scenes.ts` and rebuild.
 
 ```bash
@@ -52,6 +52,7 @@ Pages live in `tools/pages/scenes.ts`, one `PageSpec` per page:
   `roundRect`, `stalk`, `star`, `ripples`, `line`) + 3–5 items.
 - **Level 4** – a collage: `collage([...6–10 slugs])` uses the hand-tuned scatter layouts; background
   `PATTERN.frame / waves / hills`.
+- **Level 5** – the "I Spy" category: scenes taken from the game app Widzę, widzę (`apps/widze-widze/src/game/scenes.ts`), same Pastelki items, fewer (8–9) and bigger, palette-coloured backgrounds. Not a difficulty: the home card shows an eye instead of dots.
 - Pick gentle items only (Pastelki manifest: nothing scary — no shark, spider, T-rex, angry faces).
   Items using `clip-path` work now (rocket, football, zebra, seahorse are in use); check a new item in the
   contact sheet and the regions sheet — the build prints a warning if anything was dropped.

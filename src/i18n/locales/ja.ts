@@ -14,6 +14,7 @@ export default {
     "level.2": "なかよし いっしょ",
     "level.3": "ちいさな けしき",
     "level.4": "にぎやかな ページ",
+    "level.5": "みえた みえた",
     "level.empty": "あたらしい え が もうすぐ とどきます。",
     "level.openA11y": "ぬりえ：{title}",
     "gate.title": "おとなのかたへ",

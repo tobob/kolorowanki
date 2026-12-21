@@ -14,6 +14,7 @@ export default {
     "level.2": "Câțiva prieteni",
     "level.3": "O scenă mică",
     "level.4": "O pagină plină",
+    "level.5": "Văd, văd",
     "level.empty": "Desene noi sunt pe drum.",
     "level.openA11y": "Colorează desenul: {title}",
     "gate.title": "Pentru adulți",
