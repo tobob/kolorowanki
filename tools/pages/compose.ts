@@ -2,7 +2,8 @@
 import { LANGS, PAGE_H, PAGE_W, PAPER, type Level, type Localized, type Page, type Shape } from '../../src/coloring/types';
 import { backdrop, isBackdrop, PAPERS } from './bg';
 import { convertItem, labDist, luminance, type Part } from './convert';
-import { mapPath, mul, pathToString, type Box, type Mat } from './geom';
+import { emptyBox, growBox, mapPath, mul, pathToString, type Box, type Mat } from './geom';
+import { diameters, MIN_D } from './finger';
 import { encodeRle, hitGrid } from './hitmap';
 import type { Library } from './library';
 import { choosePalette } from './palette';
@@ -32,7 +33,7 @@ export const MIN_CELLS = 5;
 /** Smallest enclosed free space (page units²) that becomes its own region (hit when zoomed ~3×). */
 export const MIN_PIECE = 6;
 
-export type Built = { page: Page; warnings: string[] };
+export type Built = { page: Page; warnings: string[]; offPage: string[] };
 
 const r1 = (n: number) => Math.round(n * 10) / 10;
 
@@ -47,9 +48,9 @@ export async function buildPage(lib: Library, level: Level, spec: PageSpec): Pro
     if (dropped.length) warnings.push(`${it.slug}: dropped ${dropped.length} unsupported elements (${dropped.join('; ')})`);
     const m = placement(box, it, k);
     const s = Math.sqrt(Math.abs(m[0] * m[3] - m[1] * m[2]));
-    const xs = [m[0] * box.x0 + m[4], m[0] * box.x1 + m[4]];
-    const ys = [m[3] * box.y0 + m[5], m[3] * box.y1 + m[5]];
-    boxes.push({ slug: it.slug, x0: Math.min(...xs), y0: Math.min(...ys), x1: Math.max(...xs), y1: Math.max(...ys) });
+    const drawn = emptyBox();
+    for (const p of ip) growBox(drawn, mapPath(p.path, m));
+    boxes.push({ slug: it.slug, ...drawn });
     for (const p of ip) placed.push({ part: { ...p, path: mapPath(p.path, m) } as Part, s });
   }
   if (level === 5) warnings.push(...crowding(boxes));
@@ -101,10 +102,14 @@ export async function buildPage(lib: Library, level: Level, spec: PageSpec): Pro
     const { grid, visible } = hitGrid(shapes, original.length);
     const drop = new Set<number>();
     const whiten = new Set<number>();
+    const wide = diameters(grid, PAGE_W, PAGE_H, original.length);
     visible.forEach((v, r) => {
       const i = owner[r];
-      if (v === 0 || (v < MIN_CELLS && drafts[i].kind === 'stroke')) drop.add(i);
-      else if (v < MIN_CELLS) whiten.add(i);
+      const dr = drafts[i];
+      if (v >= MIN_CELLS && wide[r] >= MIN_D) return;
+      // hidden, a painted line or a split-off piece: leave it out; a tiny shape of the picture: fixed white detail
+      if (v === 0 || dr.kind === 'stroke' || (dr.kind === 'region' && dr.piece)) drop.add(i);
+      else whiten.add(i);
     });
     if ((drop.size || whiten.size) && pass < 3) {
       drafts = drafts.flatMap((dr, i) => (drop.has(i) ? [] : whiten.has(i) ? [{ kind: 'fixed', d: dr.d, fill: PAPER, sw: dr.sw } as Draft] : [dr]));
@@ -124,7 +129,8 @@ export async function buildPage(lib: Library, level: Level, spec: PageSpec): Pro
     };
     break;
   }
-  return { page, warnings };
+  const offPage = boxes.filter((b) => b.x0 < -1 || b.y0 < -1 || b.x1 > PAGE_W + 1 || b.y1 > PAGE_H + 1).map((b) => b.slug);
+  return { page, warnings, offPage };
 }
 
 /** Breathing room between the items of an "I Spy" page (boxes assume unrotated items). */
@@ -182,5 +188,7 @@ function placement(box: Box, it: ItemSpec, k: number): Mat {
   const s = Math.min(w / bw, h / bh);
   void k;
   const ty = it.anchor === 'bottom' ? it.y - (bh * s) / 2 : it.y;
-  return mul([s, 0, 0, s, it.x, ty], m);
+  // never let a picture cross the edge of the page
+  const into = (c: number, size: number, max: number) => (size >= max ? max / 2 : Math.min(Math.max(c, size / 2), max - size / 2));
+  return mul([s, 0, 0, s, into(it.x, bw * s, PAGE_W), into(ty, bh * s, PAGE_H)], m);
 }

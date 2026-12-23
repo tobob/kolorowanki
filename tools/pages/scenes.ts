@@ -336,7 +336,7 @@ const level4: PageSpec[] = [
     slug: 'music',
     title: t('Muzyka', 'Music', 'Musik', 'La musique', 'Música', 'Musica', 'Música', 'Muziek', 'Музика', 'Hudba', 'Hudba', 'Musik', 'Muzică', 'Zene', 'Müzik', 'おんがく', '音乐'),
     bg: PATTERN.frame([BG.sand, BG.dusk, BG.skyPale]),
-    items: collage(['gitara', 'trabka', 'marakasy', 'cymbalki', 'drum', 'pozytywka', 'skrzypce', 'trojkat-perkusyjny']),
+    items: collage(['gitara', 'trabka', 'marakasy', 'cymbalki', 'drum', 'pozytywka']),
   },
   {
     slug: 'at-home',

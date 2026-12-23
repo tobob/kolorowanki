@@ -8,12 +8,13 @@
  * new piece's edge stays hidden.
  */
 import { PAGE_H, PAGE_W } from '../../src/coloring/types';
+import { clearance, MIN_D } from './finger';
 import type { Pt } from './geom';
 import { simplifyRing } from './poly';
 import { renderRaw } from './render';
 
 export type Draft =
-  | { kind: 'region'; d: string; original: string; sw: number }
+  | { kind: 'region'; d: string; original: string; sw: number; piece?: true }
   | { kind: 'stroke'; d: string; original: string; sw: number }
   | { kind: 'fixed'; d: string; fill: string; sw: number }
   | { kind: 'line'; d: string; sw: number };
@@ -125,7 +126,7 @@ export function splitRegions(drafts: Draft[], lineW: number, minArea: number): S
   const stack: number[] = [];
   for (let i = 0; i < W * H; i++) {
     const id = lab[i];
-    if (id <= 0 || seen[i] || drafts[id - 1].kind !== 'region') continue;
+    if (id <= 0 || seen[i] || (drafts[id - 1].kind !== 'region' && drafts[id - 1].kind !== 'stroke')) continue;
     const pix: number[] = [];
     seen[i] = 1;
     stack.push(i);
@@ -152,11 +153,19 @@ export function splitRegions(drafts: Draft[], lineW: number, minArea: number): S
     pieces.sort((a, b) => b.length - a.length);
     for (const piece of pieces.slice(1)) {
       if (piece.length < minPx) continue;
+      // a sliver no finger can hit stays part of its parent
+      for (const j of piece) mask[j] = 1;
+      const d2 = clearance(mask, W, H);
+      const widest = piece.reduce((m, j) => Math.max(m, (2 * d2[j] - 1) / S), 0);
+      for (const j of piece) mask[j] = 0;
+      if (widest < MIN_D) continue;
+      // a painted line has only its thin rim to hide a grown edge under: half a unit, to make up for the smoothing
+      const growBy = drafts[di].kind === 'stroke' ? 1 : grow;
       // grow into neighbouring line pixels only, so the edge ends up under the lines drawn after it
       const px = piece.slice();
       for (const j of px) mask[j] = 1;
       let front = px.slice();
-      for (let g = 0; g < grow && front.length; g++) {
+      for (let g = 0; g < growBy && front.length; g++) {
         const nf: number[] = [];
         for (const j of front) {
           const x = j % W;
@@ -189,10 +198,10 @@ export function splitRegions(drafts: Draft[], lineW: number, minArea: number): S
   drafts.forEach((dr, i) => {
     out.push(dr);
     const s = subs.get(i);
-    if (!s || dr.kind !== 'region') return;
-    for (const d of s) out.push({ kind: 'region', d, original: dr.original, sw: 0 });
+    if (!s || (dr.kind !== 'region' && dr.kind !== 'stroke')) return;
+    for (const d of s) out.push({ kind: 'region', d, original: dr.original, sw: 0, piece: true });
     added += s.length;
-    if (dr.sw > 0) out.push({ kind: 'line', d: dr.d, sw: dr.sw });
+    if (dr.kind === 'region' && dr.sw > 0) out.push({ kind: 'line', d: dr.d, sw: dr.sw });
   });
   return { drafts: out, added };
 }

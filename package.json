@@ -54,11 +54,12 @@
     "web": "expo start --web",
     "lint": "expo lint",
     "typecheck": "tsc --noEmit",
-    "check": "npm run lint && npm run typecheck && npm run check-pages --if-present && npm run check-feedback",
+    "check": "npm run lint && npm run typecheck && npm run check-pages --if-present && npm run check-feedback && npm run check-playable",
     "check-feedback": "tsx src/shell/__checks__/feedback.check.ts",
     "brand": "node tools/brand/brand.mjs",
     "build-pages": "tsx tools/pages/build.ts",
     "check-pages": "tsx tools/pages/check.ts",
+    "check-playable": "tsx tools/pages/playable.ts --self-test && tsx tools/pages/playable.ts && tsx src/coloring/__checks__/hit.check.ts",
     "sync-art": "npx tsx tools/pages/sync.ts",
     "site": "npx tsx tools/site/gen-site.ts"
   },

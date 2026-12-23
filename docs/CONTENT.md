@@ -7,6 +7,7 @@ Never edit `src/coloring/pages/*.ts` by hand — edit `tools/pages/scenes.ts` an
 npm run build-pages               # scenes → src/coloring/pages/level{1..4}.ts + index.ts, contact sheets
 npm run build-pages -- --refresh  # also re-fetch the Pastelki library and the newest approved SVGs
 npm run check-pages               # validate every page against the contract (src/coloring/types.ts)
+npm run check-playable            # can every page really be coloured? (part of npm run check)
 ```
 
 After a build, **look at** `assets/pages-contact-sheet-l{1..4}.png` (each page as outlines and in its
@@ -26,6 +27,14 @@ original colours, with id, region count and the 7-colour palette) and
 | palette | `palette.ts` | each region's original colour → nearest crayon in the curated Pastelki box (red, rose, orange, peach, sun, leaf, mint, sky, ice, plum, lilac, brown, sand, grey), weighted by visible area; the most-used fill the 7 slots, the rest are cheerful complements; colours stay ≥ 18 ΔE apart and ≥ 2:1 contrast against `OUTLINE`. White originals are skipped (paper is white). Every palette keeps at least one light colour for backgrounds (the light "pale" crayons: pale sky, cream, pale mint, pale rose, pale lilac) — normally the page's own background colour. |
 | output | `build.ts` | sorts pages in a level by difficulty (regions, then shapes), writes `src/coloring/pages/level{n}.ts` and regenerates `index.ts` (`PAGES`, `pagesOfLevel`, `getPage`). |
 | check | `check.ts` | 7 distinct readable palette colours, 1 ≤ regions ≤ 255, `original.length === regions`, every region owns ≥ 5 hit cells, `paint` only `'stroke'` on regions with a width, no hit cell is 0, the first shape is the full-page background region, the palette has a light colour, RLE decodes to exactly `w*h`, ids unique and `l{level}-{slug}`, all 17 titles non-empty, absolute paths only. |
+
+## Playability test (`tools/pages/playable.ts`)
+
+Every page, on the app's hit map and on a raster in the app's painting order: loads and is not empty; every region can be
+picked, shows up when filled and fits a 24 pt circle at 5× on a 320 pt wide phone (`finger.ts`); a tap lands on what it
+points at; one tap does not colour separate places; one outlined area is one region (no open outlines); at least two
+regions are easy without zooming (44 pt); no picture crosses the page edge; the committed files are what `scenes.ts`
+builds. `--self-test` breaks pages on purpose. Fix the page or the generator, not the threshold.
 
 ## Adding or changing a page
 
