@@ -8,6 +8,7 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ### Fixed
 - The I Spy pages are calmer: fewer, bigger pictures with more room to colour.
+- Every picture can be coloured completely: no more tiny unreachable spots, and nothing sticks out of the page.
 
 ## [1.0.14] - 2026-12-21
 
