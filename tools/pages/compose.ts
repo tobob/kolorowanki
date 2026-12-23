@@ -26,7 +26,7 @@ export type PageSpec = {
 };
 
 /** Page-unit width of a normal (4-unit) Pastelki outline, per level — constant within a page. */
-export const LINE_W: Record<Level, number> = { 1: 5, 2: 4.5, 3: 4, 4: 3.6, 5: 3.8 };
+export const LINE_W: Record<Level, number> = { 1: 5, 2: 4.5, 3: 4, 4: 3.6, 5: 4.2 };
 /** A region showing fewer hit-map cells than this can never be hit: it becomes a fixed white detail. */
 export const MIN_CELLS = 5;
 /** Smallest enclosed free space (page units²) that becomes its own region (hit when zoomed ~3×). */
@@ -41,13 +41,18 @@ export async function buildPage(lib: Library, level: Level, spec: PageSpec): Pro
   const k = LINE_W[level] / 4;
   // placed parts with the geometry scale of their item (tubes are geometric, outlines are per-level)
   const placed: { part: Part; s: number }[] = (spec.bg ?? []).map((part) => ({ part, s: 1 }));
+  const boxes: { slug: string; x0: number; y0: number; x1: number; y1: number }[] = [];
   for (const it of spec.items) {
     const { parts: ip, dropped, box } = convertItem(await lib.svg(it.slug));
     if (dropped.length) warnings.push(`${it.slug}: dropped ${dropped.length} unsupported elements (${dropped.join('; ')})`);
     const m = placement(box, it, k);
     const s = Math.sqrt(Math.abs(m[0] * m[3] - m[1] * m[2]));
+    const xs = [m[0] * box.x0 + m[4], m[0] * box.x1 + m[4]];
+    const ys = [m[3] * box.y0 + m[5], m[3] * box.y1 + m[5]];
+    boxes.push({ slug: it.slug, x0: Math.min(...xs), y0: Math.min(...ys), x1: Math.max(...xs), y1: Math.max(...ys) });
     for (const p of ip) placed.push({ part: { ...p, path: mapPath(p.path, m) } as Part, s });
   }
+  if (level === 5) warnings.push(...crowding(boxes));
   for (const part of spec.fg ?? []) placed.push({ part, s: 1 });
   if (!isBackdrop(placed[0]?.part)) placed.unshift({ part: backdrop(autoPaper(placed.map((p) => p.part))), s: 1 });
 
@@ -120,6 +125,17 @@ export async function buildPage(lib: Library, level: Level, spec: PageSpec): Pro
     break;
   }
   return { page, warnings };
+}
+
+/** Breathing room between the items of an "I Spy" page (boxes assume unrotated items). */
+function crowding(boxes: { slug: string; x0: number; y0: number; x1: number; y1: number }[], gap = 10, margin = 12): string[] {
+  const out: string[] = [];
+  boxes.forEach((a, i) => {
+    if (a.x0 < margin || a.y0 < margin || a.x1 > PAGE_W - margin || a.y1 > PAGE_H - margin) out.push(`${a.slug}: closer than ${margin} to the page edge`);
+    for (const b of boxes.slice(i + 1))
+      if (Math.max(a.x0 - b.x1, b.x0 - a.x1, a.y0 - b.y1, b.y0 - a.y1) < gap) out.push(`${a.slug} and ${b.slug}: closer than ${gap}`);
+  });
+  return out;
 }
 
 /** The soft pastel that stands out most from the page's own colours (bigger shapes count more). */

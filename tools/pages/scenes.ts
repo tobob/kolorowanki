@@ -365,67 +365,84 @@ const level4: PageSpec[] = [
 ];
 
 // ───────────────────────────── Level 5 — Widzę, widzę (scenes from the I Spy game) ─────────────────────────────
-// Same Pastelki pictures as the scenes of the app "Widzę, widzę" (apps/widze-widze/src/game/scenes.ts), fewer and bigger.
+// Pastelki pictures from the scenes of the app "Widzę, widzę" (apps/widze-widze/src/game/scenes.ts), but only 3–5 per
+// page: one big main motif, the rest clearly smaller, nothing touching (≥ 10 units apart, ≥ 12 from the page edge).
+
+/** Main motif in the middle, two small things in the sky, two on the ground. */
+const hero5 = (sky: [string, string], main: string, floor: [string, string]): ItemSpec[] => [
+  at(sky[0], 70, 70, 92, { h: 88 }),
+  at(sky[1], 230, 70, 92, { h: 88 }),
+  on(main, 150, 294, 230, 164),
+  on(floor[0], 80, 386, 112, 80),
+  on(floor[1], 220, 386, 112, 80),
+];
+
+/** One very big motif on top and two friends below. */
+const trio5 = (main: string, floor: [string, string]): ItemSpec[] => [
+  on(main, 150, 250, 250, 222),
+  on(floor[0], 79, 384, 122, 118),
+  on(floor[1], 221, 384, 122, 118),
+];
 const level5: PageSpec[] = [
   {
     slug: 'farm',
     title: t('Podwórko', 'Farmyard', 'Auf dem Hof', 'La cour de la ferme', 'En la granja', 'Il cortile', 'No quintal', 'Op het erf', 'Ферма', 'Na dvoře', 'Na dvore', 'På gårdsplanen', 'La fermă', 'Az udvaron', 'Çiftlik', 'ぼくじょう', '农场'),
-    bg: [backdrop('#CFE6F7'), hill(60, 195, 200, '#AEDDB5'), hill(260, 210, 170, '#AEDDB5'), band(255, '#8FCB93', 6, 1.2), band(315, '#C8E6B8', 5, 1.4, 1)],
-    items: [at('sun', 246, 40, 78), at('tree', 62, 136, 125), at('barn', 150, 160, 148), at('traktor', 250, 200, 101), at('krowa', 72, 252, 101), at('lamb', 150, 240, 78), at('prosiaczek', 237, 284, 78), at('dog', 48, 304, 78), at('cat', 120, 320, 66)],
+    bg: [backdrop('#CFE6F7'), band(262, '#8FCB93', 6, 1.2)],
+    items: hero5(['sun', 'cloud'], 'barn', ['krowa', 'prosiaczek']),
   },
   {
     slug: 'playroom',
     title: t('Pokój zabaw', 'Playroom', 'Spielzimmer', 'La salle de jeux', 'El cuarto de juegos', 'La cameretta', 'O quarto de brincar', 'Speelkamer', 'Ігрова кімната', 'Herna', 'Herňa', 'Lekrummet', 'Camera de joacă', 'Játszószoba', 'Oyun odası', 'あそびべや', '游戏室'),
-    bg: [backdrop('#F0E8F8'), band(285, '#F8E2BE', 4, 1)],
-    items: [at('lamp', 257, 208, 86), at('clock', 39, 200, 58), at('balloon', 150, 80, 78), at('teddy', 90, 224, 117), at('car', 204, 280, 86), at('book', 150, 312, 70), at('ball', 42, 320, 70), at('heart-toy', 258, 336, 66), at('star', 192, 200, 62)],
+    bg: [backdrop('#F0E8F8'), band(268, '#F8E2BE', 3, 1)],
+    items: hero5(['balloon', 'clock'], 'teddy', ['car', 'ball']),
   },
   {
     slug: 'pets',
     title: t('Zwierzątka domowe', 'Pets', 'Haustiere', 'Animaux de compagnie', 'Mascotas', 'Animali domestici', 'Bichinhos', 'Huisdieren', 'Домашні улюбленці', 'Domácí mazlíčci', 'Domáce zvieratká', 'Husdjur', 'Animale de casă', 'Háziállatok', 'Evcil hayvanlar', 'ペット', '小宠物'),
-    bg: [backdrop('#FFEBD6'), band(285, '#F5DFC0', 4, 1)],
-    items: [at('dog', 52, 270, 105), at('cat', 123, 274, 94), at('rabbit', 192, 274, 94), at('doghouse', 68, 164, 136), at('hutch', 238, 168, 125), at('chomik', 258, 278, 82), at('parrot', 39, 356, 78), at('kennel-bowl', 129, 360, 66), at('ball', 263, 358, 74)],
+    bg: [backdrop('#FFEBD6'), band(232, '#F5DFC0', 4, 1)],
+    items: trio5('dog', ['cat', 'rabbit']),
   },
   {
     slug: 'garden',
     title: t('Ogród', 'Garden', 'Garten', 'Le jardin', 'El jardín', 'Il giardino', 'O jardim', 'De tuin', 'Сад', 'Zahrada', 'Záhrada', 'Trädgården', 'Grădina', 'A kert', 'Bahçe', 'おにわ', '花园'),
-    bg: [backdrop('#CFE6F7'), hill(60, 195, 200, '#AEDDB5'), hill(260, 210, 170, '#AEDDB5'), band(255, '#7FC48B', 6, 1.2), band(315, '#B5DEA5', 5, 1.4, 1)],
-    items: [at('rainbow', 150, 98, 195), at('cloud', 45, 40, 78), at('butterfly', 225, 140, 62), at('bee', 90, 152, 55), at('flower', 165, 220, 86), at('mushroom', 255, 248, 66), at('ladybug', 186, 280, 47), at('frog', 120, 320, 78), at('snail', 225, 340, 70)],
+    bg: [backdrop('#CFE6F7'), band(262, '#B5DEA5', 6, 1.2)],
+    items: hero5(['cloud', 'butterfly'], 'flower', ['frog', 'snail']),
   },
   {
     slug: 'forest',
     title: t('Las', 'Forest', 'Wald', 'La forêt', 'El bosque', 'Il bosco', 'A floresta', 'Het bos', 'Ліс', 'Les', 'Les', 'Skogen', 'Pădurea', 'Az erdő', 'Orman', 'もり', '森林'),
-    bg: [backdrop('#CFE6F7'), hill(60, 195, 200, '#9CCFA6'), hill(260, 210, 170, '#9CCFA6'), band(255, '#6FB57F', 6, 1.2), band(315, '#A9D49A', 5, 1.4, 1)],
-    items: [at('tree', 58, 152, 117), at('jelen', 156, 152, 101), at('owl', 255, 152, 66), at('squirrel', 60, 224, 66), at('fox', 150, 224, 66), at('sarna', 240, 224, 66), at('muchomor', 48, 288, 66), at('kasztan', 120, 288, 66), at('dzieciol', 186, 288, 66)],
+    bg: [backdrop('#CFE6F7'), band(232, '#A9D49A', 6, 1.2)],
+    items: trio5('jelen', ['fox', 'muchomor']),
   },
   {
     slug: 'beach',
     title: t('Plaża', 'The beach', 'Am Strand', 'La plage', 'La playa', 'La spiaggia', 'A praia', 'Het strand', 'Пляж', 'Pláž', 'Pláž', 'Stranden', 'Plaja', 'A strand', 'Plaj', 'ビーチ', '海滩'),
-    bg: [backdrop('#CDEAFB'), band(170, '#8FD2EE', 5, 2.5), band(255, '#F7E7B6', 7, 1.2, 1)],
-    items: [at('sea', 81, 162, 162), at('kajak', 192, 200, 105), at('sun', 51, 42, 85), at('mewa', 150, 64, 65), at('cloud', 249, 42, 85), at('zamek-z-piasku', 60, 276, 105), at('pilka-plazowa', 156, 288, 77), at('krab', 246, 288, 77), at('kapelusz-przeciwsloneczny', 264, 359, 69)],
+    bg: [backdrop('#CDEAFB'), band(196, '#8FD2EE', 5, 2.5), band(276, '#F7E7B6', 6, 1.2, 1)],
+    items: hero5(['sun', 'cloud'], 'zamek-z-piasku', ['pilka-plazowa', 'krab']),
   },
   {
     slug: 'zoo',
     title: t('Zoo', 'Zoo', 'Zoo', 'Le zoo', 'El zoo', 'Lo zoo', 'O zoo', 'De dierentuin', 'Зоопарк', 'Zoo', 'Zoo', 'Zoo', 'Zoo', 'Az állatkert', 'Hayvanat bahçesi', 'どうぶつえん', '动物园'),
-    bg: [backdrop('#D6EEF9'), hill(60, 195, 200, '#BFE0A8'), hill(260, 210, 170, '#BFE0A8'), band(255, '#A6D48F', 6, 1.2), band(315, '#D8E6A8', 5, 1.4, 1)],
-    items: [at('lion', 51, 278, 97), at('elephant', 66, 176, 131), at('giraffe', 162, 176, 131), at('sun', 57, 52, 90), at('zebra', 246, 189, 100), at('tiger', 120, 278, 97), at('hipopotam', 189, 278, 97), at('monkey', 255, 283, 86)],
+    bg: [backdrop('#D6EEF9'), band(232, '#BFE0A8', 6, 1.2)],
+    items: trio5('elephant', ['lion', 'monkey']),
   },
   {
     slug: 'winter',
     title: t('Zima', 'Winter', 'Winter', 'L\'hiver', 'El invierno', 'L\'inverno', 'O inverno', 'De winter', 'Зима', 'Zima', 'Zima', 'Vintern', 'Iarna', 'A tél', 'Kış', 'ふゆ', '冬天'),
-    bg: [backdrop('#D6E6F5'), hill(70, 200, 200, '#C3D6EC'), hill(260, 215, 160, '#C3D6EC'), band(280, '#B3C9E4', 5, 1, 2)],
-    items: [at('balwanek-z-miotla', 63, 172, 126), at('choinka', 120, 172, 93), at('iglo', 186, 172, 93), at('karmnik', 255, 172, 79), at('sanki', 42, 272, 79), at('narty', 114, 272, 79), at('lyzwa', 186, 272, 79), at('lis-polarny-zima', 258, 272, 79), at('mitten', 60, 348, 79)],
+    bg: [backdrop('#D6E6F5'), band(266, '#B3C9E4', 5, 1, 2)],
+    items: hero5(['cloud', 'sun'], 'balwanek-z-miotla', ['sanki', 'lis-polarny-zima']),
   },
   {
     slug: 'space',
     title: t('Kosmos', 'Space', 'Weltraum', 'L\'espace', 'El espacio', 'Lo spazio', 'O espaço', 'De ruimte', 'Космос', 'Vesmír', 'Vesmír', 'Rymden', 'Spațiul', 'Az űr', 'Uzay', 'うちゅう', '太空'),
-    bg: [backdrop('#1F2A5A'), band(330, '#B9BCD8', 6, 1.3)],
-    items: [at('kosmiczna-rakieta-z-oknem', 76, 174, 152), at('astronauta', 47, 279, 94), at('maly-kosmita', 102, 286, 78), at('ziemia', 39, 44, 78), at('jowisz', 210, 76, 78), at('ladownik-ksiezycowy', 240, 187, 121), at('ufo', 165, 276, 86), at('ksiezycowy-lazik', 253, 284, 94), at('teleskop', 39, 356, 78)],
+    bg: [backdrop('#1F2A5A'), band(292, '#B9BCD8', 6, 1.3)],
+    items: hero5(['ziemia', 'jowisz'], 'kosmiczna-rakieta-z-oknem', ['astronauta', 'ufo']),
   },
   {
     slug: 'underwater',
     title: t('Pod wodą', 'Under the sea', 'Unter dem Meer', 'Sous la mer', 'Bajo el mar', 'Sott\'acqua', 'Debaixo d\'água', 'Onder de zee', 'Під водою', 'Pod vodou', 'Pod vodou', 'Under havet', 'Sub apă', 'A víz alatt', 'Su altında', 'うみの なか', '海底'),
-    bg: [backdrop('#7CC6E8'), band(335, '#E3D29E', 6, 1.5)],
-    items: [at('rybka-blazenek', 147, 68, 82), at('zolw-morski', 238, 180, 125), at('octopus', 180, 284, 86), at('meduza', 51, 44, 86), at('foka', 243, 48, 86), at('koralowiec', 66, 174, 133), at('wodorosty', 150, 182, 101), at('maly-wieloryb', 54, 277, 109), at('fish', 255, 288, 86)],
+    bg: [backdrop('#7CC6E8'), band(344, '#E3D29E', 6, 1.5)],
+    items: hero5(['rybka-blazenek', 'meduza'], 'zolw-morski', ['octopus', 'maly-wieloryb']),
   },
 ];
 export const SCENES: Record<Level, PageSpec[]> = { 1: level1, 2: level2, 3: level3, 4: level4, 5: level5 };
