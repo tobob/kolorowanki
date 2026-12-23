@@ -1,0 +1,78 @@
+{
+  "tool": "static-gates",
+  "verdict": "failed",
+  "counts": {
+    "passed": 3,
+    "failed": 2,
+    "blocked": 0,
+    "skipped": 1
+  },
+  "blocked_gates": [],
+  "mode": "full",
+  "commit": "4025b6d",
+  "dirty": true,
+  "load_1m": 7.48,
+  "utc": "2026-12-23T15:55:37Z",
+  "gates": [
+    {
+      "gate": "typescript",
+      "status": "passed",
+      "seconds": 3,
+      "command": "./node_modules/.bin/tsc --noEmit",
+      "detail": ""
+    },
+    {
+      "gate": "lint",
+      "status": "passed",
+      "seconds": 3,
+      "command": "npm run lint --silent",
+      "detail": ""
+    },
+    {
+      "gate": "expo-doctor",
+      "status": "failed",
+      "seconds": 6,
+      "command": "npx expo-doctor",
+      "detail": " \nexpo-splash-screen     ~58.0.16  58.0.14  \nexpo-sqlite            ~58.0.20  58.0.18  \nexpo-status-bar        ~58.0.6   58.0.5   \nreact-native           0.88.2    0.88.1   \nreact-native-worklets  0.13.3    0.13.0   \n\nChangelogs:\n- expo-file-system \u2192 https://github.com/expo/expo/blob/sdk-58/packages/expo-file-system/CHANGELOG.md\n- expo-glass-effect \u2192 https://github.com/expo/expo/blob/sdk-58/packages/expo-glass-effect/CHANGELOG.md\n- expo-image \u2192 https://github.com/expo/expo/blob/sdk-58/packages/expo-image/CHANGELOG.md\n- expo-linking \u2192 https://github.com/expo/expo/blob/sdk-58/packages/expo-linking/CHANGELOG.md\n- expo-media-library \u2192 https://github.com/expo/expo/blob/sdk-58/packages/expo-media-library/CHANGELOG.md\n- expo-router \u2192 https://github.com/expo/expo/blob/sdk-58/packages/expo-router/CHANGELOG.md\n- expo-sharing \u2192 https://github.com/expo/expo/blob/sdk-58/packages/expo-sharing/CHANGELOG.md\n- expo-splash-screen \u2192 https://github.com/expo/expo/blob/sdk-58/packages/expo-splash-screen/CHANGELOG.md\n- expo-sqlite \u2192 https://github.com/expo/expo/blob/sdk-58/packages/expo-sqlite/CHANGELOG.md\n- expo-status-bar \u2192 https://github.com/expo/expo/blob/sdk-58/packages/expo-status-bar/CHANGELOG.md\n\n15 packages out of date.\nAdvice:\nUse 'npx expo install --check' to review and upgrade your dependencies.\nTo ignore specific packages, add them to \"expo.install.exclude\" in package.json. Learn more: https://expo.fyi/dependency-validation\n\n2 checks failed, indicating possible issues with the project."
+    },
+    {
+      "gate": "expo-install",
+      "status": "failed",
+      "seconds": 0,
+      "command": "./node_modules/.bin/expo install --check",
+      "detail": "The following packages should be updated for best compatibility with the installed expo version:\n  @expo/ui@58.0.29 - expected version: ~58.2.1\n  expo@58.0.26 - expected version: ~58.1.5\n  expo-file-system@58.0.14 - expected version: ~58.0.18\n  expo-glass-effect@58.0.5 - expected version: ~58.0.6\n  expo-image@58.0.18 - expected version: ~58.0.19\n  expo-linking@58.0.17 - expected version: ~58.0.18\n  expo-media-library@58.0.14 - expected version: ~58.0.15\n  expo-router@58.0.32 - expected version: ~58.1.2\n  expo-sharing@58.0.23 - expected version: ~58.0.25\n  expo-splash-screen@58.0.14 - expected version: ~58.0.16\n  expo-sqlite@58.0.18 - expected version: ~58.0.20\n  expo-status-bar@58.0.5 - expected version: ~58.0.6\n  react-native@0.88.1 - expected version: 0.88.2\n  react-native-screens@4.30.1 - expected version: ~4.31.0\n  react-native-worklets@0.13.0 - expected version: 0.13.3\nYour project may not work correctly until you install the expected versions of the packages.\nFound outdated dependencies",
+      "packages_to_update": [
+        "@expo/ui@58.0.29 (want ~58.2.1)",
+        "expo@58.0.26 (want ~58.1.5)",
+        "expo-file-system@58.0.14 (want ~58.0.18)",
+        "expo-glass-effect@58.0.5 (want ~58.0.6)",
+        "expo-image@58.0.18 (want ~58.0.19)",
+        "expo-linking@58.0.17 (want ~58.0.18)",
+        "expo-media-library@58.0.14 (want ~58.0.15)",
+        "expo-router@58.0.32 (want ~58.1.2)",
+        "expo-sharing@58.0.23 (want ~58.0.25)",
+        "expo-splash-screen@58.0.14 (want ~58.0.16)",
+        "expo-sqlite@58.0.18 (want ~58.0.20)",
+        "expo-status-bar@58.0.5 (want ~58.0.6)",
+        "react-native@0.88.1 (want 0.88.2)",
+        "react-native-screens@4.30.1 (want ~4.31.0)",
+        "react-native-worklets@0.13.0 (want 0.13.3)"
+      ],
+      "table_note": "15 package(s) to update: @expo/ui@58.0.29 (want ~58.2.1); expo@58.0.26 (want ~58.1.5); expo-file-system@58.0.14 (want ~58.0.18) (+12 more, see JSON)"
+    },
+    {
+      "gate": "tests",
+      "status": "passed",
+      "seconds": 6,
+      "command": "npm run check --silent",
+      "detail": "feedback checks ok"
+    },
+    {
+      "gate": "unused-code",
+      "status": "skipped",
+      "seconds": 0,
+      "command": "knip",
+      "detail": "knip not installed in the project (optional gate)"
+    }
+  ]
+}
