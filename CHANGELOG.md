@@ -6,6 +6,9 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+### Fixed
+- The I Spy pages are calmer: fewer, bigger pictures with more room to colour.
+
 ## [1.0.14] - 2026-12-21
 
 ### Added
