@@ -13,15 +13,15 @@
 | 2 Vertical slice | ok (przed pipeline) | 2026-11 | STUDIO.md |
 | 3 Treść i głębia | ok | 2026-12 | 58 stron, 17 języków, samouczek z Edytą (STUDIO.md) |
 | 4 Wow pass | nie zrobiony |  | brak docs/POLISH.md |
-| 5 Bramki jakości | częściowo | 2026-12-19 | profil wydajności Tab S6 Lite w STUDIO.md; docs/QA-1.0.14.md (23.12, tylko tablet), docs/TEST_PLAN.md |
+| 5 Bramki jakości | częściowo | 2026-12-19 | profil wydajności Tab S6 Lite w STUDIO.md; docs/QA-1.0.14.md (23.12 tablet; 24.12 automat kolorujący 10/10 na symulatorze iOS), docs/TEST_PLAN.md |
 | 6 Zestaw sklepowy | ok | 2026-12 | docs/ASO.md, PLAY_ASO.md, STORE_COMPLIANCE.md, store/ |
 | 7 Wydanie | do potwierdzenia | 2026-12-19 | build all + metadata:push 1.0.13; apps.json mówi 'nie wydana', STUDIO.md wskazuje id sklepu |
 | 8 Launch | - |  |  |
 | 9 Po starcie | - |  |  |
 
 ## Otwarte decyzje Boba
-- ocena przerobionych plansz (assets/level5-before-after.png, assets/levels1-4-fixes-before-after.png)
-- sprawdzić palcem bramkę rodzica (QA-1.0.14, U1)
+- bramka rodzica na Androidzie palcem (QA-1.0.14, U1); na iOS nie powtarza się
+- ocena poprawek plansz poziomów 1-4 (assets/levels1-4-fixes-before-after.png)
 
 ## Następny krok
 Potwierdzić stan sklepów (ASC/Play) i zsynchronizować apps.json; sesja kolorowanek właśnie wydaje (nowa kategoria Widzę, widzę).

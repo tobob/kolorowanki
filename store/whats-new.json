@@ -1,6 +1,28 @@
 {
   "_doc": "Store \"What's New\" per store locale (keys = apple.info locales in store.config.json). Edit 'unreleased'; studio build/release moves it to versions[x.y.z] and into store.config.json releaseNotes. Short, friendly, for parents; max 500 characters (Google Play), 4000 (Apple).",
-  "unreleased": {},
+  "unreleased": {
+    "en-US": "A new category to colour: “I Spy”, with 10 gentle scenes such as the farm, the zoo, the sea and space.",
+    "en-GB": "A new category to colour: “I Spy”, with 10 gentle scenes such as the farm, the zoo, the sea and space.",
+    "pl": "Nowa kategoria do kolorowania: „Widzę, widzę”, a w niej 10 spokojnych scenek, na przykład podwórko, zoo, morze i kosmos.",
+    "de-DE": "Neue Kategorie zum Ausmalen: „Ich sehe was“ mit 10 ruhigen Szenen, zum Beispiel Bauernhof, Zoo, Meer und Weltraum.",
+    "fr-FR": "Une nouvelle catégorie à colorier : « Je vois », avec 10 scènes douces comme la ferme, le zoo, la mer et l’espace.",
+    "fr-CA": "Une nouvelle catégorie à colorier : « Je vois », avec 10 scènes douces comme la ferme, le zoo, la mer et l’espace.",
+    "es-ES": "Nueva categoría para colorear: «Veo, veo», con 10 escenas tranquilas como la granja, el zoo, el mar y el espacio.",
+    "es-MX": "Nueva categoría para colorear: «Veo, veo», con 10 escenas tranquilas como la granja, el zoológico, el mar y el espacio.",
+    "it": "Una nuova categoria da colorare: «Vedo, vedo», con 10 scene tranquille come la fattoria, lo zoo, il mare e lo spazio.",
+    "pt-BR": "Uma nova categoria para colorir: «Eu vejo», com 10 cenas tranquilas, como a fazenda, o zoológico, o mar e o espaço.",
+    "pt-PT": "Uma nova categoria para colorir: «Eu vejo», com 10 cenas tranquilas, como a quinta, o jardim zoológico, o mar e o espaço.",
+    "nl-NL": "Een nieuwe categorie om te kleuren: “Ik zie iets”, met 10 rustige taferelen zoals de boerderij, de dierentuin, de zee en de ruimte.",
+    "uk": "Нова категорія для розфарбовування: «Бачу, бачу», з 10 спокійними сценками, як-от ферма, зоопарк, море і космос.",
+    "cs": "Nová kategorie k vybarvování: „Vidím, vidím“, s 10 klidnými scénkami, například statek, zoo, moře a vesmír.",
+    "sk": "Nová kategória na vyfarbovanie: „Vidím, vidím“, s 10 pokojnými scénkami, napríklad dvor, zoo, more a vesmír.",
+    "sv": "En ny kategori att färglägga: ”Jag ser”, med 10 lugna scener som gården, djurparken, havet och rymden.",
+    "ro": "O categorie nouă de colorat: „Văd, văd”, cu 10 scene liniștite, cum ar fi ferma, grădina zoologică, marea și spațiul.",
+    "hu": "Új kategória a színezéshez: „Látok, látok”, 10 nyugodt jelenettel, például tanya, állatkert, tenger és világűr.",
+    "tr": "Boyamak için yeni bir kategori: “Görüyorum”, çiftlik, hayvanat bahçesi, deniz ve uzay gibi 10 sakin sahneyle.",
+    "ja": "あたらしい ぬりえの カテゴリ「みえた みえた」。ぼくじょう、どうぶつえん、うみ、うちゅうなど、おだやかな 10まいの シーンです。",
+    "zh-Hans": "新增涂色分类“我看到了”，包含农场、动物园、海底和太空等 10 幅温和的场景。"
+  },
   "versions": {
     "1.0.1": {
       "en-US": "New: Edyta the sheep shows your child how to color. In a short, gentle tutorial your child taps, holds and colors along while Edyta talks in their language and cheers them on. Her voice can be turned off in “For grown-ups”.",

@@ -40,3 +40,23 @@ Wszystko z T1-T13 w `TEST_PLAN.md`: w szczególności dźwięk, haptyka, VoiceOv
 
 ## Decyzja
 Gotowe do wydania: **nie**, do czasu sprawdzenia U1 i obejrzenia nowych plansz przez Boba.
+
+## Dopisek 2026-12-24: automat kolorujący „Widzę, widzę” (symulator)
+
+**Urządzenie:** symulator „Dev iPhone” (iOS 27.2), build Release z commita 6961da5 (decyzja Boba: symulator, bez telefonu).
+**Automat:** `npm run qa-color -- --udid <id>` (`tools/qa/color-pages.ts`): otwiera każdą stronę poziomu, stuka w każde pole kolorem
+najbliższym oryginałowi i zalicza stronę dopiero, gdy aplikacja sama pokaże kartę „Gotowe!” (pokazuje się tylko przy wszystkich polach).
+
+| Obszar | Wynik | Dowód |
+|---|---|---|
+| 10 scen „Widzę, widzę”: każde pole da się pokolorować | **10/10**, 340 pól, bez powtórek stuknięć | `docs/images/qa-ispy-coloured.png` |
+| Karta „Gotowe!” pojawia się dokładnie po ostatnim polu | ok na 10/10 | automat sprawdza przed ostatnim stuknięciem |
+| Wygląd pokolorowanych scen | ok: 3-5 dużych motywów, nic nie wystaje, nic nie zostaje białe | ten sam obrazek |
+| Lista kategorii (deep link `level/5`) | ok, kafelki opisane | drzewo Argenta |
+| Bramka rodzica na iOS (U1) | **nie powtarza się**: przytrzymanie 3,3 s i puszczenie od razu pokazuje pytanie, dobra odpowiedź otwiera panel | wstrzyknięty dotyk, symulator |
+
+Ograniczenia: stuknięcia są punktowe i bez zoomu (wielkość pól dla palca pilnuje `check-playable`); kolory dobiera automat, więc np.
+niebo w „Kosmosie” jest zielone. U1 zostaje otwarte tylko dla Androida (tablet). Nadal niesprawdzone na prawdziwym iPhonie: dźwięk,
+haptyka, VoiceOver, płynność.
+
+**Decyzja (iOS):** gotowe do wydania: **tak** (Bob: wydać, gdy automat przejdzie i sceny dobrze wyglądają).

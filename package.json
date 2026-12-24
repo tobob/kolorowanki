@@ -60,6 +60,7 @@
     "build-pages": "tsx tools/pages/build.ts",
     "check-pages": "tsx tools/pages/check.ts",
     "check-playable": "tsx tools/pages/playable.ts --self-test && tsx tools/pages/playable.ts && tsx src/coloring/__checks__/hit.check.ts",
+    "qa-color": "tsx tools/qa/color-pages.ts",
     "sync-art": "npx tsx tools/pages/sync.ts",
     "site": "npx tsx tools/site/gen-site.ts"
   },

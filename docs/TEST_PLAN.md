@@ -16,7 +16,7 @@ i wpisać `blocked` w raporcie `docs/QA-<wersja>.md`. Symulator tylko awaryjnie 
 | T2 | Menu | ekran główny, poziomy 1-4 i „Widzę, widzę”, powrót z każdego | 12/12/12/12/10 stron, miniatury widoczne |
 | T3 | Kolorowanie | przytrzymanie = 7 kolorów, stuknięcie = ostatni kolor, tacka, tło, cofnij | kolor trafia w stuknięte pole |
 | T4 | Zoom | dwa palce, przesuwanie, podwójne stuknięcie | ostre linie po puszczeniu, brak przypadkowego kolorowania |
-| T5 | „Widzę, widzę” (nowe w 1.0.14) | wszystkie 10 scen, małe pola przy zoomie | każda się otwiera i da się w niej kolorować; bez zacięć |
+| T5 | „Widzę, widzę” (nowe w 1.0.14) | wszystkie 10 scen, małe pola przy zoomie | każda się otwiera i da się w niej kolorować; bez zacięć; automat: `npm run qa-color -- --udid <id>` |
 | T6 | Zapis | wyjść i wrócić, zabić aplikację i uruchomić; „Zapisz obrazek” | kolory zostają; obrazek w Zdjęciach po bramce |
 | T7 | Bramka rodzica | przytrzymanie 3 s, zła i dobra odpowiedź | zła nie wpuszcza |
 | T8 | Dla dorosłych | muzyka, głos Edyty, język, „Na naszej stronie”, opinia i ocena, wyczyść obrazki | linki otwierają się dopiero po komunikacie o przeglądarce |
