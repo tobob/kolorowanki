@@ -1,6 +1,6 @@
 # PIPELINE: Kolorowanki (kolorowanki)
 
-**Etap teraz:** 7 Wydanie (iOS 1.0.15 build 17 w App Store Connect 2026-12-24, czeka na wysłanie do review)  |  **Wersja:** 1.0.15  |  **Ostatnia zmiana:** 2026-12-24
+**Etap teraz:** 7 Wydanie (iOS 1.0.15 build 17 w App Review od 2026-12-24, wydanie automatyczne po akceptacji)  |  **Wersja:** 1.0.15  |  **Ostatnia zmiana:** 2026-12-24
 **Metro:** port 8091 (`studio dev kolorowanki`)  |  **Urządzenia testowe:** iPhone Boba, Galaxy Tab S6 Lite
 
 (Utworzone wstecznie 2026-12-21 z STUDIO.md i apps.json; aplikacja powstała przed pipeline, więc dowody etapów 0-2 to STUDIO.md.)
@@ -24,7 +24,7 @@
 - ocena poprawek plansz poziomów 1-4 (assets/levels1-4-fixes-before-after.png)
 
 ## Następny krok
-Bob: wybrać build 17 przy wersji 1.0.15 w App Store Connect i wysłać do review. Android 1.0.15 (nie budowany): po sprawdzeniu bramki rodzica palcem na tablecie.
+Poczekać na wynik App Review iOS 1.0.15 (po akceptacji: skill app-launch). Android 1.0.15 (nie budowany): po sprawdzeniu bramki rodzica palcem na tablecie.
 
 ## Blokery / pułapki
 - Sesja wydania kolorowanek działa równolegle; ten plik tworzono bez dotykania kodu.
