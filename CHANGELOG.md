@@ -6,6 +6,9 @@ versions are the store versions (`expo.version`). Store "What's New" texts per l
 
 ## [Unreleased]
 
+### Fixed
+- iOS: no more “Do you like it?” card for grown-ups; instead the system rating dialog may appear now and then in the grown-ups’ area, behind the parental gate.
+
 ## [1.0.15] - 2026-12-24
 
 ### Fixed
