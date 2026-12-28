@@ -45,14 +45,13 @@
     "info": {
       "en-US": {
         "title": "Kolorowanki – Toddler Coloring",
-        "subtitle": "Calm coloring pages for kids",
+        "subtitle": "Paint book for kids, ages 2-5",
         "description": "Calm coloring pages for toddlers and kids aged 2 to 5: big, friendly pictures where one tap fills a space with soft color.\n\nHold a finger on the picture and a ring of seven soft colors appears. Tap one and that part of the picture fills with color. A quick tap uses the same color again. Pinch to zoom in on small parts, and undo if you change your mind. Every page saves by itself, so a picture can wait for tomorrow.\n\nWHAT'S INSIDE\n• 58 pages to color: farm and zoo animals, sea friends, vehicles, space, music, fruit and snowy winter fun.\n• Edyta the sheep shows how in a short, gentle tutorial and speaks in your child's language.\n• Four kinds of pages, from easy to busy: one big picture, a few friends, a little scene and a full page.\n• Animals, food, toys and everyday things, drawn in a gentle, friendly style.\n• Seven soft colors chosen for each page.\n\nCALM BY DESIGN\nNo timers, no scores, no streaks and no rewards for playing longer. Nothing flashes and nothing is loud. There is no wrong way to color.\n\nFOR PARENTS\n• No ads.\n• Works fully offline.\n• We collect no data. Colorings stay on the device.\n• Settings and the privacy policy are behind a parental gate. There you can pick one of 17 languages or start all pages again.\n• A finished picture can be saved to Photos with one tap. Sharing it is behind the parental gate. The app only adds pictures and never reads your photo library.\n\nThe pictures come from Pastelki, a free library of gentle illustrations for small children.\nKolorowanki is open source: github.com/tobob/kolorowanki",
         "keywords": [
           "game",
-          "book",
           "preschool",
           "color",
-          "paint",
+          "page",
           "drawing",
           "art",
           "baby",
@@ -64,7 +63,6 @@
           "no ads",
           "year",
           "old",
-          "2",
           "3",
           "4"
         ],
@@ -107,19 +105,18 @@
         "subtitle": "Spokojne malowanie od 2 lat",
         "description": "Spokojne kolorowanki dla dzieci od 2 do 5 lat: duże, przyjazne obrazki, które jednym stuknięciem wypełniają się miękkim kolorem.\n\nPrzytrzymaj palec na obrazku, a dookoła pojawi się siedem miękkich kolorów. Stuknij w jeden, a ta część obrazka się wypełni. Szybkie stuknięcie używa znowu tego samego koloru. Dwoma palcami możesz powiększyć małe fragmenty, a jeśli się rozmyślisz, cofnąć ruch. Każda strona zapisuje się sama, więc obrazek może poczekać do jutra.\n\nCO JEST W ŚRODKU\n• 58 stron do kolorowania: zwierzęta z wiejskiego podwórka i z zoo, morscy przyjaciele, pojazdy, kosmos, muzyka, owoce i zimowe zabawy.\n• Owca Edyta w krótkim, spokojnym samouczku pokazuje, jak kolorować, i mówi w języku dziecka.\n• Cztery rodzaje stron, od łatwych do pełnych: jeden duży obrazek, kilku przyjaciół, mała scenka i pełna strona.\n• Zwierzęta, jedzenie, zabawki i rzeczy z codzienności, narysowane łagodnie i przyjaźnie.\n• Siedem miękkich kolorów dobranych do każdej strony.\n\nSPOKOJNIE, BEZ POŚPIECHU\nNie ma limitu czasu, punktów, serii ani nagród za dłuższą zabawę. Nic nie miga i nic nie jest głośne. Nie da się pokolorować źle.\n\nDLA RODZICÓW\n• Bez reklam.\n• Działa całkowicie offline.\n• Nie zbieramy żadnych danych. Kolorowanki zostają na urządzeniu.\n• Ustawienia i polityka prywatności są za bramką rodzicielską. Możesz tam wybrać jeden z 17 języków albo zacząć wszystkie strony od nowa.\n• Gotowy obrazek można jednym stuknięciem zapisać w Zdjęciach. Udostępnianie jest za bramką rodzicielską. Aplikacja tylko dodaje obrazki i nigdy nie czyta biblioteki zdjęć.\n\nObrazki pochodzą z Pastelek, darmowej biblioteki łagodnych ilustracji dla małych dzieci.\nKolorowanki to aplikacja open source: github.com/tobob/kolorowanki",
         "keywords": [
-          "gra",
+          "kolorowanka",
+          "gry",
           "maluch",
           "malowanka",
           "rysowanie",
           "kredki",
           "przedszkolak",
           "zwierzęta",
-          "bez reklam",
           "latka",
           "3",
           "4",
-          "obrazki",
-          "edukacyjna"
+          "obrazki"
         ],
         "promoText": "Zima w Kolorowankach: bałwanek, rękawiczki i pingwinek na lodzie. 58 spokojnych stron dla dzieci od 2 do 5 lat, a owca Edyta pokazuje, jak kolorować. Offline.",
         "supportUrl": "https://pastelki.club/pl/apps/kolorowanki/support",
@@ -507,7 +504,7 @@
       },
       "tr": {
         "title": "Kolorowanki – Boyama",
-        "subtitle": "Çocuklar için sakin boyama",
+        "subtitle": "Çocuklar için sakin renkler",
         "description": "2-5 yaş çocuklar için sakin boyama sayfaları: tek dokunuşla yumuşak renklerle dolan büyük, sevimli resimler.\n\nParmağını resmin üzerinde tut, etrafında yedi yumuşak renk belirsin. Birine dokun, resmin o bölümü boyansın. Hızlı bir dokunuş aynı rengi yeniden kullanır. İki parmakla küçük yerleri yakınlaştırabilir, fikrini değiştirirsen geri alabilirsin. Her sayfa kendiliğinden kaydedilir; bir resim yarını bekleyebilir.\n\nİÇİNDE NELER VAR\n• 58 boyama sayfası: çiftlik ve hayvanat bahçesi hayvanları, deniz arkadaşları, taşıtlar, uzay, müzik, meyveler ve kış eğlencesi.\n• Koyun Edyta kısa ve sakin bir eğitimde nasıl boyanacağını gösterir ve çocuğunuzun dilinde konuşur.\n• Kolaydan doluya dört tür sayfa: tek büyük resim, birkaç arkadaş, küçük bir sahne ve dolu bir sayfa.\n• Hayvanlar, yiyecekler, oyuncaklar ve günlük eşyalar, yumuşak ve sevimli çizimlerle.\n• Her sayfa için seçilmiş yedi yumuşak renk.\n\nSAKİNLİK İÇİN TASARLANDI\nSüre sınırı, puan, seri ya da daha uzun oynamak için ödül yok. Hiçbir şey yanıp sönmez, hiçbir şey yüksek sesli değildir. Yanlış boyamak diye bir şey yok.\n\nEBEVEYNLER İÇİN\n• Reklam yok.\n• Tamamen çevrimdışı çalışır.\n• Hiçbir veri toplamıyoruz. Boyamalar cihazda kalır.\n• Ayarlar ve gizlilik politikası bir ebeveyn kilidinin arkasındadır. Orada 17 dilden birini seçebilir ya da tüm sayfalara yeniden başlayabilirsiniz.\n• Biten resim tek dokunuşla Fotoğraflar'a kaydedilir. Paylaşma ebeveyn kilidinin arkasındadır. Uygulama yalnızca resim ekler ve fotoğraf arşivinizi asla okumaz.\n\nResimler, küçük çocuklar için yumuşak çizimlerden oluşan ücretsiz Pastelki kütüphanesinden geliyor.\nKolorowanki is open source: github.com/tobob/kolorowanki",
         "keywords": [
           "bebek",

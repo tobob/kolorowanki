@@ -540,8 +540,8 @@ L["zh"] = dict(
 ASO = {
     "en": dict(
         name="Kolorowanki – Toddler Coloring",
-        subtitle="Calm coloring pages for kids",
-        keywords="game,book,preschool,color,paint,drawing,art,baby,girl,boy,animal,learn,offline,no ads,year,old,2,3,4",
+        subtitle="Paint book for kids, ages 2-5",
+        keywords="game,preschool,color,page,drawing,art,baby,girl,boy,animal,learn,offline,no ads,year,old,3,4",
         promo="Winter is here! Color a snowman, mittens and a penguin on the ice. 58 calm pages for ages 2 to 5, with Edyta the sheep to show how. Works fully offline.",
         short="Calm coloring pages for kids aged 2-5, with Edyta the sheep to show the way.",
         intro="Calm coloring pages for toddlers and kids aged 2 to 5: big, friendly pictures where one tap fills a space with soft color.",
@@ -566,7 +566,7 @@ ASO = {
         name="Kolorowanki dla dzieci – Edyta",
         play_name="Kolorowanki dla dzieci",   # App Store: "Kolorowanki dla dzieci" is taken by another app (Bob 2026-12-16)
         subtitle="Spokojne malowanie od 2 lat",
-        keywords="gra,maluch,malowanka,rysowanie,kredki,przedszkolak,zwierzęta,bez reklam,latka,3,4,obrazki,edukacyjna",
+        keywords="kolorowanka,gry,maluch,malowanka,rysowanie,kredki,przedszkolak,zwierzęta,latka,3,4,obrazki",
         promo="Zima w Kolorowankach: bałwanek, rękawiczki i pingwinek na lodzie. 58 spokojnych stron dla dzieci od 2 do 5 lat, a owca Edyta pokazuje, jak kolorować. Offline.",
         short="Spokojne kolorowanki dla dzieci 2-5 lat. Owca Edyta pokazuje, jak kolorować.",
         intro="Spokojne kolorowanki dla dzieci od 2 do 5 lat: duże, przyjazne obrazki, które jednym stuknięciem wypełniają się miękkim kolorem.",
@@ -715,7 +715,7 @@ ASO = {
         ],
     ),
     "tr": dict(
-        subtitle="Çocuklar için sakin boyama",
+        subtitle="Çocuklar için sakin renkler",
         keywords="bebek,okul öncesi,anaokulu,boya,renk,çizim,hayvan,oyun,kitabı,eğitici,resim,yaş,reklamsız,kız,erkek",
         promo="Kış geldi: kardan adamı, eldivenleri ve buzdaki pengueni boya. 2-5 yaş için 58 sakin boyama sayfası, Koyun Edyta ile. İnternetsiz çalışır.",
         short="2-5 yaş için sakin boyama sayfaları. Koyun Edyta nasıl boyanacağını gösterir.",
