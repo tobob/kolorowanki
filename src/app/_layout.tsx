@@ -7,11 +7,13 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { TONE } from '@/constants/ui';
 import { takeDevRoute } from '@/shell/dev';
+import { useCountUseDays } from '@/shell/review-prompt';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
 SplashScreen.setOptions({ duration: 600, fade: true });
 
 export default function RootLayout() {
+  useCountUseDays();
   // Hide the splash only once the first screen has laid out (no fonts or remote data to wait for:
   // pages are bundled and saved colourings load synchronously), then fade gently into home.
   const ready = useCallback(() => {

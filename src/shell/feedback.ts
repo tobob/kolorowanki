@@ -2,13 +2,12 @@
  * Grown-ups' rating and feedback (behind the parental gate only). The app makes no network requests here:
  * - Visit count and the card's state live only on the device (expo-sqlite/kv-store), like the other prefs.
  * - `openFeedbackPage` opens the feedback form on pastelki.club in the external browser (not a WebView).
- * - `openStoreReviewPage` opens the store's write-a-review page; `askForRating` shows the system rating prompt
- *   on iOS (the system decides whether it appears).
+ * - `openStoreReviewPage` opens the store's write-a-review page. The iOS system rating dialog is separate
+ *   (review-prompt.ts); the "Do you like Kolorowanki?" card below is Android only.
  */
 import * as Application from 'expo-application';
 import Constants from 'expo-constants';
 import Storage from 'expo-sqlite/kv-store';
-import * as StoreReview from 'expo-store-review';
 import { Linking, Platform } from 'react-native';
 
 import { FEEDBACK_DEFAULTS, feedbackUrl, onVisit, PASUJKI_APP_STORE_URL, siteUrl, YOUTUBE_URL, type Answer, type FeedbackState } from './feedback-logic';
@@ -36,6 +35,7 @@ function write(s: FeedbackState) {
 
 /** Count one grown-ups visit; true when the "Do you like Kolorowanki?" card should show this time. */
 export function countGrownUpsVisit(now = Date.now()): boolean {
+  if (Platform.OS === 'ios') return false; // no card of our own on iOS (Apple 5.6.1)
   const { next, ask } = onVisit(read(), now);
   write(next);
   return ask;
@@ -78,25 +78,6 @@ export function feedbackPageUrl(lang: string, liked: boolean | null) {
 
 export function openFeedbackPage(lang: string, liked: boolean | null) {
   return openFirst([feedbackPageUrl(lang, liked)]);
-}
-
-/**
- * After a grown-up said they like the app. iOS: the system rating prompt (it may decide not to show it, e.g. in
- * TestFlight or past the yearly limit), falling back to the write-review page when it isn't available.
- * Android: Google Play forbids asking "Do you like the app?" before its in-app review card, so there we never
- * call it after the question; the card offers the Google Play link instead (components/feedback.tsx).
- */
-export async function askForRating() {
-  if (Platform.OS !== 'ios') return;
-  try {
-    if ((await StoreReview.isAvailableAsync()) && (await StoreReview.hasAction())) {
-      await StoreReview.requestReview();
-      return;
-    }
-  } catch {
-    // fall through to the link
-  }
-  await openStoreReviewPage();
 }
 
 /** Links to the rest of Pastelki, opened outside the app (grown-ups' area only). */

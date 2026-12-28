@@ -1,11 +1,11 @@
 /**
  * Grown-ups area only (behind the parental gate): rating and feedback. The app sends nothing itself.
  *
- * - `<AskCard>`: the gentle "Do you like Kolorowanki?" card, shown on the 6th visit (rules: shell/feedback-logic).
- *   Yes → iOS system rating prompt (fallback: the App Store write-review page). On Android, Google Play forbids
- *   asking before its in-app review card, so Yes there offers the Google Play link instead.
+ * - `<AskCard>` (Android only; iOS has just the system dialog, shell/review-prompt): the gentle "Do you like
+ *   Kolorowanki?" card, shown on the 6th visit (rules: shell/feedback-logic). Google Play forbids asking before its
+ *   in-app review card, so Yes offers the Google Play link instead.
  *   Not really → "Tell us what could be better" (the pastelki.club feedback page with liked=0) and, just as
- *   visible, "Rate on the App Store", so the rating path never depends on the answer (no review gating).
+ *   visible, the rating link, so the rating path never depends on the answer (no review gating).
  * - `<RateCard>`: always at the bottom of the area: "Rate Kolorowanki on the App Store" + "Send us feedback".
  * - `<SiteCard>`: "On our website": support, the full privacy policy and the terms on pastelki.club, and "Check for
  *   updates" (the installed version; the notice, then this app's own store page; no version check).
@@ -22,7 +22,7 @@ import { askToOpen, askToOpenStore } from '@/components/browser-notice';
 import { SoftButton } from '@/components/soft-button';
 import { RADIUS, TONE } from '@/constants/ui';
 import { useLang, useT } from '@/i18n';
-import { askForRating, feedbackPageUrl, installedVersion, openFeedbackPage, openPasujki, openSite, openStoreReviewPage, openYoutube, saveAnswer } from '@/shell/feedback';
+import { feedbackPageUrl, installedVersion, openFeedbackPage, openPasujki, openSite, openStoreReviewPage, openYoutube, saveAnswer } from '@/shell/feedback';
 import { appPageUrl, siteUrl, STORE_PAGE_URL } from '@/shell/feedback-logic';
 
 const ANDROID = Platform.OS === 'android';
@@ -38,11 +38,7 @@ export function AskCard() {
     return (
       <Animated.View entering={FadeIn.duration(300)} style={styles.card}>
         <AppText style={styles.p}>{t('feedback.thanks')}</AppText>
-        {ANDROID ? (
-          <Wide label={rateSmall} onPress={openStoreReviewPage} />
-        ) : (
-          <SmallLink label={rateSmall} onPress={openStoreReviewPage} />
-        )}
+        <Wide label={rateSmall} onPress={openStoreReviewPage} />
       </Animated.View>
     );
   }
@@ -68,7 +64,6 @@ export function AskCard() {
           onPress={() => {
             saveAnswer('yes');
             setStage('yes');
-            askForRating();
           }}
         />
         <Wide

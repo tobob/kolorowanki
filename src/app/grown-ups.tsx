@@ -2,7 +2,7 @@ import Constants from 'expo-constants';
 import { router, useLocalSearchParams } from 'expo-router';
 import { goBack } from '@/shell/nav';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { Pressable, ScrollView, StyleSheet, Switch, View, type ScrollViewInstance } from 'react-native';
+import { Platform, Pressable, ScrollView, StyleSheet, Switch, View, type ScrollViewInstance } from 'react-native';
 
 import { useMusic } from '@/audio/music';
 import { AppText } from '@/components/app-text';
@@ -20,6 +20,7 @@ import { RADIUS, TONE } from '@/constants/ui';
 import { countGrownUpsVisit } from '@/shell/feedback';
 import { appPageUrl } from '@/shell/feedback-logic';
 import { setMusicOn, setVoiceOn, usePrefs } from '@/shell/prefs';
+import { useReviewPrompt } from '@/shell/review-prompt';
 import { LANG_NAMES, setLangSetting, useDeviceLang, useLang, useLangSetting, useT, type LangSetting } from '@/i18n';
 
 export default function GrownUps() {
@@ -29,8 +30,10 @@ export default function GrownUps() {
   const { dev } = useLocalSearchParams<{ dev?: string }>();
   const devOpen = __DEV__ && (dev === 'open' || dev === 'ask' || dev === 'site' || dev === 'end');
   const [passed, setPassed] = useState(devOpen);
-  // Each pass through the gate is one grown-ups visit; the card shows on the 3rd (rules: shell/feedback-logic).
+  // Android: each pass through the gate is one grown-ups visit; the card shows on the 6th (rules: shell/feedback-logic).
   const [ask, setAsk] = useState(() => devOpen && (dev === 'ask' || countGrownUpsVisit()));
+  // iOS: no card of our own; the system review dialog, if nothing is touched (shell/review-prompt-logic).
+  const onTouch = useReviewPrompt(passed);
   useMusic(null);
   const lang = useLang();
   const scroll = useRef<ScrollViewInstance>(null);
@@ -42,61 +45,63 @@ export default function GrownUps() {
   }, [dev, lang]);
 
   return (
-    <Screen tint={TONE.bgAlt} edges={['top', 'left', 'right']}>
-      <TopBar onBack={goBack} />
-      {!passed ? (
-        <View style={styles.gate}>
-          <ParentalGate
-            onPass={() => {
-              setAsk(countGrownUpsVisit());
-              setPassed(true);
-            }}
-            onFail={goBack}
-          />
-        </View>
-      ) : (
-        <ScrollView ref={scroll} contentContainerStyle={styles.content}>
-          <AppText style={styles.h1}>{t('settings.title')}</AppText>
-          {ask ? <AskCard /> : null}
-          <LanguageCard />
-          <MusicCard />
-          <VoiceCard />
-          <Card>
-            <AppText style={styles.h2}>{t('home.howTo')}</AppText>
-            <SoftButton size={52} radius={RADIUS.pill} style={styles.wideButton} onPress={() => router.push('/tutorial')} accessibilityLabel={t('home.howTo')}>
-              <AppText style={styles.buttonText}>{t('home.howTo')}</AppText>
-            </SoftButton>
-          </Card>
-          <RestartCard />
-          <Card>
-            <AppText style={styles.h2}>{t('about.title')}</AppText>
-            <AppText style={styles.p}>{t('about.body')}</AppText>
-            <AppText style={styles.p}>{t('about.promise')}</AppText>
-            <AppText style={styles.p}>{t('about.credit', { pastelki: PASTELKI })}</AppText>
-            <AppText style={styles.p}>{t('about.music', { url: PASTELKI_MUSIC })}</AppText>
-            <AppText style={styles.p}>{t('about.voice')}</AppText>
-            <AppText style={styles.p}>{t('about.source', { repo: REPO })}</AppText>
-            <AppText style={styles.muted}>{t('about.version', { v: Constants.expoConfig?.version ?? '1.0.0' })}</AppText>
-          </Card>
-          <Card>
-            <AppText style={styles.h2}>{t('privacy.title')}</AppText>
-            <AppText style={styles.p}>{t('privacy.p1')}</AppText>
-            <AppText style={styles.p}>{t('privacy.p2')}</AppText>
-            <AppText style={styles.p}>{t('privacy.p3')}</AppText>
-            <AppText style={styles.p}>{t('privacy.photos')}</AppText>
-            <AppText style={styles.p}>{t('privacy.feedback')}</AppText>
-            <AppText style={styles.p}>{t('privacy.p4')}</AppText>
-            <AppText style={styles.muted} selectable>
-              {t('privacy.p5', { developer: DEVELOPER, contact: CONTACT, url: PRIVACY_URL })}
-            </AppText>
-          </Card>
-          <SiteCard />
-          <RateCard />
-          <MoreCard />
-        </ScrollView>
-      )}
-      {passed ? <BrowserNotice /> : null}
-    </Screen>
+    <View style={styles.root} onTouchStart={onTouch}>
+      <Screen tint={TONE.bgAlt} edges={['top', 'left', 'right']}>
+        <TopBar onBack={goBack} />
+        {!passed ? (
+          <View style={styles.gate}>
+            <ParentalGate
+              onPass={() => {
+                setAsk(countGrownUpsVisit());
+                setPassed(true);
+              }}
+              onFail={goBack}
+            />
+          </View>
+        ) : (
+          <ScrollView ref={scroll} contentContainerStyle={styles.content}>
+            <AppText style={styles.h1}>{t('settings.title')}</AppText>
+            {ask && Platform.OS === 'android' ? <AskCard /> : null}
+            <LanguageCard />
+            <MusicCard />
+            <VoiceCard />
+            <Card>
+              <AppText style={styles.h2}>{t('home.howTo')}</AppText>
+              <SoftButton size={52} radius={RADIUS.pill} style={styles.wideButton} onPress={() => router.push('/tutorial')} accessibilityLabel={t('home.howTo')}>
+                <AppText style={styles.buttonText}>{t('home.howTo')}</AppText>
+              </SoftButton>
+            </Card>
+            <RestartCard />
+            <Card>
+              <AppText style={styles.h2}>{t('about.title')}</AppText>
+              <AppText style={styles.p}>{t('about.body')}</AppText>
+              <AppText style={styles.p}>{t('about.promise')}</AppText>
+              <AppText style={styles.p}>{t('about.credit', { pastelki: PASTELKI })}</AppText>
+              <AppText style={styles.p}>{t('about.music', { url: PASTELKI_MUSIC })}</AppText>
+              <AppText style={styles.p}>{t('about.voice')}</AppText>
+              <AppText style={styles.p}>{t('about.source', { repo: REPO })}</AppText>
+              <AppText style={styles.muted}>{t('about.version', { v: Constants.expoConfig?.version ?? '1.0.0' })}</AppText>
+            </Card>
+            <Card>
+              <AppText style={styles.h2}>{t('privacy.title')}</AppText>
+              <AppText style={styles.p}>{t('privacy.p1')}</AppText>
+              <AppText style={styles.p}>{t('privacy.p2')}</AppText>
+              <AppText style={styles.p}>{t('privacy.p3')}</AppText>
+              <AppText style={styles.p}>{t('privacy.photos')}</AppText>
+              <AppText style={styles.p}>{t('privacy.feedback')}</AppText>
+              <AppText style={styles.p}>{t('privacy.p4')}</AppText>
+              <AppText style={styles.muted} selectable>
+                {t('privacy.p5', { developer: DEVELOPER, contact: CONTACT, url: PRIVACY_URL })}
+              </AppText>
+            </Card>
+            <SiteCard />
+            <RateCard />
+            <MoreCard />
+          </ScrollView>
+        )}
+        {passed ? <BrowserNotice /> : null}
+      </Screen>
+    </View>
   );
 }
 
@@ -204,6 +209,7 @@ function RestartCard() {
 }
 
 const styles = StyleSheet.create({
+  root: { flex: 1 },
   gate: { flex: 1, justifyContent: 'center', paddingBottom: 60 },
   content: { padding: 20, paddingBottom: 60, gap: 16, width: '100%', maxWidth: 680, alignSelf: 'center' },
   h1: { fontSize: 30, fontWeight: '700', marginBottom: 4 },
