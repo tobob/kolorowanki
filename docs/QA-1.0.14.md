@@ -36,7 +36,7 @@ Wszystko z T1-T13 w `TEST_PLAN.md`: w szczególności dźwięk, haptyka, VoiceOv
 | # | Priorytet | Opis |
 |---|---|---|
 | U1 | P1 do potwierdzenia palcem | Bramka rodzica: przytrzymanie ponad 3 s i puszczenie nie pokazuje pytania; dopiero kolejne stuknięcie. Sprawdzone tylko wstrzykiwanym dotykiem (adb, Argent). Dodatkowo pasek postępu kończy się na ok. 80 % przycisku (`parental-gate.tsx`). |
-| U2 | P2 | Zimny start wolniejszy niż 19.12. Przyczyna nie badana. |
+| U2 | P2 | Zimny start wolniejszy niż 19.12. **Zamknięte 29.12:** to nie regresja, ten sam build po kompilacji ART ma 1,24 s (świeżo po instalacji ok. 1,9 s). |
 
 ## Decyzja
 Gotowe do wydania: **nie**, do czasu sprawdzenia U1 i obejrzenia nowych plansz przez Boba.

@@ -1,0 +1,2 @@
+{"date":"2026-12-29","device":"SM-P615","android":33,"build":"1.0.15 code, local release arm64","compile":"speed-profile","runs":12,"median_total_time_ms":1273,"median_tap_to_ready_ms":1098,"median_js_to_ready_ms":382}
+{"date":"2026-12-29","device":"SM-P615","android":33,"build":"1.0.15 code, local release arm64","compile":"verify","runs":10,"median_total_time_ms":1584,"median_tap_to_ready_ms":1298,"median_js_to_ready_ms":482}

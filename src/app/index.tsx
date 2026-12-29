@@ -18,6 +18,7 @@ import { useColoredIds } from '@/coloring/store';
 import type { Fills, Level, Page } from '@/coloring/types';
 import { MOTION, RADIUS, SHADOW, TONE } from '@/constants/ui';
 import { useLang, useT } from '@/i18n';
+import { markAppReady } from '@/perf/ready';
 import { useAppInsets } from '@/shell/insets';
 import { isTutorialSeen, usePrefs } from '@/shell/prefs';
 
@@ -94,7 +95,7 @@ export default function Home() {
           <ContinueCard page={last} title={last.title[lang] || last.title.en} label={t('home.continue')} width={content} wide={wide} />
         ) : null}
 
-        <View style={[styles.grid, { gap, width: content }]}>
+        <View style={[styles.grid, { gap, width: content }]} onLayout={markAppReady}>
           {LEVELS.map((level) => (
             <LevelCard
               key={level}

@@ -30,11 +30,15 @@ i wpisać `blocked` w raporcie `docs/QA-<wersja>.md`. Symulator tylko awaryjnie 
 ## 2. Liczby (Release)
 | Pomiar | Cel | Punkt odniesienia (Tab S6 Lite, 2026-12-19, STUDIO.md) |
 |---|---|---|
-| Zimny start (`am start -W`, mediana z 5) | < 2 s | 1713 ms |
+| Zimny start (`am start -W`, mediana z 10, po `compile -m speed-profile`) | < 2 s | 1273 ms (2026-12-29, `quality/perf/baseline.jsonl`) |
 | Przewijanie listy poziomu | 60 fps | p50 31 ms (poniżej celu) |
 | Zoom i przesuwanie strony | 60 fps | p50 20 ms, 65 % klatek na czas |
 | Samouczek w spoczynku | 60 fps | p50 36 ms (poniżej celu) |
 | Pamięć po 10 min | bez stałego wzrostu | brak |
+
+Pomiar startu: po `adb install` system nie ma jeszcze skompilowanej aplikacji i start jest o ok. 0,5 s wolniejszy. Przed porównaniem:
+kilka uruchomień, `adb shell cmd package compile -m speed-profile -f com.tobob.kolorowanki`, potem mediana. „Gotowe do dotyku”: linia
+`APP_READY <ms od startu JS>` w logcat (`src/perf/`).
 
 ## 3. Poza zakresem
 Wysyłka do sklepów, TestFlight i nagranie dla App Review.
